@@ -92,8 +92,10 @@ Then set `VOICE = "my_reel/voiceover.mp3"` in `remotion/src/reels/my_reel/script
 Step 9 (`MyReel` is the composition name the scaffold prints):
 
 ```bash
-(cd remotion && npx tsc --noEmit -p . && npx remotion render MyReel out/my_reel_v1.mp4 --codec=h264 --crf=16 --port=3417)
+(cd remotion && npx remotion render MyReel out/my_reel_v1.mp4 --codec=h264 --crf=16 --port=3417)
 ```
+
+`npx tsc --noEmit -p .` type-checks. It currently reports unused variables in a few older reels; those do not stop a render.
 
 Step 10:
 
