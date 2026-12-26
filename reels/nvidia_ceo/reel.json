@@ -1,0 +1,52 @@
+{
+ "name": "nvidia_ceo",
+ "keyword": "GPU",
+ "composition": "NvidiaCeo",
+ "format": "9:16",
+ "size": "1080x1920",
+ "fps": 30,
+ "look": "haneefbuilds theme (skill haneefbuilds-reel)",
+ "voice": {
+  "engine": "voicestudio",
+  "profile_id": "4aacc994",
+  "name": "Haneef Shaik"
+ },
+ "music": "FINAL: Mixkit Cat Walk, vol 0.38, bar line on the slam (reel_nvidia_ceo_v3_cat.mp4)",
+ "decisions": [
+  {
+   "angle": "key-person risk (owner chose 2026-11-23)"
+  },
+  {
+   "script": "LOCKED by owner 2026-11-23, 12 lines, final line 7 reads 'Your app has a second key person: the model it runs on.'; lines 1-6 owner-approved; do not say 'AI builders'"
+  },
+  {
+   "scope": "no personal-life allegations; investigation not mentioned in script"
+  },
+  {
+   "cta": "Comment BACKUP -> starter code (fallback wrapper + 10-prompt check); STARTER CODE NOT WRITTEN YET"
+  },
+  {
+   "music": "tbd"
+  },
+  {
+   "frames": "APPROVED by owner 2026-11-23: 8 beats + motion frame, board at style_frames/board.png"
+  },
+  {
+   "music": "owner asked 2026-11-23 to change music, reuse existing files, make 2 versions -> v3_cat and v3_ttb; pick one"
+  },
+  {
+   "music_final": "owner picked Cat Walk over Tick Tick Boom, 2026-11-23"
+  },
+  {
+   "cover": "owner picked B (the question)"
+  }
+ ],
+ "render": "cd remotion && npx remotion render NvidiaCeoCat out/nvidia_ceo_v3_cat.mp4 --port=3417 --codec=h264; then export_ig.py -> reels/nvidia_ceo/reel_nvidia_ceo_v3_cat.mp4",
+ "cover": {
+  "file": "covers/cover.png",
+  "square": "covers/cover_1x1.png",
+  "feed_4x5": "covers/cover_4x5.png",
+  "source": "remotion/src/reels/nvidia_ceo/Covers.tsx -> NvCoverB",
+  "chosen": "B (owner, 2026-11-23)"
+ }
+}

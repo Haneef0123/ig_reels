@@ -1,0 +1,237 @@
+<!doctype html>
+<!-- unslop style frames — haneefbuilds theme. Render one: frames.html?f=1 … 12 -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Jakarta;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/PlusJakartaSans.ttf");font-weight:200 800}
+@font-face{font-family:GMono;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/GeistMonoVar.ttf")}
+@font-face{font-family:InterH;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/InterTight-400.ttf")}
+:root{--ink:#1A1A1E;--sub:#6E6B64;--lead:#8A8780;--pk:#F4A884;--pkl:#E0875F;--pki:#C8693F;--pkd:#97533C;--gr:#3FB950;--grt:#1E7A36;--dark:#2C2724}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#000}
+.f{position:absolute;inset:0;overflow:hidden;font-family:Jakarta,sans-serif;color:var(--ink)}
+.a{position:absolute}
+.mono{font-family:GMono,monospace}
+.bg-paper{background:linear-gradient(176deg,#E9E7E3,#D9D6D0)}
+.bg-salmon{background:radial-gradient(90% 60% at 50% 45%,#F7B896,#F4A884 45%,#E48F69 100%)}
+.bg-dark{background:radial-gradient(80% 55% at 50% 52%,#3b332e,#2C2724 55%,#1f1b19 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(var(--gl) 1px,transparent 1px),linear-gradient(90deg,var(--gl) 1px,transparent 1px);background-size:64px 64px}
+.glow{position:absolute;left:-200px;top:500px;width:1480px;height:1200px;background:radial-gradient(closest-side,rgba(240,190,160,.38),rgba(240,190,160,0))}
+.grain{position:absolute;inset:0;opacity:.28;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .47  0 0 0 0 .44  0 0 0 .4 0'/></filter><rect width='260' height='260' filter='url(%23n)'/></svg>")}
+.lc{background:#fff;border:2px solid #E2DFDA;border-radius:30px;box-shadow:0 34px 70px -24px rgba(70,58,46,.30),0 10px 24px -8px rgba(70,58,46,.12)}
+.bar{display:flex;align-items:center;height:84px;padding:0 30px;border-bottom:2px solid #EFECE7;position:relative}
+.dots i{display:inline-block;width:18px;height:18px;border-radius:50%;margin-right:10px}
+.bar .t{position:absolute;left:0;right:0;text-align:center;font-size:30px;font-weight:600;color:#3a3833;display:flex;justify-content:center;align-items:center;gap:12px}
+.pill{display:inline-flex;align-items:center;gap:12px;background:#fff;border-radius:40px;padding:12px 26px;font-family:GMono;font-size:26px;box-shadow:0 8px 20px -8px rgba(70,58,46,.25)}
+.dot{width:12px;height:12px;border-radius:50%}
+.tag{display:inline-flex;align-items:center;gap:10px;border-radius:30px;padding:10px 24px;font-family:GMono;font-size:28px}
+.chip{background:var(--pk);border-radius:.2em;padding:0 .14em;color:var(--ink);font-weight:800}
+.box{position:relative;display:inline-block;outline:3px solid var(--pkl);outline-offset:6px;padding:0 .05em;font-weight:800;color:var(--ink);background:rgba(244,168,132,.10)}
+.box i{position:absolute;width:14px;height:14px;background:var(--pkl)}
+.ticks i{position:absolute;width:22px;height:22px;background:var(--pkl);border-radius:3px}
+.redline{position:absolute;background:#F4A884;color:#1A1A1E;font-family:GMono;font-size:26px;font-weight:500;padding:10px 20px;border-radius:14px;box-shadow:0 16px 32px -12px rgba(151,83,60,.6);white-space:nowrap}
+.gcell{background:#EDEAE6;border:2px solid #DFDBD5;border-radius:18px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><filter id="mb" x="-30%" y="-8%" width="160%" height="116%"><feGaussianBlur stdDeviation="8 0"/></filter></svg>
+<div id="root"></div>
+<script>
+const corner=(o=-10)=>`<i style="left:${o}px;top:${o}px"></i><i style="right:${o}px;top:${o}px"></i><i style="left:${o}px;bottom:${o}px"></i><i style="right:${o}px;bottom:${o}px"></i>`;
+function head(s,size=92,lead='var(--lead)',key='var(--ink)'){
+  const html=s.replace(/\{([^}]+)\}/g,(_,w)=>`<span class="chip">${w}</span>`)
+              .replace(/\[([^\]]+)\]/g,(_,w)=>`<span class="box" style="color:${key}">${w}${corner(-13)}</span>`);
+  return `<div class="a hl" data-s="${size}" style="left:60px;right:60px;top:250px;text-align:center;font-size:${size}px;font-weight:600;line-height:1.14;letter-spacing:-.035em;color:${lead}">${html}</div>`}
+function chrome(theme,tag,pill,pillDot='var(--pk)',footer='● recreated demo'){
+  const c={paper:{h:'#8A8780',t:'#6E6B64',gl:'rgba(20,20,22,.06)'},salmon:{h:'#97533C',t:'#7d4430',gl:'rgba(120,50,20,.10)'},dark:{h:'#8A8780',t:'#9a948b',gl:'rgba(255,255,255,.045)'}}[theme];
+  return `<div class="bg-${theme} a" style="inset:0"></div><div class="grid" style="--gl:${c.gl}"></div>${theme==='paper'?'<div class="glow"></div>':''}<div class="grain"></div>
+  <div class="a" style="left:0;right:0;top:192px;text-align:center;font-family:InterH;font-size:24px;letter-spacing:.45em;color:${c.h};opacity:.85">HANEEFBUILDS.AI</div>
+  <div class="a mono" style="left:80px;top:548px;display:flex;align-items:center;gap:14px;font-size:26px;letter-spacing:.12em;color:${c.t}"><span style="width:14px;height:14px;background:${theme==='salmon'?'#97533C':'var(--pk)'}"></span>${tag}</div>
+  <div class="a" style="right:80px;top:530px"><span class="pill"><span class="dot" style="background:${pillDot}"></span>${pill}</span></div>
+  <div class="a mono" style="left:0;right:0;top:1640px;text-align:center;font-size:24px;color:${c.t}">${footer}</div>`}
+const bar=(t,icon='')=>`<div class="bar"><span class="dots"><i style="background:#EE9A92"></i><i style="background:#EED38E"></i><i style="background:#CFCBC4"></i></span><div class="t mono">${icon}${t}</div></div>`;
+const av=(t,s=72,bg='linear-gradient(135deg,#F7C3A6,#E48F69)')=>`<span style="display:inline-grid;place-items:center;width:${s}px;height:${s}px;border-radius:50%;background:${bg};font-weight:800;font-size:${s*.36}px;color:#3a1f12;flex:none">${t}</span>`;
+const star=s=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z" fill="#F4A884" stroke="#E0875F" stroke-width="1.2"/></svg>`;
+const green=t=>`<span class="tag" style="background:#E8F5EA;color:var(--grt);border:2px solid #BFE3C6;white-space:nowrap">${t}</span>`;
+const grey=t=>`<span class="tag" style="background:#F2F0EC;color:#5a574f;border:2px solid #E2DFDA;white-space:nowrap">${t}</span>`;
+const x=t=>`<span style="display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#F4A884;color:#1A1A1E;font-family:GMono;font-weight:700;font-size:22px;flex:none">✕</span>`;
+
+// ---------- the ugly before screen (greyscale on purpose: no second hue in this theme) ----------
+const ugly=(W=896)=>`<div style="display:flex;height:100%;background:#F6F4F1">
+ <div style="width:214px;background:#EDEAE6;border-right:2px solid #E1DDD7;padding:26px 20px">
+  <div style="display:flex;align-items:center;gap:12px"><div style="width:34px;height:34px;border-radius:10px;background:linear-gradient(160deg,#C6C1BA,#A9A39B)"></div><div style="font-weight:800;font-size:24px;color:#5C584F">vibe.app</div></div>
+  ${['Overview','Projects','Clients','Invoices','Reports','Settings'].map((n,i)=>`<div style="display:flex;align-items:center;gap:12px;margin-top:${i?14:26}px;padding:10px 12px;border-radius:10px;background:${i===0?'#DFDBD5':'transparent'}"><div style="width:20px;height:20px;border-radius:5px;background:#C9C4BC"></div><div style="font-size:21px;color:#6E6A61;font-weight:600">${n}</div></div>`).join('')}
+ </div>
+ <div style="flex:1;padding:26px 30px;position:relative;overflow:hidden">
+  <div style="position:absolute;right:-40px;top:-40px;width:340px;height:340px;border-radius:50%;background:radial-gradient(closest-side,rgba(175,168,158,.45),rgba(175,168,158,0))"></div>
+  <div style="display:flex;align-items:center;gap:14px">
+   <div style="font-size:40px;font-weight:800;letter-spacing:-.03em;color:#4A463F">Welcome back, Damir!</div>
+   <div style="margin-left:auto;border:2px solid #DFDBD5;border-radius:30px;padding:9px 18px;font-size:20px;color:#8C877D">Search anything...</div>
+   ${av('D',46,'#D8D3CC')}
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px">
+   ${[['Revenue','$48,210','↑ 12%'],['Clients','128','↑ 4'],['Churn','2.1%','↓ 0.3']].map(([a,b,c])=>`<div style="border:2px solid #E3DFD9;border-radius:16px;padding:16px 18px;background:#FBFAF8"><div style="font-size:18px;color:#8C877D;font-family:GMono;text-transform:uppercase;letter-spacing:.08em">${a}</div><div style="font-size:32px;font-weight:800;color:#4A463F;margin-top:4px;letter-spacing:-.02em">${b}</div><div style="font-size:18px;color:#8C877D;margin-top:2px">${c}</div></div>`).join('')}
+  </div>
+  <div style="display:flex;gap:16px;margin-top:16px">
+   <div style="flex:1;border:2px solid #E3DFD9;border-radius:16px;padding:18px;background:linear-gradient(180deg,#FBFAF8,#EFECE7)">
+    <div style="display:flex;align-items:center"><div style="font-size:19px;font-family:GMono;color:#8C877D;text-transform:uppercase;letter-spacing:.08em">Monthly</div><div style="margin-left:auto;font-size:17px;padding:4px 12px;border-radius:20px;background:#DFDBD5;color:#5C584F">This year</div></div>
+    <div style="display:flex;align-items:flex-end;gap:14px;height:170px;margin-top:20px">
+     ${[42,66,52,84,70,96,62,78,110].map(h=>`<div style="flex:1;height:${h}%;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,#BDB7AE,#9B958C)"></div>`).join('')}
+    </div>
+   </div>
+   <div style="width:250px;border:2px solid #E3DFD9;border-radius:16px;padding:18px;background:#FBFAF8">
+    <div style="font-size:19px;font-family:GMono;color:#8C877D;text-transform:uppercase;letter-spacing:.08em">Activity</div>
+    ${[1,2,3].map(i=>`<div style="display:flex;align-items:center;gap:10px;margin-top:${i>1?16:20}px"><div style="width:26px;height:26px;border-radius:50%;background:#DFDBD5"></div><div style="flex:1"><div style="height:9px;border-radius:5px;background:#DFDBD5;width:${90-i*14}%"></div><div style="height:9px;border-radius:5px;background:#EAE6E0;width:${55-i*8}%;margin-top:8px"></div></div></div>`).join('')}
+   </div>
+  </div>
+  <div style="margin-top:16px;display:flex;gap:10px;align-items:center"><span style="font-size:17px;font-family:GMono;color:#8C877D">New</span><span style="font-size:17px;padding:4px 12px;border-radius:20px;background:#DFDBD5;color:#5C584F">✨ Beta</span></div>
+ </div></div>`;
+
+// ---------- stages ----------
+const S={
+ugly:()=>`<div class="a lc" style="left:40px;top:636px;width:1000px;height:820px;transform:rotate(-1.7deg) scale(1.03);transform-origin:50% 0;overflow:hidden">
+  ${bar('localhost:3000')}<div style="height:736px">${ugly()}</div></div>
+  <div class="a mono" style="left:74px;top:1492px;font-size:24px;color:#8A8780">BEFORE · illustrative screen · <span style="color:#97533C">example data</span></div>`,
+zoom:()=>`<div class="a" style="left:0;top:600px;width:1080px;height:1000px;overflow:hidden">
+  <div style="position:absolute;left:-390px;top:-60px;width:1000px;height:820px;transform:scale(1.85);transform-origin:0 0;border-radius:30px;overflow:hidden;border:2px solid #E2DFDA;background:#fff">
+   ${bar('localhost:3000')}<div style="height:736px">${ugly()}</div></div></div>
+  <div class="redline" style="left:96px;top:700px;transform:rotate(-3deg)">${x()}&nbsp; purple gradient</div>
+  <div class="redline" style="left:520px;top:872px;transform:rotate(2deg)">${x()}&nbsp; colored glow</div>
+  <div class="redline" style="left:150px;top:1060px;transform:rotate(-1.5deg)">${x()}&nbsp; emoji labels</div>
+  <div class="redline" style="left:610px;top:1206px;transform:rotate(-2deg)">${x()}&nbsp; 800 headings</div>`,
+tells:()=>{const cards=[
+  {n:'01',t:'purple gradient',v:`<div style="height:250px;border-radius:18px;background:linear-gradient(120deg,#C9C4BC,#A9A39B 55%,#8E8981)"></div><div style="margin-top:16px;font-family:GMono;font-size:22px;color:#8A8780">bg-gradient-to-r from-purple-500</div>`},
+  {n:'02',t:'the glow',v:`<div style="height:250px;border-radius:18px;background:#F1EEE9;display:grid;place-items:center;position:relative;overflow:hidden"><div style="position:absolute;width:200px;height:200px;border-radius:50%;background:radial-gradient(closest-side,rgba(200,193,183,.85),rgba(200,193,183,0))"></div><div style="width:120px;height:70px;border-radius:12px;background:#fff;border:2px solid #DFDBD5;position:relative"></div></div><div style="margin-top:16px;font-family:GMono;font-size:22px;color:#8A8780">box-shadow: 0 0 80px</div>`},
+  {n:'03',t:'emoji labels',v:`<div style="height:250px;border-radius:18px;background:#F1EEE9;display:flex;flex-direction:column;gap:12px;justify-content:center;padding:0 26px"><div style="background:#fff;border:2px solid #DFDBD5;border-radius:30px;padding:12px 18px;font-size:24px;color:#5C584F">✨ Introducing 2.0</div><div style="background:#fff;border:2px solid #DFDBD5;border-radius:30px;padding:12px 18px;font-size:24px;color:#5C584F">🚀 Beta · 🔥 New</div></div><div style="margin-top:16px;font-family:GMono;font-size:22px;color:#8A8780">--read the label</div>`}];
+  const strip=cards.map((c,i)=>`<div class="a lc" style="left:${40+i*860}px;top:666px;width:800px;padding:30px 34px 34px">
+    <div style="display:flex;align-items:baseline"><span class="mono" style="font-size:24px;color:#97533C">${c.n} / 03</span><span style="margin-left:auto;font-family:GMono;font-size:22px;color:#8A8780">sign of slop</span></div>
+    <div style="font-size:62px;font-weight:800;letter-spacing:-.04em;margin-top:10px;line-height:1">${c.t}</div>
+    <div style="margin-top:26px">${c.v}</div>
+    <div style="margin-top:22px">${x()}</div></div>`).join('');
+  return `<div style="position:absolute;inset:0;transform:translateX(-20px)">${strip}</div>`},
+three:()=>`<div class="a lc" style="left:90px;top:850px;width:900px;padding:50px 50px 56px;transform:rotate(-1.2deg)">
+  <div style="display:flex;align-items:flex-end;gap:24px"><span style="font-size:190px;font-weight:800;letter-spacing:-.06em;line-height:.8">3<span style="color:#C8693F">/</span>3</span>
+   <div style="padding-bottom:14px"><div style="font-size:44px;font-weight:800;letter-spacing:-.03em">slop tells on one screen</div><div class="mono" style="font-size:24px;color:#6E6B64;margin-top:6px">audit · step 1 of 3</div></div></div>
+  <div style="height:2px;background:#EFECE7;margin:30px 0"></div>
+  ${['purple gradient','colored glow','emoji labels'].map((t,i)=>`<div style="display:flex;align-items:center;gap:16px;margin-top:${i?16:0}px">${x()}<span style="font-size:34px;font-weight:700">${t}</span><span class="mono" style="margin-left:auto;font-size:22px;color:#8A8780">line ${[12,24,31][i]}</span></div>`).join('')}
+  <div style="margin-top:26px">${grey('example data')}</div></div>`,
+salmon:()=>`<div class="a ticks" style="left:60px;top:640px;width:960px;height:430px;border:4px solid #97533C;border-radius:26px">${corner(-14)}
+  <div style="position:absolute;inset:0;display:grid;place-items:center;font-weight:800;font-size:250px;letter-spacing:-.065em;color:#1A1A1E;line-height:1">unslop</div></div>
+  <div class="a" style="left:0;right:0;top:1150px;text-align:center"><span class="pill" style="font-size:30px;padding:16px 34px"><span class="dot" style="background:#97533C"></span>free · CC BY 4.0</span>
+   <span class="pill" style="font-size:30px;padding:16px 34px;margin-left:14px"><span class="dot" style="background:#F4A884"></span>Claude Code · Codex</span></div>`,
+term:()=>`<div class="a lc" style="left:50px;top:640px;width:980px;transform:rotate(-1deg)">
+ ${bar('terminal')}
+ <div style="padding:34px 40px 40px;background:#FBF9F6;border-radius:0 0 28px 28px">
+  <div class="mono" style="font-size:27px;line-height:1.75;color:#3a3833">
+   <div><span style="color:#C8693F">➜</span> claude</div>
+   <div style="margin-top:6px;border:3px solid #E0875F;border-radius:18px;padding:22px 24px;background:#fff;box-shadow:0 0 0 8px rgba(244,168,132,.18)">
+    <span style="color:#C8693F">&gt;</span> /unslop this dashboard<span style="color:#E0875F">▌</span></div>
+   <div style="margin-top:18px;color:#6E6B64">auditing 12 signs…</div>
+   <div style="color:#3a3833">✓ purple gradient <span style="color:#8A8780">· hero</span></div>
+   <div style="color:#3a3833">✓ colored glow <span style="color:#8A8780">· cards</span></div>
+  </div>
+  <div style="display:flex;gap:12px;margin-top:24px">${green('✓ Claude Code')}${grey('Codex')}${grey('Antigravity')}</div>
+ </div></div>
+ <div class="a mono" style="left:80px;top:1478px;font-size:23px;color:#8A8780">install once · <span style="color:#97533C">claude plugin install unslop</span></div>`,
+repo:()=>`<div class="a lc" style="left:40px;top:620px;width:1000px;transform:rotate(-1.4deg) scale(1.02);transform-origin:50% 0">
+  ${bar('github')}
+  <div style="padding:40px 50px 46px">
+   <div class="mono" style="display:flex;align-items:center;gap:12px;font-size:28px;color:#6E6B64">
+    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#C8693F" stroke-width="2"><path d="M5 4h11a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2z"/><path d="M5 18a2 2 0 0 1 2-2h11"/></svg>
+    heydamir / <b style="color:#1A1A1E">unslop</b></div>
+   <div style="font-size:92px;font-weight:800;letter-spacing:-.05em;margin-top:18px;line-height:1">unslop</div>
+   <div style="font-size:32px;color:#6E6B64;margin-top:12px;line-height:1.3">A Claude skill that turns vibecoded,<br>AI-looking UI into a designed interface.</div>
+   <div style="height:2px;background:#EFECE7;margin:30px 0"></div>
+   <div style="display:flex;align-items:baseline;gap:18px">${star(74)}<span style="font-size:142px;font-weight:800;letter-spacing:-.055em;line-height:.9">20,373</span><span style="font-size:36px;color:#6E6B64;font-weight:600">stars</span>
+    <span style="margin-left:auto;font-size:54px;font-weight:800">1,246 <span style="font-size:30px;color:#6E6B64;font-weight:600">forks</span></span></div>
+   <svg width="898" height="104" viewBox="0 0 898 104" style="margin-top:14px"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4A884" stop-opacity=".45"/><stop offset="1" stop-color="#F4A884" stop-opacity="0"/></linearGradient></defs>
+    <path d="M0 96 C150 92 260 86 380 72 S600 40 700 24 S820 8 898 4 L898 104 L0 104Z" fill="url(#sg)"/><path d="M0 96 C150 92 260 86 380 72 S600 40 700 24 S820 8 898 4" stroke="#E0875F" stroke-width="6" fill="none"/></svg>
+   <div style="display:flex;gap:14px;margin-top:18px">${green('CC BY 4.0 · free')}${grey('Claude Code')}${grey('Codex')}${grey('live URL')}</div>
+  </div></div>
+  <div class="a mono" style="left:90px;top:1540px;font-size:22px;color:#8A8780">stars read from the GitHub API on 2026-11-23</div>`,
+audit:()=>`<div class="a lc" style="left:60px;top:640px;width:960px;padding:0;overflow:hidden;transform:rotate(1deg)">
+  <div style="padding:26px 40px;border-bottom:2px solid #EFECE7;display:flex;align-items:center;gap:14px">
+   <span class="mono" style="font-size:24px;letter-spacing:.1em;color:#97533C">AUDIT</span>
+   <span style="margin-left:auto;font-family:GMono;font-size:22px;color:#6E6B64">screens/dashboard.tsx</span></div>
+  <div style="padding:12px 40px 26px">
+   ${[['purple → violet gradient','hero'],['colored glow behind cards','stats'],['emoji in nav labels','sidebar'],['800 headings, uppercase tags','type'],['uneven 13px rhythm','spacing'],['“Welcome back, Damir!”','copy']].map(([t,w],i)=>`<div style="display:flex;align-items:center;gap:16px;padding:17px 0;border-bottom:${i<5?'2px solid #F4F1EC':'none'}">${x()}<span style="font-size:30px;font-weight:600;color:#2a2823">${t}</span><span class="mono" style="margin-left:auto;font-size:21px;color:#8A8780">${w}</span></div>`).join('')}
+  </div>
+  <div style="margin:0 40px 34px">${green('6 signs found · nothing changed yet')}</div></div>`,
+direction:()=>`<div class="a lc" style="left:70px;top:628px;width:940px;padding:38px 46px 40px;transform:rotate(-1deg)">
+  <div style="display:flex;align-items:center;gap:14px"><span class="mono" style="font-size:24px;letter-spacing:.1em;color:#97533C">DIRECTION</span><span style="margin-left:auto" class="mono">${grey('example data')}</span></div>
+  <div style="font-size:54px;font-weight:800;letter-spacing:-.035em;margin-top:16px;line-height:1.05">A quiet finance tool,<br>not a fireworks show.</div>
+  <div style="height:2px;background:#EFECE7;margin:26px 0"></div>
+  ${[['CHARACTER','precise · quiet · engineered'],['WORLD','a workshop at 6am'],['MOMENTS','one salmon rule, one number'],['SIGNATURE','the ledger line']].map(([k,v],i)=>`<div style="display:flex;gap:20px;padding:${i?14:0}px 0"><span class="mono" style="width:190px;font-size:21px;letter-spacing:.1em;color:#8A8780;padding-top:6px">${k}</span><span style="font-size:29px;font-weight:700;color:#1A1A1E;line-height:1.25">${v}</span></div>`).join('')}
+  <div style="display:flex;gap:12px;margin-top:24px"><span style="width:60px;height:60px;border-radius:14px;background:#E9E7E3;border:2px solid #D9D6D0"></span><span style="width:60px;height:60px;border-radius:14px;background:#F4A884"></span><span style="width:60px;height:60px;border-radius:14px;background:#1A1A1E"></span><span style="width:60px;height:60px;border-radius:14px;background:#fff;border:2px solid #E2DFDA"></span></div></div>`,
+passes:()=>{const p=['SPACING','COLOR','ICONS','COPY','TYPE','LAYOUT','DETAILS','VISUALS','MOTION'];
+  return `<div class="a lc" style="left:60px;top:632px;width:960px;padding:34px 34px 30px;transform:rotate(-.8deg)">
+   <div style="display:flex;align-items:center;padding:0 8px 24px"><span class="mono" style="font-size:24px;letter-spacing:.1em;color:#97533C">NINE PASSES</span><span class="mono" style="margin-left:auto;font-size:22px;color:#6E6B64">in order, like a redline review</span></div>
+   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px">
+    ${p.map((t,i)=>`<div style="border:2px solid #E7E3DD;border-radius:20px;padding:18px 20px;background:#FBFAF8;position:relative;height:170px">
+      <div class="mono" style="font-size:19px;color:#8A8780">${String(i+1).padStart(2,'0')}</div>
+      <div style="font-size:33px;font-weight:800;letter-spacing:-.02em;margin-top:6px">${t}</div>
+      <div style="position:absolute;left:20px;bottom:16px;width:34px;height:34px;border-radius:50%;background:#E8F5EA;display:grid;place-items:center;color:#1E7A36;font-weight:800;font-size:22px">✓</div>
+    </div>`).join('')}
+   </div>
+   <div style="display:flex;align-items:center;gap:14px;padding:26px 8px 4px"><span style="font-size:30px;font-weight:800">9/9 fixed</span><span style="margin-left:auto">${green('✓ done')}</span></div></div>`},
+same:()=>`<div class="a lc" style="left:50px;top:636px;width:980px;height:800px;overflow:hidden;transform:rotate(-1.2deg)">
+  ${bar('the same screen')}
+  <div style="display:flex;height:716px;position:relative">
+   <div style="width:50%;background:#EDEAE6;position:relative;padding:34px 26px">
+    <div style="display:flex;align-items:center;gap:10px"><div style="width:30px;height:30px;border-radius:8px;background:#B9B3AA"></div><div style="font-size:24px;font-weight:800;color:#5C584F">vibe.app</div>
+     <div style="margin-left:auto;border:2px solid #DDD8D1;border-radius:20px;padding:6px 14px;font-size:18px;color:#8C877D">Search…</div></div>
+    <div style="font-size:34px;font-weight:800;letter-spacing:-.03em;margin-top:44px;color:#4A463F">Welcome back, Damir!</div>
+    <div style="display:flex;gap:10px;margin-top:30px">
+     ${[['REV','$48,210'],['USERS','128'],['CHURN','2.1%']].map(([k,v])=>`<div style="flex:1;border:2px solid #E0DCD6;border-radius:14px;padding:12px 12px;background:#F7F5F2"><div class="mono" style="font-size:15px;color:#8C877D">${k}</div><div style="font-size:25px;font-weight:800;color:#4A463F;margin-top:2px">${v}</div></div>`).join('')}
+    </div>
+    <div style="margin-top:16px;border:2px solid #E0DCD6;border-radius:14px;background:#F7F5F2;padding:14px;display:flex;align-items:flex-end;gap:10px;height:250px">
+     ${[40,64,50,80,68,92,58,74,100].map(h=>`<div style="flex:1;height:${h}%;border-radius:6px 6px 2px 2px;background:linear-gradient(180deg,#C2BCB3,#9B958C)"></div>`).join('')}
+    </div>
+    <div class="mono" style="position:absolute;left:26px;bottom:18px;font-size:21px;color:#6E6B64">BEFORE · 6 SLOP TELLS</div>
+   </div>
+   <div style="width:50%;background:#F7F5F1;position:relative;padding:34px 26px">
+    <div style="display:flex;align-items:center;gap:10px"><div style="width:30px;height:30px;border-radius:8px;background:#1A1A1E"></div><div style="font-size:24px;font-weight:800">ledger</div></div>
+    <div style="font-size:34px;font-weight:800;letter-spacing:-.03em;margin-top:44px">Welcome back, Damir</div>
+    <div style="height:3px;width:64px;background:#F4A884;margin-top:14px"></div>
+    <div style="font-size:84px;font-weight:800;letter-spacing:-.05em;margin-top:30px;line-height:1.12">$48,210</div>
+    <div class="mono" style="font-size:19px;color:#6E6B64;margin-top:16px">REVENUE · NOVEMBER</div>
+    <div style="height:2px;background:#E2DFDA;margin:22px 0"></div>
+    ${[['Clients','128'],['Invoices','14'],['Churn','2.1%']].map(([k,v])=>`<div style="display:flex;padding:8px 0;font-size:25px"><span style="color:#6E6B64">${k}</span><span style="margin-left:auto;font-weight:800">${v}</span></div>`).join('')}
+    <div class="mono" style="position:absolute;right:26px;top:38px;font-size:19px;color:#97533C">AFTER · 9 PASSES</div>
+   </div>
+   <div style="position:absolute;left:50%;top:0;bottom:0;width:4px;background:#F4A884"></div>
+  </div></div>`,
+dark:()=>`<div class="a mono" style="left:0;right:0;top:760px;text-align:center;font-size:31px;letter-spacing:.34em;color:#9a948b">NINE PASSES LATER</div>
+  <div class="a" style="left:0;right:0;top:820px;text-align:center;font-weight:800;font-size:204px;letter-spacing:-.06em;color:#F5EFEA;line-height:1">Designed<span style="display:inline-block;width:46px;height:46px;background:#F4A884;margin-left:14px;border-radius:6px;vertical-align:baseline"></span></div>
+  <div class="a" style="left:0;right:0;top:1190px;text-align:center"><span style="display:inline-flex;align-items:center;gap:14px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.12);border-radius:40px;padding:16px 30px;color:#e9e2dc;font-size:30px;font-weight:700">same app · ${star(30)} 20,373 stars</span></div>`,
+cta:()=>`<div class="a ticks" style="left:66px;top:648px;width:948px;height:286px;background:#F4A884;border:3px solid #E0875F;border-radius:26px;display:grid;place-items:center;box-shadow:0 30px 60px -24px rgba(151,83,60,.55);transform:rotate(-1.6deg)">${corner(-13)}
+   <span style="font-weight:800;font-size:186px;letter-spacing:-.055em;line-height:1">UNSLOP</span></div>
+  <div class="a lc" style="left:96px;top:1000px;width:888px;padding:18px 34px 30px">
+   <div style="width:68px;height:7px;border-radius:4px;background:#E2DFDA;margin:0 auto 16px"></div>
+   <div style="display:flex;align-items:center;gap:14px;font-size:40px;font-weight:800"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1A1A1E" stroke-width="2.4"><path d="M4 5h16v11H9l-5 4z"/></svg>Comments</div>
+   <div style="display:flex;align-items:center;gap:18px;margin-top:16px;background:#FCEFE8;border-left:6px solid #E0875F;border-radius:14px;padding:14px 20px">${av('you',66)}<div><div style="font-size:27px;font-weight:600">@you <span style="color:#C8693F">now</span></div><div style="font-size:42px;font-weight:800;letter-spacing:-.02em">UNSLOP</div></div></div>
+   <div style="margin:12px 0 0 100px"><span class="tag" style="background:#FCEFE8;border:2px solid #F2C9B4;color:#97533C;font-family:Jakarta;font-weight:700;font-size:27px">link sent <span style="color:#3FB950">✓</span> <span class="mono" style="font-size:21px;color:#6E6B64;font-weight:400">· github.com/heydamir/unslop</span></span></div>
+   <div style="display:flex;align-items:center;gap:16px;margin-top:18px;opacity:.55">${av('RJ',58,'#F6DCCD')}<div style="font-size:34px;font-weight:800;color:#8A8780">unslop</div></div>
+   <div style="display:flex;align-items:center;gap:14px;margin-top:18px">${av('you',58)}<div style="flex:1;border:2px solid #E2DFDA;border-radius:40px;padding:15px 26px;font-size:29px;color:#8A8780">Add a comment…</div>
+    <div style="width:68px;height:68px;border-radius:50%;background:#F4A884;display:grid;place-items:center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1A1A1E" stroke-width="2.8" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></div></div></div>
+  <div class="a mono" style="left:0;right:0;top:1640px;text-align:center;font-size:21px;color:#8A8780"> </div>`,
+};
+const F={
+1:()=>chrome('paper','THE SCREEN','before')+head('Your app looks like {AI built it.}',96)+S.ugly(),
+2:()=>chrome('paper','THE AUDIT','4 signs')+head('And {everyone} can tell.',96)+S.zoom(),
+3:()=>chrome('paper','SIGNS OF SLOP','1 / 03')+head("It's the {purple gradient},",96)+S.tells(),
+4:()=>chrome('paper','THE AUDIT','3 of 3','#F4A884')+head('This dashboard has {all three}.',96)+S.three(),
+5:()=>chrome('salmon','THE NAME','free · open source')+head('So I pointed [unslop] at it.',88,'#97533C')+S.salmon(),
+6:()=>chrome('paper','INSTALL','auditing')+head('A {free} skill for Claude Code and Codex.',88)+S.term(),
+7:()=>chrome('paper','GITHUB','20,373 stars')+head('Twenty thousand stars on {GitHub.}',96)+S.repo(),
+8:()=>chrome('paper','THE AUDIT','6 signs')+head('It {audits} every tell first.',96)+S.audit(),
+9:()=>chrome('paper','THE DIRECTION','one direction')+head('Then it picks one {design direction}',88)+S.direction(),
+10:()=>chrome('paper','NINE PASSES','pass 9 / 9','var(--gr)')+head('It rebuilds your screen in {nine passes}',88)+S.passes(),
+11:()=>chrome('paper','THE PAYOFF','after')+head('Same app. {Designed.}',96)+S.same(),
+12:()=>chrome('dark','THE PAYOFF','after')+head('Same app. {Designed.}',0,'#8A8780')+S.dark(),
+13:()=>chrome('paper','COMMENT','link ready','var(--gr)','● recreated demo · not affiliated with unslop')+head("Comment {UNSLOP} and I'll send you the [link.]",84)+S.cta(),
+// 14 = motion frame: the card-to-card pan mid-whip (this is what the build will look like in motion)
+14:()=>chrome('paper','SIGNS OF SLOP','2 / 03')+head('the {glow}, the emoji labels.',92)
+  +`<div class="a" style="inset:0;filter:url(#mb)"><div style="position:absolute;inset:0;transform:translateX(-300px)">${S.tells()}</div></div>`,
+};
+const id=new URLSearchParams(location.search).get('f')||'1';
+document.getElementById('root').innerHTML=`<div class="f">${F[id]()}</div>`;
+document.fonts.ready.then(()=>{const hs=document.querySelectorAll('.hl');hs.forEach(h=>{let z=+h.dataset.s;if(!z)return;while(h.offsetHeight>z*1.14*2+12&&z>60){z-=4;h.style.fontSize=z+'px'}})});
+</script></body></html>

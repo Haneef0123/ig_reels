@@ -1,0 +1,1034 @@
+[
+{
+"w": "Claude",
+"start": 0.0,
+"end": 0.4,
+"phrase": 0
+},
+{
+"w": "can",
+"start": 0.4,
+"end": 0.62,
+"phrase": 0
+},
+{
+"w": "now",
+"start": 0.62,
+"end": 0.82,
+"phrase": 0
+},
+{
+"w": "fix",
+"start": 0.82,
+"end": 1.06,
+"phrase": 0
+},
+{
+"w": "your",
+"start": 1.06,
+"end": 1.28,
+"phrase": 0
+},
+{
+"w": "slow",
+"start": 1.28,
+"end": 1.6,
+"phrase": 0
+},
+{
+"w": "Wi-Fi",
+"start": 1.6,
+"end": 2.04,
+"phrase": 0
+},
+{
+"w": "and",
+"start": 2.04,
+"end": 2.24,
+"phrase": 1
+},
+{
+"w": "make",
+"start": 2.24,
+"end": 2.38,
+"phrase": 1
+},
+{
+"w": "it",
+"start": 2.38,
+"end": 2.56,
+"phrase": 1
+},
+{
+"w": "10",
+"start": 2.56,
+"end": 2.8,
+"phrase": 1
+},
+{
+"w": "times",
+"start": 2.8,
+"end": 3.16,
+"phrase": 1
+},
+{
+"w": "faster",
+"start": 3.16,
+"end": 3.54,
+"phrase": 1
+},
+{
+"w": "for",
+"start": 3.54,
+"end": 3.78,
+"phrase": 2
+},
+{
+"w": "absolutely",
+"start": 3.78,
+"end": 4.4,
+"phrase": 2
+},
+{
+"w": "free.",
+"start": 4.4,
+"end": 4.88,
+"phrase": 2
+},
+{
+"w": "Here's",
+"start": 5.28,
+"end": 5.46,
+"phrase": 3
+},
+{
+"w": "how",
+"start": 5.46,
+"end": 5.58,
+"phrase": 3
+},
+{
+"w": "it",
+"start": 5.58,
+"end": 5.7,
+"phrase": 3
+},
+{
+"w": "works.",
+"start": 5.7,
+"end": 5.94,
+"phrase": 3
+},
+{
+"w": "Open",
+"start": 6.34,
+"end": 6.48,
+"phrase": 4
+},
+{
+"w": "the",
+"start": 6.48,
+"end": 6.66,
+"phrase": 4
+},
+{
+"w": "Claude",
+"start": 6.66,
+"end": 6.94,
+"phrase": 4
+},
+{
+"w": "desktop",
+"start": 6.94,
+"end": 7.34,
+"phrase": 4
+},
+{
+"w": "app,",
+"start": 7.34,
+"end": 7.82,
+"phrase": 4
+},
+{
+"w": "switch",
+"start": 8.06,
+"end": 8.18,
+"phrase": 4
+},
+{
+"w": "to",
+"start": 8.18,
+"end": 8.44,
+"phrase": 4
+},
+{
+"w": "code,",
+"start": 8.44,
+"end": 8.7,
+"phrase": 4
+},
+{
+"w": "and",
+"start": 8.88,
+"end": 8.94,
+"phrase": 5
+},
+{
+"w": "say",
+"start": 8.94,
+"end": 9.14,
+"phrase": 5
+},
+{
+"w": "connect",
+"start": 9.14,
+"end": 9.44,
+"phrase": 5
+},
+{
+"w": "to",
+"start": 9.44,
+"end": 9.64,
+"phrase": 5
+},
+{
+"w": "my",
+"start": 9.64,
+"end": 9.78,
+"phrase": 5
+},
+{
+"w": "router",
+"start": 9.78,
+"end": 10.06,
+"phrase": 5
+},
+{
+"w": "and",
+"start": 10.06,
+"end": 10.3,
+"phrase": 6
+},
+{
+"w": "find",
+"start": 10.3,
+"end": 10.58,
+"phrase": 6
+},
+{
+"w": "everything",
+"start": 10.58,
+"end": 11.06,
+"phrase": 6
+},
+{
+"w": "slowing",
+"start": 11.06,
+"end": 11.52,
+"phrase": 6
+},
+{
+"w": "my",
+"start": 11.52,
+"end": 11.8,
+"phrase": 6
+},
+{
+"w": "Wi-Fi",
+"start": 11.8,
+"end": 12.14,
+"phrase": 6
+},
+{
+"w": "down.",
+"start": 12.14,
+"end": 12.46,
+"phrase": 6
+},
+{
+"w": "Claude",
+"start": 13.02,
+"end": 13.18,
+"phrase": 7
+},
+{
+"w": "finds",
+"start": 13.18,
+"end": 13.52,
+"phrase": 7
+},
+{
+"w": "your",
+"start": 13.52,
+"end": 13.74,
+"phrase": 7
+},
+{
+"w": "router",
+"start": 13.74,
+"end": 14.02,
+"phrase": 7
+},
+{
+"w": "on",
+"start": 14.02,
+"end": 14.24,
+"phrase": 7
+},
+{
+"w": "its",
+"start": 14.24,
+"end": 14.4,
+"phrase": 7
+},
+{
+"w": "own.",
+"start": 14.4,
+"end": 14.66,
+"phrase": 7
+},
+{
+"w": "All",
+"start": 15.04,
+"end": 15.14,
+"phrase": 8
+},
+{
+"w": "you",
+"start": 15.14,
+"end": 15.3,
+"phrase": 8
+},
+{
+"w": "have",
+"start": 15.3,
+"end": 15.44,
+"phrase": 8
+},
+{
+"w": "to",
+"start": 15.44,
+"end": 15.6,
+"phrase": 8
+},
+{
+"w": "do",
+"start": 15.6,
+"end": 15.76,
+"phrase": 8
+},
+{
+"w": "is",
+"start": 15.76,
+"end": 15.92,
+"phrase": 8
+},
+{
+"w": "type",
+"start": 15.92,
+"end": 16.2,
+"phrase": 8
+},
+{
+"w": "your",
+"start": 16.2,
+"end": 16.4,
+"phrase": 8
+},
+{
+"w": "router's",
+"start": 16.4,
+"end": 16.82,
+"phrase": 8
+},
+{
+"w": "admin",
+"start": 16.82,
+"end": 17.1,
+"phrase": 8
+},
+{
+"w": "password.",
+"start": 17.1,
+"end": 17.62,
+"phrase": 8
+},
+{
+"w": "Then",
+"start": 17.9,
+"end": 18.12,
+"phrase": 9
+},
+{
+"w": "it",
+"start": 18.12,
+"end": 18.24,
+"phrase": 9
+},
+{
+"w": "goes",
+"start": 18.24,
+"end": 18.44,
+"phrase": 9
+},
+{
+"w": "full",
+"start": 18.44,
+"end": 18.76,
+"phrase": 9
+},
+{
+"w": "detective.",
+"start": 18.76,
+"end": 19.12,
+"phrase": 9
+},
+{
+"w": "It",
+"start": 19.6,
+"end": 19.74,
+"phrase": 10
+},
+{
+"w": "runs",
+"start": 19.74,
+"end": 19.94,
+"phrase": 10
+},
+{
+"w": "a",
+"start": 19.94,
+"end": 20.1,
+"phrase": 10
+},
+{
+"w": "speed",
+"start": 20.1,
+"end": 20.36,
+"phrase": 10
+},
+{
+"w": "test,",
+"start": 20.36,
+"end": 20.7,
+"phrase": 10
+},
+{
+"w": "catches",
+"start": 20.94,
+"end": 21.22,
+"phrase": 10
+},
+{
+"w": "every",
+"start": 21.22,
+"end": 21.66,
+"phrase": 10
+},
+{
+"w": "app",
+"start": 21.66,
+"end": 21.96,
+"phrase": 10
+},
+{
+"w": "secretly",
+"start": 21.96,
+"end": 22.42,
+"phrase": 11
+},
+{
+"w": "eating",
+"start": 22.42,
+"end": 22.8,
+"phrase": 11
+},
+{
+"w": "your",
+"start": 22.8,
+"end": 23.02,
+"phrase": 11
+},
+{
+"w": "internet,",
+"start": 23.02,
+"end": 23.3,
+"phrase": 11
+},
+{
+"w": "and",
+"start": 23.46,
+"end": 23.66,
+"phrase": 12
+},
+{
+"w": "even",
+"start": 23.66,
+"end": 23.86,
+"phrase": 12
+},
+{
+"w": "checks",
+"start": 23.86,
+"end": 24.12,
+"phrase": 12
+},
+{
+"w": "if",
+"start": 24.12,
+"end": 24.36,
+"phrase": 12
+},
+{
+"w": "your",
+"start": 24.36,
+"end": 24.5,
+"phrase": 12
+},
+{
+"w": "neighbor's",
+"start": 24.5,
+"end": 24.9,
+"phrase": 12
+},
+{
+"w": "Wi-Fi",
+"start": 24.9,
+"end": 25.28,
+"phrase": 12
+},
+{
+"w": "is",
+"start": 25.28,
+"end": 25.48,
+"phrase": 13
+},
+{
+"w": "crowding",
+"start": 25.48,
+"end": 25.92,
+"phrase": 13
+},
+{
+"w": "the",
+"start": 25.92,
+"end": 26.04,
+"phrase": 13
+},
+{
+"w": "same",
+"start": 26.04,
+"end": 26.26,
+"phrase": 13
+},
+{
+"w": "channel",
+"start": 26.26,
+"end": 26.56,
+"phrase": 13
+},
+{
+"w": "as",
+"start": 26.56,
+"end": 26.82,
+"phrase": 13
+},
+{
+"w": "yours.",
+"start": 26.82,
+"end": 27.08,
+"phrase": 13
+},
+{
+"w": "Mine",
+"start": 27.82,
+"end": 27.84,
+"phrase": 14
+},
+{
+"w": "found",
+"start": 27.84,
+"end": 28.14,
+"phrase": 14
+},
+{
+"w": "23",
+"start": 28.14,
+"end": 28.86,
+"phrase": 14
+},
+{
+"w": "fixes.",
+"start": 28.86,
+"end": 29.22,
+"phrase": 14
+},
+{
+"w": "Then",
+"start": 29.54,
+"end": 29.76,
+"phrase": 15
+},
+{
+"w": "it",
+"start": 29.76,
+"end": 29.86,
+"phrase": 15
+},
+{
+"w": "asked",
+"start": 29.86,
+"end": 30.14,
+"phrase": 15
+},
+{
+"w": "before",
+"start": 30.14,
+"end": 30.54,
+"phrase": 15
+},
+{
+"w": "touching",
+"start": 30.54,
+"end": 30.88,
+"phrase": 15
+},
+{
+"w": "anything.",
+"start": 30.88,
+"end": 31.34,
+"phrase": 15
+},
+{
+"w": "It",
+"start": 31.64,
+"end": 31.72,
+"phrase": 16
+},
+{
+"w": "fixed",
+"start": 31.72,
+"end": 31.98,
+"phrase": 16
+},
+{
+"w": "every",
+"start": 31.98,
+"end": 32.34,
+"phrase": 16
+},
+{
+"w": "single",
+"start": 32.34,
+"end": 32.64,
+"phrase": 16
+},
+{
+"w": "one,",
+"start": 32.64,
+"end": 32.92,
+"phrase": 16
+},
+{
+"w": "ran",
+"start": 33.1,
+"end": 33.28,
+"phrase": 16
+},
+{
+"w": "the",
+"start": 33.28,
+"end": 33.44,
+"phrase": 16
+},
+{
+"w": "speed",
+"start": 33.44,
+"end": 33.66,
+"phrase": 16
+},
+{
+"w": "test",
+"start": 33.66,
+"end": 33.9,
+"phrase": 16
+},
+{
+"w": "again,",
+"start": 33.9,
+"end": 34.2,
+"phrase": 16
+},
+{
+"w": "and",
+"start": 34.48,
+"end": 34.6,
+"phrase": 17
+},
+{
+"w": "boom,",
+"start": 34.6,
+"end": 34.92,
+"phrase": 17
+},
+{
+"w": "my",
+"start": 35.14,
+"end": 35.2,
+"phrase": 17
+},
+{
+"w": "Wi-Fi",
+"start": 35.2,
+"end": 35.6,
+"phrase": 17
+},
+{
+"w": "speed",
+"start": 35.6,
+"end": 35.9,
+"phrase": 17
+},
+{
+"w": "literally",
+"start": 35.9,
+"end": 36.38,
+"phrase": 17
+},
+{
+"w": "doubled.",
+"start": 36.38,
+"end": 36.76,
+"phrase": 17
+},
+{
+"w": "But",
+"start": 37.08,
+"end": 37.24,
+"phrase": 18
+},
+{
+"w": "the",
+"start": 37.24,
+"end": 37.38,
+"phrase": 18
+},
+{
+"w": "craziest",
+"start": 37.38,
+"end": 37.86,
+"phrase": 18
+},
+{
+"w": "part?",
+"start": 37.86,
+"end": 38.14,
+"phrase": 18
+},
+{
+"w": "Show",
+"start": 38.5,
+"end": 38.72,
+"phrase": 19
+},
+{
+"w": "me",
+"start": 38.72,
+"end": 38.88,
+"phrase": 19
+},
+{
+"w": "every",
+"start": 38.88,
+"end": 39.22,
+"phrase": 19
+},
+{
+"w": "device",
+"start": 39.22,
+"end": 39.56,
+"phrase": 19
+},
+{
+"w": "on",
+"start": 39.56,
+"end": 39.76,
+"phrase": 19
+},
+{
+"w": "my",
+"start": 39.76,
+"end": 39.9,
+"phrase": 19
+},
+{
+"w": "Wi-Fi",
+"start": 39.9,
+"end": 40.3,
+"phrase": 19
+},
+{
+"w": "and",
+"start": 40.3,
+"end": 40.5,
+"phrase": 20
+},
+{
+"w": "flag",
+"start": 40.5,
+"end": 40.78,
+"phrase": 20
+},
+{
+"w": "anything",
+"start": 40.78,
+"end": 41.26,
+"phrase": 20
+},
+{
+"w": "I",
+"start": 41.26,
+"end": 41.56,
+"phrase": 20
+},
+{
+"w": "don't",
+"start": 41.56,
+"end": 41.84,
+"phrase": 20
+},
+{
+"w": "recognize.",
+"start": 41.84,
+"end": 42.22,
+"phrase": 20
+},
+{
+"w": "It",
+"start": 42.66,
+"end": 42.74,
+"phrase": 21
+},
+{
+"w": "found",
+"start": 42.74,
+"end": 42.98,
+"phrase": 21
+},
+{
+"w": "two",
+"start": 42.98,
+"end": 43.3,
+"phrase": 21
+},
+{
+"w": "devices",
+"start": 43.3,
+"end": 43.7,
+"phrase": 21
+},
+{
+"w": "that",
+"start": 43.7,
+"end": 43.96,
+"phrase": 21
+},
+{
+"w": "weren't",
+"start": 43.96,
+"end": 44.22,
+"phrase": 21
+},
+{
+"w": "mine.",
+"start": 44.22,
+"end": 44.44,
+"phrase": 21
+},
+{
+"w": "Someone's",
+"start": 44.72,
+"end": 45.04,
+"phrase": 22
+},
+{
+"w": "been",
+"start": 45.04,
+"end": 45.16,
+"phrase": 22
+},
+{
+"w": "using",
+"start": 45.16,
+"end": 45.42,
+"phrase": 22
+},
+{
+"w": "my",
+"start": 45.42,
+"end": 45.68,
+"phrase": 22
+},
+{
+"w": "Wi-Fi",
+"start": 45.68,
+"end": 46.12,
+"phrase": 22
+},
+{
+"w": "for",
+"start": 46.12,
+"end": 46.32,
+"phrase": 22
+},
+{
+"w": "free.",
+"start": 46.32,
+"end": 46.64,
+"phrase": 22
+},
+{
+"w": "I",
+"start": 47.0,
+"end": 47.12,
+"phrase": 23
+},
+{
+"w": "picked",
+"start": 47.12,
+"end": 47.28,
+"phrase": 23
+},
+{
+"w": "the",
+"start": 47.28,
+"end": 47.5,
+"phrase": 23
+},
+{
+"w": "ones",
+"start": 47.5,
+"end": 47.64,
+"phrase": 23
+},
+{
+"w": "I",
+"start": 47.64,
+"end": 47.84,
+"phrase": 23
+},
+{
+"w": "knew",
+"start": 47.84,
+"end": 48.08,
+"phrase": 23
+},
+{
+"w": "and",
+"start": 48.08,
+"end": 48.4,
+"phrase": 23
+},
+{
+"w": "Claude",
+"start": 48.4,
+"end": 48.7,
+"phrase": 23
+},
+{
+"w": "blocked",
+"start": 48.7,
+"end": 49.04,
+"phrase": 23
+},
+{
+"w": "the",
+"start": 49.04,
+"end": 49.26,
+"phrase": 23
+},
+{
+"w": "rest.",
+"start": 49.26,
+"end": 49.5,
+"phrase": 23
+},
+{
+"w": "For",
+"start": 49.8,
+"end": 49.9,
+"phrase": 24
+},
+{
+"w": "the",
+"start": 49.9,
+"end": 50.08,
+"phrase": 24
+},
+{
+"w": "step-by-step",
+"start": 50.08,
+"end": 50.62,
+"phrase": 24
+},
+{
+"w": "guide,",
+"start": 50.62,
+"end": 51.0,
+"phrase": 24
+},
+{
+"w": "just",
+"start": 51.32,
+"end": 51.48,
+"phrase": 24
+},
+{
+"w": "comment",
+"start": 51.48,
+"end": 51.84,
+"phrase": 24
+},
+{
+"w": "Wi-Fi,",
+"start": 51.84,
+"end": 52.38,
+"phrase": 24
+},
+{
+"w": "and",
+"start": 52.62,
+"end": 52.74,
+"phrase": 25
+},
+{
+"w": "I'll",
+"start": 52.74,
+"end": 52.92,
+"phrase": 25
+},
+{
+"w": "DM",
+"start": 52.92,
+"end": 53.08,
+"phrase": 25
+},
+{
+"w": "it",
+"start": 53.08,
+"end": 53.28,
+"phrase": 25
+},
+{
+"w": "to",
+"start": 53.28,
+"end": 53.42,
+"phrase": 25
+},
+{
+"w": "you.",
+"start": 53.42,
+"end": 53.58,
+"phrase": 25
+}
+]

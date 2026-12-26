@@ -1,0 +1,11 @@
+This new model from Google can predict the future.
+It's called TimesFM, which stands for Time Series Foundation Model.
+And here's how it works.
+You know how ChatGPT reads a sentence and guesses the next word?
+TimesFM does the same thing, but with numbers.
+So it reads your past data as small chunks, and predicts the chunks that come next.
+Google trained it on billions of real-world data points.
+So it already understands trends, weekly cycles, and seasonal spikes.
+That's why you can forecast sales, plan inventory, predict traffic, or even electricity demand.
+And it works right inside BigQuery, and in Sheets through BigQuery.
+Comment future, and I'll send you the repo. Follow for more AI tools like this.

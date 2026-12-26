@@ -1,0 +1,103 @@
+<!doctype html>
+<!-- claude_wifi covers — house look. ?c=A paper hook · ?c=B salmon 10× · ?c=C dark 23 fixes.
+     1080×1920; the message sits inside the 4:5 centre (y 285–1635) so the profile-grid crop keeps it. -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Jakarta;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/PlusJakartaSans.ttf");font-weight:200 800}
+@font-face{font-family:GMono;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/GeistMonoVar.ttf")}
+@font-face{font-family:InterH;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/InterTight-400.ttf")}
+:root{--ink:#1A1A1E;--sub:#6E6B64;--lead:#8A8780;--pk:#F4A884;--pkl:#E0875F;--pki:#C8693F;--pkd:#97533C;--cream:#F5EFEA;--gr:#3FB950}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:Jakarta,sans-serif;color:var(--ink)}
+.a{position:absolute}
+.mono{font-family:GMono,monospace}
+.chip{background:var(--pk);border-radius:.18em;padding:.02em .12em;color:var(--ink);font-weight:800;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.kick{left:0;right:0;top:330px;text-align:center;font-family:InterH;font-size:25px;letter-spacing:.45em}
+.foot{left:0;right:0;top:1552px;text-align:center;font-family:GMono;font-size:24px}
+</style></head><body>
+<div id="root"></div>
+<script>
+const GRAIN = `url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .47  0 0 0 0 .44  0 0 0 .4 0'/></filter><rect width='260' height='260' filter='url(%23n)'/></svg>")`;
+const corners = (o=-15)=>`<i style="position:absolute;left:${o}px;top:${o}px;width:22px;height:22px;background:#1A1A1E;border-radius:3px"></i>
+<i style="position:absolute;right:${o}px;top:${o}px;width:22px;height:22px;background:#1A1A1E;border-radius:3px"></i>
+<i style="position:absolute;left:${o}px;bottom:${o}px;width:22px;height:22px;background:#1A1A1E;border-radius:3px"></i>
+<i style="position:absolute;right:${o}px;bottom:${o}px;width:22px;height:22px;background:#1A1A1E;border-radius:3px"></i>`;
+
+const V = {
+  /* ---- A · paper, the hook + the before/after gauge -------------------- */
+  1: () => `
+  <div class="a" style="inset:0;background:linear-gradient(176deg,#E9E7E3,#D9D6D0)"></div>
+  <div class="a" style="inset:0;background-image:linear-gradient(rgba(20,20,22,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(20,20,22,.06) 1px,transparent 1px);background-size:64px 64px"></div>
+  <div class="a" style="left:-220px;top:420px;width:1520px;height:1200px;background:radial-gradient(closest-side,rgba(240,190,160,.4),rgba(240,190,160,0))"></div>
+  <div class="a" style="inset:0;opacity:.22;mix-blend-mode:multiply;background-image:${GRAIN}"></div>
+
+  <div class="a kick" style="color:#8A8780">HANEEFBUILDS.AI</div>
+
+  <!-- headline: house rule — lead grey words, one salmon chip -->
+  <div class="a" style="left:56px;right:56px;top:420px;text-align:center;font-size:126px;font-weight:600;line-height:1.12;letter-spacing:-.04em;color:#55514A">Claude fixed my
+    <br><span class="chip">slow Wi-Fi</span></div>
+
+  <!-- the speed card, settled and slightly tilted, the camera's subject -->
+  <div class="a" style="left:90px;top:806px;width:900px;transform:rotate(-1.4deg);background:#fff;border:2px solid #E2DFDA;border-radius:30px;box-shadow:0 44px 84px -34px rgba(70,58,46,.45);padding:34px 38px 30px">
+    <div style="display:flex;align-items:center;gap:14px;padding-bottom:22px;border-bottom:2px solid #EFECE7">
+      <span class="mono" style="font-size:25px;letter-spacing:.14em;color:#6E6B64">HOME WI-FI</span>
+      <span style="margin-left:auto;display:inline-flex;align-items:center;gap:9px;background:#FCEFE8;border:2px solid #F2C9B4;border-radius:24px;padding:6px 16px"><span style="width:10px;height:10px;border-radius:50%;background:#F4A884"></span><span class="mono" style="font-size:21px;color:#97533C">was slow</span></span>
+    </div>
+    <div style="display:flex;align-items:center;gap:20px;padding:26px 0 4px">
+      <span style="display:flex;align-items:baseline;gap:11px;width:224px"><span class="mono" style="font-size:21px;color:#8A8780">before</span><span style="font-size:34px;font-weight:800;letter-spacing:-.03em;color:#8A8780">9</span><span class="mono" style="font-size:21px;color:#8A8780">Mbps</span></span>
+      <span style="flex:1;height:6px;border-radius:3px;background:linear-gradient(90deg,#D9D6D0,#F4A884)"></span>
+      <span style="display:flex;align-items:baseline;gap:12px"><span class="mono" style="font-size:21px;color:#6E6B64">after</span><span style="font-size:44px;font-weight:800;letter-spacing:-.04em">94</span><span class="mono" style="font-size:24px;color:#6E6B64">Mbps</span></span>
+    </div>
+  </div>
+
+  <div class="a mono" style="left:0;right:0;top:1428px;text-align:center;font-size:27px;color:#6E6B64">one prompt <span style="color:#D9D6D0">·</span> router audit <span style="color:#D9D6D0">·</span> 23 fixes</div>
+  <div class="a foot" style="color:#8A8780">● recreated demo · not affiliated with Anthropic</div>`,
+
+  /* ---- B · salmon, the result ------------------------------------------ */
+  2: () => `
+  <div class="a" style="inset:0;background:radial-gradient(88% 58% at 50% 44%,#F7B896,#F4A884 46%,#E48F69 100%)"></div>
+  <div class="a" style="inset:0;background-image:linear-gradient(rgba(120,50,20,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(120,50,20,.10) 1px,transparent 1px);background-size:64px 64px"></div>
+  <div class="a" style="left:-220px;top:380px;width:1520px;height:1180px;background:radial-gradient(closest-side,rgba(255,228,208,.5),rgba(255,228,208,0))"></div>
+  <div class="a" style="inset:0;opacity:.26;mix-blend-mode:multiply;background-image:${GRAIN}"></div>
+
+  <div class="a kick" style="color:#7d4430">HANEEFBUILDS.AI</div>
+
+  <div class="a mono" style="left:0;right:0;top:404px;text-align:center;font-size:28px;letter-spacing:.2em;color:#7d4430">THE RESULT</div>
+  <div class="a" style="left:0;right:0;top:450px;text-align:center;font-weight:800;font-size:400px;line-height:.8;letter-spacing:-.075em;color:#1A1A1E">10×</div>
+  <div class="a" style="left:0;right:0;top:830px;text-align:center;font-weight:800;font-size:126px;line-height:1;letter-spacing:-.05em;color:#1A1A1E">faster Wi-Fi</div>
+
+  <div class="a" style="left:376px;top:1018px;width:328px;height:210px;background:#FBF6F1;border:3px solid #1A1A1E;border-radius:24px;transform:rotate(-2.5deg);box-shadow:0 34px 60px -26px rgba(120,50,20,.55)">
+    ${corners(-13)}
+    <div style="position:absolute;left:0;right:0;top:44px;text-align:center;font-size:118px;font-weight:800;letter-spacing:-.06em;line-height:1">$0</div>
+    <div class="mono" style="position:absolute;left:0;right:0;top:160px;text-align:center;font-size:21px;letter-spacing:.16em;color:#7d4430">FOR FREE</div>
+  </div>
+
+  <div class="a mono" style="left:0;right:0;top:1290px;text-align:center;font-size:27px;color:#7d4430">one prompt <span style="opacity:.45">·</span> no new app <span style="opacity:.45">·</span> Claude Code</div>
+  <div class="a foot" style="color:#7d4430;opacity:.9">● recreated demo · not affiliated with Anthropic</div>`,
+
+  /* ---- C · dark, the number ------------------------------------------- */
+  3: () => `
+  <div class="a" style="inset:0;background:radial-gradient(78% 52% at 50% 42%,#3A322C,#2A2521 56%,#1B1714 100%)"></div>
+  <div class="a" style="inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:64px 64px"></div>
+  <div class="a" style="inset:0;opacity:.22;mix-blend-mode:screen;background-image:${GRAIN}"></div>
+
+  <div class="a kick" style="color:#9A948B">HANEEFBUILDS.AI</div>
+
+  <div class="a mono" style="left:0;right:0;top:462px;text-align:center;font-size:27px;letter-spacing:.2em;color:#F4A884">ROUTER AUDIT · MY RUN</div>
+  <div class="a" style="left:0;right:0;top:506px;text-align:center;font-weight:800;font-size:404px;line-height:.8;letter-spacing:-.075em;color:#F5EFEA">23</div>
+  <div class="a" style="left:0;right:0;top:886px;text-align:center;font-weight:800;font-size:132px;line-height:1;letter-spacing:-.05em;color:#F5EFEA">fixes</div>
+
+  <div class="a" style="left:0;right:0;top:1084px;text-align:center">
+    <span style="display:inline-flex;align-items:center;gap:14px;background:rgba(63,185,80,.14);border:2px solid rgba(63,185,80,.5);border-radius:40px;padding:14px 30px">
+      <span style="width:34px;height:34px;border-radius:17px;background:#3FB950;display:grid;place-items:center;font-size:22px;color:#0E1A10;font-weight:800">✓</span>
+      <span class="mono" style="font-size:27px;color:#CFEAD2">23 / 23 approved</span>
+    </span>
+  </div>
+
+  <div class="a mono" style="left:0;right:0;top:1232px;text-align:center;font-size:27px;color:#C9C4BC">it asked first <span style="color:#6E6B64">·</span> then fixed every one</div>
+  <div class="a foot" style="color:#8A8780">● recreated demo · not affiliated with Anthropic</div>`,
+};
+const c = new URLSearchParams(location.search).get("c") || "A";
+document.getElementById("root").innerHTML = V[{A:1,B:2,C:3}[c] || 1]();
+</script>
+</body></html>

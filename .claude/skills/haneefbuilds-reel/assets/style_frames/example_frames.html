@@ -1,0 +1,138 @@
+<!doctype html>
+<!-- Style frames v2: haneefbuilds palette/theme (reel_playbook/01_style_guide.md tokens) framed like the McDonald's
+     Remotion reel (camera pushed in, full-bleed beats, motion blur). Render one: frames.html?f=1 … 8. -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Jakarta;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/PlusJakartaSans.ttf");font-weight:200 800}
+@font-face{font-family:GMono;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/GeistMonoVar.ttf")}
+@font-face{font-family:InterH;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/InterTight-400.ttf")}
+:root{--ink:#1A1A1E;--sub:#6E6B64;--lead:#8A8780;--pk:#F4A884;--pkl:#E0875F;--pki:#C8693F;--pkd:#97533C;--gr:#3FB950;--grt:#1E7A36;--dark:#2C2724}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#000}
+.f{position:absolute;inset:0;overflow:hidden;font-family:Jakarta,sans-serif;color:var(--ink)}
+.a{position:absolute}
+.mono{font-family:GMono,monospace}
+.bg-paper{background:linear-gradient(176deg,#E9E7E3,#D9D6D0)}
+.bg-salmon{background:radial-gradient(90% 60% at 50% 45%,#F7B896,#F4A884 45%,#E48F69 100%)}
+.bg-dark{background:radial-gradient(80% 55% at 50% 52%,#3b332e,#2C2724 55%,#1f1b19 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(var(--gl) 1px,transparent 1px),linear-gradient(90deg,var(--gl) 1px,transparent 1px);background-size:64px 64px}
+.glow{position:absolute;left:-200px;top:500px;width:1480px;height:1200px;background:radial-gradient(closest-side,rgba(240,190,160,.38),rgba(240,190,160,0))}
+.grain{position:absolute;inset:0;opacity:.28;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .47  0 0 0 0 .44  0 0 0 .4 0'/></filter><rect width='260' height='260' filter='url(%23n)'/></svg>")}
+.lc{background:#fff;border:2px solid #E2DFDA;border-radius:30px;box-shadow:0 34px 70px -24px rgba(70,58,46,.30),0 10px 24px -8px rgba(70,58,46,.12)}
+.bar{display:flex;align-items:center;height:84px;padding:0 30px;border-bottom:2px solid #EFECE7;position:relative}
+.dots i{display:inline-block;width:18px;height:18px;border-radius:50%;margin-right:10px}
+.bar .t{position:absolute;left:0;right:0;text-align:center;font-size:30px;font-weight:600;color:#3a3833;display:flex;justify-content:center;align-items:center;gap:12px}
+.pill{display:inline-flex;align-items:center;gap:12px;background:#fff;border-radius:40px;padding:12px 26px;font-family:GMono;font-size:26px;box-shadow:0 8px 20px -8px rgba(70,58,46,.25)}
+.dot{width:12px;height:12px;border-radius:50%}
+.tag{display:inline-flex;align-items:center;gap:10px;border-radius:30px;padding:10px 24px;font-family:GMono;font-size:28px}
+.chip{background:var(--pk);border-radius:.2em;padding:0 .14em;color:var(--ink);font-weight:800}
+.box{position:relative;display:inline-block;outline:3px solid var(--pkl);outline-offset:4px;padding:0 .06em;font-weight:800;color:var(--ink);background:rgba(244,168,132,.10)}
+.box i{position:absolute;width:13px;height:13px;background:var(--pkl)}
+.ticks i{position:absolute;width:22px;height:22px;background:var(--pkl);border-radius:3px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><filter id="mb" x="-30%" y="-5%" width="160%" height="110%"><feGaussianBlur stdDeviation="26 0"/></filter></svg>
+<div id="root"></div>
+<script>
+// ---------- shared pieces ----------
+const corner=(o=-10)=>`<i style="left:${o}px;top:${o}px"></i><i style="right:${o}px;top:${o}px"></i><i style="left:${o}px;bottom:${o}px"></i><i style="right:${o}px;bottom:${o}px"></i>`;
+// headline: {chip} [box] — other words are lead grey
+function head(s,size=92,lead='var(--lead)',key='var(--ink)'){
+  const html=s.replace(/\{([^}]+)\}/g,(_,w)=>`<span class="chip">${w}</span>`)
+              .replace(/\[([^\]]+)\]/g,(_,w)=>`<span class="box" style="color:${key}">${w}${corner(-11)}</span>`);
+  return `<div class="a hl" data-s="${size}" style="left:60px;right:60px;top:250px;text-align:center;font-size:${size}px;font-weight:600;line-height:1.14;letter-spacing:-.035em;color:${lead}">${html}</div>`}
+function chrome(theme,tag,pill,pillDot='var(--pk)'){
+  const c={paper:{h:'#8A8780',t:'#6E6B64',gl:'rgba(20,20,22,.06)'},salmon:{h:'#97533C',t:'#7d4430',gl:'rgba(120,50,20,.10)'},dark:{h:'#8A8780',t:'#9a948b',gl:'rgba(255,255,255,.045)'}}[theme];
+  return `<div class="bg-${theme} a" style="inset:0"></div><div class="grid" style="--gl:${c.gl}"></div>${theme==='paper'?'<div class="glow"></div>':''}<div class="grain"></div>
+  <div class="a" style="left:0;right:0;top:192px;text-align:center;font-family:InterH;font-size:24px;letter-spacing:.45em;color:${c.h};opacity:.85">HANEEFBUILDS.AI</div>
+  <div class="a mono" style="left:80px;top:548px;display:flex;align-items:center;gap:14px;font-size:26px;letter-spacing:.12em;color:${c.t}"><span style="width:14px;height:14px;background:${theme==='salmon'?'#97533C':'var(--pk)'}"></span>${tag}</div>
+  <div class="a" style="right:80px;top:530px"><span class="pill"><span class="dot" style="background:${pillDot}"></span>${pill}</span></div>
+  <div class="a mono" style="left:0;right:0;top:1640px;text-align:center;font-size:24px;color:${c.t}">● recreated demo</div>`}
+const bar=(t,icon='')=>`<div class="bar"><span class="dots"><i style="background:#EE9A92"></i><i style="background:#EED38E"></i><i style="background:#CFCBC4"></i></span><div class="t mono">${icon}${t}</div></div>`;
+const av=(t,s=72,bg='linear-gradient(135deg,#F7C3A6,#E48F69)')=>`<span style="display:inline-grid;place-items:center;width:${s}px;height:${s}px;border-radius:50%;background:${bg};font-weight:800;font-size:${s*.36}px;color:#3a1f12;flex:none">${t}</span>`;
+const claude=(s,c='#C8693F')=>{let r='';for(let k=0;k<12;k++)r+=`<rect x="-6" y="-46" width="12" height="${k%2?32:42}" rx="6" fill="${c}" transform="rotate(${k*30})"/>`;return `<svg width="${s}" height="${s}" viewBox="-50 -50 100 100">${r}</svg>`};
+const repoIcon=`<svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#C8693F" stroke-width="2"><path d="M5 4h11a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2z"/><path d="M5 18a2 2 0 0 1 2-2h11"/></svg>`;
+const star=s=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z" fill="#F4A884" stroke="#E0875F" stroke-width="1.2"/></svg>`;
+const green=t=>`<span class="tag" style="background:#E8F5EA;color:var(--grt);border:2px solid #BfE3C6">${t}</span>`;
+const grey=t=>`<span class="tag" style="background:#F2F0EC;color:#5a574f;border:2px solid #E2DFDA">${t}</span>`;
+const CREDIT='@haneefbuilds.ai · spec ad · not affiliated with Ootto';
+
+// ---------- stages (the part the camera moves) ----------
+const S={
+s1:()=>`<div class="a lc" style="left:40px;top:640px;width:1000px;transform:rotate(-1.6deg) scale(1.02);transform-origin:50% 0">
+  ${bar('github')}
+  <div style="padding:44px 56px 50px">
+   <div class="mono" style="display:flex;align-items:center;gap:14px;font-size:30px;color:#6E6B64">${repoIcon} Ootto-AI / <b style="color:#1A1A1E">claude-content-skills</b></div>
+   <div style="font-size:86px;font-weight:800;letter-spacing:-.045em;margin-top:22px;line-height:1">Claude Content Skills</div>
+   <div style="font-size:36px;color:#6E6B64;margin-top:14px">An Instagram content team, as Claude skills.</div>
+   <div style="height:2px;background:#EFECE7;margin:34px 0"></div>
+   <div style="display:flex;align-items:baseline;gap:20px">${star(80)}<span style="font-size:150px;font-weight:800;letter-spacing:-.05em;line-height:.9">520</span><span style="font-size:40px;color:#6E6B64;font-weight:600">stars</span>
+     <span style="margin-left:auto;font-size:64px;font-weight:800">81 <span style="font-size:34px;color:#6E6B64;font-weight:600">forks</span></span></div>
+   <svg width="888" height="120" viewBox="0 0 888 120" style="margin-top:20px"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4A884" stop-opacity=".45"/><stop offset="1" stop-color="#F4A884" stop-opacity="0"/></linearGradient></defs>
+    <path d="M0 112 C150 108 260 100 380 84 S600 50 700 30 S820 12 888 6 L888 120 L0 120Z" fill="url(#sg)"/><path d="M0 112 C150 108 260 100 380 84 S600 50 700 30 S820 12 888 6" stroke="#E0875F" stroke-width="6" fill="none"/></svg>
+   <div style="display:flex;gap:16px;margin-top:24px">${green('MIT · free')}${grey('Claude plugin')}${grey('open source')}</div></div></div>`,
+s2:()=>`<div class="a ticks" style="left:70px;top:700px;width:940px;height:620px;border:4px solid #97533C;border-radius:14px">${corner(-13)}
+  <div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;font-weight:800;font-size:210px;line-height:.92;letter-spacing:-.06em;color:#1A1A1E"><div>Content</div><div>Skills</div></div></div>
+  <div class="a" style="left:0;right:0;top:1380px;text-align:center"><span class="pill" style="font-size:30px;padding:16px 32px"><span class="dot" style="background:#97533C"></span>/plugin install claude-content-skills</span></div>`,
+s3:()=>{let g='';const n=['strategist','hooks','scripter','editor','comments','dm-writer','trends','captions','reels'];
+  for(let i=0;i<54;i++){const l=i>=50?(i-49)/5:1;const sh=['#F4A884','#EC9A75','#F6B596','#E48F69'][(i*7)%4];
+   g+=`<div style="width:86px;height:86px;border-radius:16px;background:linear-gradient(160deg,${sh},#E0875F);opacity:${l};transform:scale(${.6+.4*l});display:grid;place-items:center;box-shadow:0 6px 14px -6px rgba(151,83,60,.5)"><svg width="34" height="34" viewBox="0 0 24 24" fill="#fff" opacity=".9"><path d="M8 5v14l11-7z"/></svg></div>`}
+  return `<div class="a lc" style="left:50px;top:640px;width:980px;height:960px;transform:scale(1.03);transform-origin:50% 0">
+   <div style="display:flex;align-items:flex-end;gap:26px;padding:44px 56px 10px"><span style="font-size:230px;font-weight:800;letter-spacing:-.06em;line-height:.8">54</span>
+    <div style="padding-bottom:16px"><div style="font-size:58px;font-weight:800;letter-spacing:-.03em">AI specialists</div><div class="mono" style="font-size:28px;color:#6E6B64;margin-top:6px">skills/ · loading…</div></div></div>
+   <div style="display:grid;grid-template-columns:repeat(9,86px);gap:16px;justify-content:center;margin-top:40px">${g}</div></div>`},
+s4:()=>{const roles=['Strategist','Hook writer','Scripter','Editor','Comments'],xs=[150,345,540,735,930];
+  let paths='',pills='';xs.forEach((x,i)=>{paths+=`<path d="M540 760 C540 820 ${x} 790 ${x} 862" stroke="#E0875F" stroke-width="5" fill="none" stroke-linecap="round" ${i===0?'':'opacity=".55"'}/><path d="M${x-11} 848 L${x} 866 L${x+11} 848" stroke="#E0875F" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" ${i===0?'':'opacity=".55"'}/>`;
+   pills+=`<div class="a" style="left:${x-88}px;top:880px;width:176px;text-align:center"><span style="display:inline-block;padding:14px 0;width:176px;border-radius:40px;font-size:25px;font-weight:800;${i===0?'background:#F4A884;color:#1A1A1E;transform:scale(1.12);box-shadow:0 10px 24px -8px rgba(151,83,60,.55)':'background:#fff;color:#6E6B64;box-shadow:0 8px 20px -10px rgba(70,58,46,.3)'}">${roles[i]}</span></div>`});
+  return `<svg class="a" style="left:0;top:0" width="1080" height="1920">${paths}<path d="M150 950 C150 1010 200 1020 200 1060" stroke="#E0875F" stroke-width="5" fill="none" stroke-dasharray="2 12" stroke-linecap="round"/></svg>
+  <div class="a" style="left:480px;top:640px;width:120px;height:120px;border-radius:50%;background:#1A1A1E;display:grid;place-items:center;color:#fff;font-weight:800;font-size:38px;box-shadow:0 14px 30px -10px rgba(0,0,0,.5)">you</div>
+  ${pills}
+  <div class="a lc" style="left:70px;top:1070px;width:940px;padding:40px 46px;transform:rotate(1.2deg)">
+   <div style="display:flex;align-items:center;gap:22px">${av('ST',92)}<div><div style="font-size:58px;font-weight:800;letter-spacing:-.03em;line-height:1">Strategist</div><div class="mono" style="font-size:28px;color:#6E6B64;margin-top:8px">/trend-spotter</div></div>
+    <span class="tag" style="margin-left:auto;background:#F2F0EC;color:#6E6B64;font-size:24px">example data</span></div>
+   <div style="display:flex;align-items:center;gap:20px;margin-top:30px"><span class="chip" style="font-size:40px;padding:6px 18px">#yourniche</span><span style="font-size:52px;font-weight:800;color:#C8693F">↑ blowing up</span></div>
+   <svg width="848" height="150" viewBox="0 0 848 150" style="margin-top:22px"><path d="M0 140 L120 128 L220 132 L330 110 L430 116 L540 80 L640 70 L740 30 L848 10" stroke="#E0875F" stroke-width="7" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="848" cy="10" r="10" fill="#E0875F"/></svg></div>`},
+s5:()=>`<div class="a lc" style="left:50px;top:640px;width:980px;transform:rotate(-1deg)">${bar('Claude',claude(34))}
+   <div style="padding:36px 44px 40px"><div class="mono" style="border:3px solid #E0875F;border-radius:22px;padding:28px 30px;font-size:34px;line-height:1.5;background:#FBF8F4;box-shadow:0 0 0 8px rgba(244,168,132,.18)">
+    <span style="color:#C8693F">&gt;</span> /plugin install<br>&nbsp;&nbsp;claude-content-skills<span style="color:#E0875F">|</span></div>
+    <div style="display:flex;gap:14px;margin-top:24px">${green('✓ installed')}${grey('Claude Code')}</div></div></div>
+  <svg class="a" style="left:0;top:0" width="1080" height="1920"><path d="M300 1060 C300 1180 430 1150 430 1250" stroke="#E0875F" stroke-width="6" fill="none" stroke-linecap="round"/>
+   <path d="M560 1290 C700 1290 680 1180 790 1150" stroke="#E0875F" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M772 1140 L794 1149 L780 1168" stroke="#E0875F" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div class="a" style="left:300px;top:1250px"><span class="pill" style="font-size:34px;font-family:Jakarta;font-weight:800;padding:18px 34px"><span class="dot" style="background:#F4A884;width:16px;height:16px"></span>Ootto</span>
+   <div style="margin-top:14px;text-align:center"><span class="tag" style="background:#F2F0EC;color:#6E6B64;font-size:24px">paid add-on</span></div></div>
+  <div class="a" style="left:690px;top:1080px;width:320px;height:520px;border-radius:44px;border:8px solid #fff;background:linear-gradient(165deg,#F6C6AB,#E9A07F 60%,#E0875F);box-shadow:0 30px 60px -20px rgba(120,60,30,.45);transform:rotate(4deg);padding:26px">
+   <div style="display:flex;align-items:center;gap:12px">${av('you',58,'#fff')}<span style="font-weight:800;font-size:26px;color:#3a1f12">your.brand</span></div>
+   <div style="margin:40px auto 0;width:110px;height:110px;border-radius:50%;background:#fff;display:grid;place-items:center"><svg width="44" height="44" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#1A1A1E"/></svg></div>
+   <div style="height:14px;border-radius:7px;background:rgba(255,255,255,.75);margin:56px 20px 0"></div><div style="height:14px;border-radius:7px;background:rgba(255,255,255,.55);margin:14px 50px 0"></div>
+   <div style="position:absolute;left:22px;bottom:24px"><span class="tag" style="background:#fff;color:var(--grt);font-size:26px;font-weight:700">posted ✓</span></div></div>`,
+s6:()=>`<div class="a mono" style="left:0;right:0;top:800px;text-align:center;font-size:32px;letter-spacing:.32em;color:#9a948b">AN INSTAGRAM AGENCY</div>
+  <div class="a" style="left:0;right:0;top:860px;text-align:center;font-weight:800;font-size:330px;letter-spacing:-.06em;color:#F5EFEA;line-height:1">Boss<span style="display:inline-block;width:62px;height:62px;background:#F4A884;margin-left:14px;border-radius:6px"></span></div>
+  <div class="a" style="left:0;right:0;top:1250px;text-align:center"><span style="display:inline-flex;align-items:center;gap:16px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.12);border-radius:40px;padding:16px 30px;color:#e9e2dc;font-size:32px;font-weight:700">${av('you',56)} 54 specialists report to you</span></div>`,
+s7:()=>`<div class="a ticks" style="left:60px;top:650px;width:960px;height:300px;background:#F4A884;border:3px solid #E0875F;border-radius:26px;display:grid;place-items:center;box-shadow:0 30px 60px -24px rgba(151,83,60,.55);transform:rotate(-1.5deg)">${corner(-13)}
+   <span style="font-weight:800;font-size:212px;letter-spacing:-.055em;line-height:1">AGENCY</span></div>
+  <div class="a lc" style="left:90px;top:1000px;width:900px;padding:22px 36px 34px">
+   <div style="width:70px;height:7px;border-radius:4px;background:#E2DFDA;margin:0 auto 18px"></div>
+   <div style="display:flex;align-items:center;gap:16px;font-size:44px;font-weight:800"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1A1A1E" stroke-width="2.4"><path d="M4 5h16v11H9l-5 4z"/></svg>Comments</div>
+   <div style="display:flex;align-items:center;gap:20px;margin-top:20px;background:#FCEFE8;border-left:6px solid #E0875F;border-radius:14px;padding:18px 22px">${av('you',72)}<div><div style="font-size:30px;font-weight:600">@you <span style="color:#C8693F">now</span></div><div style="font-size:46px;font-weight:800;letter-spacing:-.02em">AGENCY</div></div></div>
+   <div style="margin:16px 0 0 110px"><span class="tag" style="background:#FCEFE8;border:2px solid #F2C9B4;color:#97533C;font-family:Jakarta;font-weight:700;font-size:30px">link sent <span style="color:#3FB950">✓</span> <span class="mono" style="font-size:24px;color:#6E6B64;font-weight:400">· Ootto-AI/claude-content-skills</span></span></div>
+   <div style="display:flex;align-items:center;gap:20px;margin-top:22px;opacity:.55">${av('RJ',64,'#F6DCCD')}<div style="font-size:38px;font-weight:800;color:#8A8780">AGENCY</div></div>
+   <div style="display:flex;align-items:center;gap:16px;margin-top:22px">${av('you',64)}<div style="flex:1;border:2px solid #E2DFDA;border-radius:40px;padding:18px 28px;font-size:32px;color:#8A8780">Add a comment…</div>
+    <div style="width:76px;height:76px;border-radius:50%;background:#F4A884;display:grid;place-items:center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1A1A1E" stroke-width="2.8" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></div></div></div>
+  <div class="a mono" style="left:0;right:0;top:1598px;text-align:center;font-size:22px;color:#8A8780">${CREDIT}</div>`,
+};
+// ---------- frames ----------
+const F={
+1:()=>chrome('paper','GITHUB · REPO','free','var(--gr)')+head('Someone just built a complete {Instagram agency}',92)+S.s1(),
+2:()=>chrome('salmon','THE NAME','now open')+head("It's called [Content Skills.]",96,'#97533C')+S.s2(),
+3:()=>chrome('paper','THE TEAM','54 skills')+head('{54} AI specialists, open source on [GitHub.]')+S.s3(),
+4:()=>chrome('paper','THE ORG CHART','role 1/5')+head("a [strategist] who finds what's {blowing up}")+S.s4(),
+5:()=>chrome('paper','AUTOPILOT','posting')+head('It plugs straight into [Claude]')+S.s5(),
+6:()=>chrome('dark','THE BOSS','promoted')+head('You just became the {boss}',92,'#8A8780','#F5EFEA')+S.s6(),
+7:()=>chrome('paper','COMMENT','link ready','var(--gr)')+head("Comment {AGENCY,} and I'll send you the [link.]")+S.s7(),
+// whip-pan mid-transition 3 → 4: chrome and headline hold, the stage smears sideways
+8:()=>chrome('paper','THE ORG CHART','role 1/5')+head("a <span style='filter:blur(10px);opacity:.5'>strategist</span>",92)
+  +`<div class="a" style="inset:0;filter:url(#mb)"><div class="a" style="inset:0;transform:translateX(-430px)">${S.s3()}</div><div class="a" style="inset:0;transform:translateX(330px)">${S.s4()}</div></div>`,
+};
+const id=new URLSearchParams(location.search).get('f')||'1';
+document.getElementById('root').innerHTML=`<div class="f">${F[id]()}</div>`;
+document.fonts.ready.then(()=>{const h=document.querySelector('.hl');let z=+h.dataset.s;while(h.offsetHeight>z*1.14*2+12&&z>60){z-=4;h.style.fontSize=z+'px'}});
+</script></body></html>

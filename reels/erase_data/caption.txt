@@ -1,0 +1,11 @@
+Your name, address and phone number are on dozens of people-search sites. Anyone can find them in seconds.
+
+A free open-source skill for Claude Code removes them: it files the opt-outs, the legal deletion requests, and re-checks weekly. $0.
+
+It can't remove everything, listings come back, and this isn't legal advice.
+
+Comment ERASE and I'll send the link.
+
+Repo by @k7cfo: github.com/k7cfo/remove-your-data
+
+#privacy #claudecode #dataprivacy #aitools

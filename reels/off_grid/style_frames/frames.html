@@ -1,0 +1,290 @@
+<!doctype html>
+<!-- off_grid style frames: haneefbuilds house theme. Render one: frames.html?f=1 … 9 (+ f=10 = motion frame). -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Jakarta;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/PlusJakartaSans.ttf");font-weight:200 800}
+@font-face{font-family:GMono;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/GeistMonoVar.ttf")}
+@font-face{font-family:InterH;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/InterTight-400.ttf")}
+:root{--ink:#1A1A1E;--sub:#6E6B64;--lead:#8A8780;--pk:#F4A884;--pkl:#E0875F;--pki:#C8693F;--pkd:#97533C;--gr:#3FB950;--grt:#1E7A36;--dark:#2C2724;--cream:#F5EFEA}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#000}
+.f{position:absolute;inset:0;overflow:hidden;font-family:Jakarta,sans-serif;color:var(--ink)}
+.a{position:absolute}
+.mono{font-family:GMono,monospace}
+.bg-paper{background:linear-gradient(176deg,#E9E7E3,#D9D6D0)}
+.bg-salmon{background:radial-gradient(90% 60% at 50% 45%,#F7B896,#F4A884 45%,#E48F69 100%)}
+.bg-dark{background:radial-gradient(80% 55% at 50% 52%,#3b332e,#2C2724 55%,#1f1b19 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(var(--gl) 1px,transparent 1px),linear-gradient(90deg,var(--gl) 1px,transparent 1px);background-size:64px 64px}
+.glow{position:absolute;left:-200px;top:500px;width:1480px;height:1200px;background:radial-gradient(closest-side,rgba(240,190,160,.38),rgba(240,190,160,0))}
+.grain{position:absolute;inset:0;opacity:.22;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .47  0 0 0 0 .44  0 0 0 .4 0'/></filter><rect width='260' height='260' filter='url(%23n)'/></svg>")}
+.lc{background:#fff;border:2px solid #E2DFDA;border-radius:30px;box-shadow:0 34px 70px -24px rgba(70,58,46,.30),0 10px 24px -8px rgba(70,58,46,.12)}
+.bar{display:flex;align-items:center;height:84px;padding:0 30px;border-bottom:2px solid #EFECE7;position:relative}
+.dots i{display:inline-block;width:18px;height:18px;border-radius:50%;margin-right:10px}
+.bar .t{position:absolute;left:0;right:0;text-align:center;font-size:30px;font-weight:600;color:#3a3833;display:flex;justify-content:center;align-items:center;gap:12px}
+.pill{display:inline-flex;align-items:center;gap:12px;background:#fff;border-radius:40px;padding:12px 26px;font-family:GMono;font-size:26px;box-shadow:0 8px 20px -8px rgba(70,58,46,.25)}
+.dot{width:12px;height:12px;border-radius:50%}
+.tag{display:inline-flex;align-items:center;gap:10px;border-radius:30px;padding:10px 24px;font-family:GMono;font-size:26px}
+.chip{background:var(--pk);border-radius:.2em;padding:0 .14em;color:var(--ink);font-weight:800}
+.box{position:relative;display:inline-block;outline:3px solid var(--pkl);outline-offset:4px;padding:0 .06em;font-weight:800;color:var(--ink);background:rgba(244,168,132,.10)}
+.box i,.ticks i{position:absolute;width:13px;height:13px;background:var(--pkl);border-radius:3px}
+</style></head><body>
+<div id="root"></div>
+<script>
+// ---------- shared pieces ----------
+const corner=(o=-10)=>`<i style="left:${o}px;top:${o}px"></i><i style="right:${o}px;top:${o}px"></i><i style="left:${o}px;bottom:${o}px"></i><i style="right:${o}px;bottom:${o}px"></i>`;
+function head(s,size=92,lead='var(--lead)',key='var(--ink)'){
+  const html=s.replace(/\{([^}]+)\}/g,(_,w)=>`<span class="chip">${w}</span>`)
+              .replace(/\[([^\]]+)\]/g,(_,w)=>`<span class="box" style="color:${key}">${w}${corner(-11)}</span>`);
+  return `<div class="a hl" data-s="${size}" style="left:58px;right:58px;top:248px;text-align:center;font-size:${size}px;font-weight:600;line-height:1.1;letter-spacing:-.035em;color:${lead}">${html}</div>`}
+function bgOnly(theme){
+  const c={paper:{gl:'rgba(20,20,22,.06)'},salmon:{gl:'rgba(120,50,20,.10)'},dark:{gl:'rgba(255,255,255,.045)'}}[theme];
+  return `<div class="bg-${theme} a" style="inset:0"></div><div class="grid" style="--gl:${c.gl}"></div>${theme==='paper'?'<div class="glow"></div>':''}<div class="grain"></div>`}
+function uiChrome(theme,tag,pill,pillDot='var(--pk)',footer='● recreated demo'){
+  const c={paper:{h:'#8A8780',t:'#6E6B64'},salmon:{h:'#97533C',t:'#7d4430'},dark:{h:'#8A8780',t:'#9a948b'}}[theme];
+  return `<div class="a" style="left:0;right:0;top:192px;text-align:center;font-family:InterH;font-size:24px;letter-spacing:.45em;color:${c.h};opacity:.85">HANEEFBUILDS.AI</div>
+  <div class="a mono" style="left:80px;top:548px;display:flex;align-items:center;gap:14px;font-size:26px;letter-spacing:.12em;color:${c.t}"><span style="width:14px;height:14px;background:${theme==='salmon'?'#97533C':'var(--pk)'}"></span>${tag}</div>
+  <div class="a" style="right:80px;top:530px"><span class="pill"><span class="dot" style="background:${pillDot}"></span>${pill}</span></div>
+  <div class="a mono" style="left:0;right:0;top:1640px;text-align:center;font-size:${footer.length>40?22:24}px;color:${c.t}">${footer}</div>`}
+const bar=(t,icon='')=>`<div class="bar"><span class="dots"><i style="background:#EE9A92"></i><i style="background:#EED38E"></i><i style="background:#CFCBC4"></i></span><div class="t mono">${icon}${t}</div></div>`;
+const av=(t,s=72,bg='linear-gradient(135deg,#F7C3A6,#E48F69)')=>`<span style="display:inline-grid;place-items:center;width:${s}px;height:${s}px;border-radius:50%;background:${bg};font-weight:800;font-size:${s*.36}px;color:#3a1f12;flex:none">${t}</span>`;
+const green=t=>`<span class="tag" style="background:#E8F5EA;color:var(--grt);border:2px solid #BFE3C6;white-space:nowrap">${t}</span>`;
+const grey=t=>`<span class="tag" style="background:#F2F0EC;color:#5a574f;border:2px solid #E2DFDA;white-space:nowrap">${t}</span>`;
+const sal=t=>`<span class="tag" style="background:#FCEFE8;color:var(--pkd);border:2px solid #F2C9B4;white-space:nowrap">${t}</span>`;
+const CREDIT='● recreated demo · not affiliated with Wednesday Solutions';
+
+// icons (house palette only)
+const chipMark=(s,c='#1A1A1E',w=9)=>`<svg width="${s}" height="${s}" viewBox="0 0 100 100">
+  <g stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M34 14h32l20 20v32l-20 20H34L14 66V34z"/><path d="M4 34h10M4 50h10M4 66h10M86 34h10M86 50h10M86 66h10"/>
+    <path d="M40 40h14l6 6v14H40z" fill="${c}" stroke="none"/></g></svg>`;
+const star=s=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z" fill="#F4A884" stroke="#E0875F" stroke-width="1.2"/></svg>`;
+const repoIcon=`<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#C8693F" stroke-width="2"><path d="M5 4h11a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2z"/><path d="M5 18a2 2 0 0 1 2-2h11"/></svg>`;
+const plane=(s=26,c='#F5EFEA')=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="${c}"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg>`;
+const check=(s=30,c='#3FB950')=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg>`;
+const globeOff=(s=34,c='#97533C')=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.6 3 14.4 0 18M12 3c-3 3.6-3 14.4 0 18"/><path d="M4 4l16 16" stroke="#1A1A1E" stroke-width="2.8"/></svg>`;
+const person=(s=34,c='#97533C')=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>`;
+const coin=(s=34,c='#97533C')=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 6v12M9.4 8.6h4a2.2 2.2 0 0 1 0 4.4h-2.8a2.2 2.2 0 0 0 0 4.4h4.4"/></svg>`;
+const arrowDl=(s=34,c='#1E7A36')=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>`;
+
+// the phone: bezel + screen, cropped by a window so it never touches the footer
+function phone(inner,{w=600,h=1290,rot=-3,left=240,top=590,cut=1010,origin='50% 18%'}={},overlay=''){
+  return `<div class="a" style="left:${left}px;top:${top}px;width:${w}px;height:${cut}px;overflow:hidden">
+   <div style="width:${w}px;height:${h}px;transform:rotate(${rot}deg);transform-origin:${origin};border-radius:${Math.round(w*.145)}px;background:linear-gradient(158deg,#332E29,#141211 60%);border:3px solid #3E3832;box-shadow:0 54px 90px -34px rgba(46,36,28,.6);padding:13px">
+    <div style="position:relative;width:100%;height:100%;border-radius:${Math.round(w*.118)}px;overflow:hidden;background:#100F0E">${inner}${overlay}</div>
+   </div></div>`}
+const statusBar=(right='plane')=>`<div style="display:flex;justify-content:space-between;align-items:center;padding:20px 30px 0;font-family:Jakarta;font-weight:700;font-size:22px;color:#F5EFEA">
+  <span>9:41</span><span style="display:flex;align-items:center;gap:10px">${right==='plane'?plane(24):''}
+  <svg width="24" height="16" viewBox="0 0 24 16"><rect x="0" y="1" width="20" height="14" rx="3" fill="none" stroke="#F5EFEA" stroke-width="2"/><rect x="3" y="4" width="12" height="8" rx="1.5" fill="#F5EFEA"/><rect x="21" y="5" width="2.4" height="6" rx="1" fill="#F5EFEA"/></svg></span></div>`;
+const island=`<div style="position:absolute;left:50%;top:16px;transform:translateX(-50%);width:150px;height:38px;border-radius:20px;background:#000"></div>`;
+const bubble=(txt,me)=>`<div style="display:flex;justify-content:${me?'flex-end':'flex-start'};margin-top:${me?26:18}px">
+  <div style="max-width:${me?'82%':'94%'};background:${me?'#F4A884':'#262220'};border:1px solid ${me?'#E0875F':'#332E29'};border-radius:${me?'22px 22px 6px 22px':'22px 22px 22px 6px'};padding:18px 20px;font-size:26px;line-height:1.42;font-weight:${me?700:500};color:${me?'#1A1A1E':'#F5EFEA'};letter-spacing:-.01em">${txt}</div></div>`;
+const caret=`<span style="display:inline-block;width:11px;height:24px;background:#F4A884;vertical-align:-3px;margin-left:3px"></span>`;
+const composer=`<div style="flex:1;background:#1B1917;border:1px solid #332E29;border-radius:24px;padding:15px 18px;font-size:22px;color:#6E6B64">Message…</div>
+  <div style="width:58px;height:58px;border-radius:29px;background:#F4A884;display:grid;place-items:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1A1A1E" stroke-width="3" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></div>`;
+// composer pinned near the bottom of the phone's visible window
+const composerWin=(cut=1010)=>`<div style="position:absolute;left:22px;right:22px;top:${cut-108}px;display:flex;align-items:center;gap:12px">${composer}</div>`;
+
+// the lighthouse "generated image" — drawn, house palette only
+const lighthouse=`<svg width="100%" height="100%" viewBox="0 0 800 520" preserveAspectRatio="xMidYMid slice">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8E4E39"/><stop offset=".38" stop-color="#D9835F"/><stop offset=".72" stop-color="#F6C4A8"/><stop offset="1" stop-color="#FDEEE1"/></linearGradient>
+  <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#463C34"/><stop offset="1" stop-color="#221E1B"/></linearGradient>
+  <radialGradient id="sun"><stop offset="0" stop-color="#FFF7EE" stop-opacity=".95"/><stop offset="1" stop-color="#FFEFE0" stop-opacity="0"/></radialGradient></defs>
+  <rect width="800" height="336" fill="url(#sky)"/><circle cx="566" cy="286" r="118" fill="url(#sun)"/><circle cx="566" cy="286" r="34" fill="#FFF8F0"/>
+  <g opacity=".55"><path d="M566 286 L96 132 L96 402 Z" fill="#FFF6EC" opacity=".3"/><path d="M566 286 L1080 168 L1080 372 Z" fill="#FFF6EC" opacity=".22"/></g>
+  <rect y="336" width="800" height="184" fill="url(#sea)"/>
+  <g stroke="#F7C3A6" stroke-width="3" stroke-linecap="round" opacity=".5">
+    <path d="M50 374h104M196 396h74M430 368h86M604 392h116M110 436h86M330 450h118M556 440h76M690 466h66"/></g>
+  <g><path d="M330 336 L470 336 L446 196 L354 196 Z" fill="#F5EFEA"/><path d="M330 336 L470 336 L446 196 L354 196 Z" fill="none" stroke="#2C2724" stroke-width="5"/>
+   <path d="M334 328 L466 328 L459 288 L341 288 Z" fill="#F4A884"/><path d="M347 250 L453 250 L449 232 L351 232 Z" fill="#F4A884"/>
+   <rect x="368" y="170" width="64" height="28" rx="5" fill="#2C2724"/><path d="M362 170h76l-9 -22h-58z" fill="#2C2724"/><path d="M376 148h48l-7 -20h-34z" fill="#2C2724"/>
+   <rect x="388" y="296" width="26" height="32" rx="4" fill="#2C2724"/></g>
+  <path d="M96 340c30-12 62-10 84 4 22-14 56-12 78 2H96z" fill="#221E1B" opacity=".9"/>
+  <path d="M596 346c24-10 48-8 66 3 17-11 44-10 60 1H596z" fill="#221E1B" opacity=".9"/>
+</svg>`;
+
+// ---------- stages ----------
+const S={
+// 1 · hook: the phone, a roast, and the no-internet sticker
+s1:()=>phone(`
+  ${island}${statusBar()}
+  <div style="padding:44px 30px 0;display:flex;align-items:center;gap:14px">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F5EFEA" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>
+    <div><div style="font-size:31px;font-weight:800;color:#F5EFEA;letter-spacing:-.02em">Roast my code</div>
+    <div class="mono" style="font-size:20px;color:#8A8780;margin-top:4px">llama 3.2 3b · abliterated</div></div></div>
+  <div style="padding:0 30px">
+    ${bubble('Roast my code. No filter.')}
+    ${bubble('Your variable names read like raid boss names. <span class="mono" style="font-size:24px;color:#F4A884">userData2</span> isn\'t a variable, it\'s a confession.'+caret)}
+    <div style="display:flex;gap:10px;margin-top:22px;flex-wrap:wrap">
+      ${['roast it harder','fix it for me'].map(t=>`<span class="mono" style="font-size:19px;color:#C9C2B8;border:1px solid #3A342F;border-radius:16px;padding:9px 16px">${t}</span>`).join('')}</div>
+    <div class="mono" style="font-size:20px;color:#8A8780;margin-top:22px;display:flex;align-items:center;gap:10px">${plane(19,'#8A8780')} offline · on device · <span style="color:#3FB950">0 requests</span></div>
+  </div>`,{w:566,h:1240,rot:-3.5,left:96,top:600,cut:1010},composerWin(1010))+
+  `<div class="a" style="left:392px;top:1250px;transform:rotate(-6deg)">
+     <div class="ticks" style="position:relative;background:#F4A884;border:3px solid #E0875F;border-radius:24px;padding:26px 30px 24px;box-shadow:0 34px 60px -24px rgba(151,83,60,.6)">${corner(-12)}
+      <div style="font-size:64px;font-weight:800;letter-spacing:-.045em;line-height:.95">NO INTERNET</div>
+      <div class="mono" style="font-size:21px;letter-spacing:.1em;color:#97533C;margin-top:10px">AIRPLANE MODE IS FINE</div></div></div>
+   <div class="a lc" style="left:760px;top:700px;width:270px;padding:22px 24px">
+     ${[['1','app'],['0','servers'],['12','gb ram']].map(([n,l])=>`<div style="display:flex;align-items:baseline;gap:10px;margin-top:${n==='1'?'0':'14px'}"><span style="font-size:56px;font-weight:800;letter-spacing:-.05em;line-height:.9">${n}</span><span class="mono" style="font-size:21px;color:#6E6B64">${l}</span></div>`).join('')}
+     <div style="height:2px;background:#EFECE7;margin:16px 0 12px"></div><div class="mono" style="font-size:19px;letter-spacing:.1em;color:#8A8780">ON DEVICE</div></div>`,
+// 2 · no internet / no account / free
+s2:()=>`<div class="a lc" style="left:56px;top:620px;width:968px;transform:rotate(-1.2deg);transform-origin:50% 0">
+   ${bar('off-grid-ai/OGAM',repoIcon)}
+   <div style="padding:36px 44px 30px">
+    <div class="mono" style="font-size:23px;letter-spacing:.14em;color:#8A8780">THIS APP, ON THIS PHONE</div>
+    <div style="margin-top:22px;display:flex;flex-direction:column;gap:16px">
+      ${[['INTERNET','off',globeOff(40),sal('off')],['ACCOUNT','none',person(40),grey('none')],['PRICE','$0',coin(40),green('free')],['UPLOADS','0 KB',globeOff(40),grey('never')]].map(([k,v,ic,tg])=>`
+      <div style="display:flex;align-items:center;gap:24px;background:#F7F5F2;border:2px solid #EFECE7;border-radius:24px;padding:20px 28px">
+        <span style="display:grid;place-items:center;width:64px;height:64px;border-radius:18px;background:#fff;border:2px solid #E2DFDA">${ic}</span>
+        <div><div class="mono" style="font-size:21px;letter-spacing:.14em;color:#8A8780">${k}</div>
+        <div style="font-size:54px;font-weight:800;letter-spacing:-.04em;line-height:1.05">${v}</div></div>
+        <div style="margin-left:auto">${tg}</div></div>`).join('')}
+    </div>
+    <div style="display:flex;align-items:center;gap:16px;margin-top:26px">${check(34)}<span class="mono" style="font-size:24px;letter-spacing:.06em;color:#5A574F">nothing ever leaves the phone</span></div>
+   </div></div>`,
+// 3 · the name, full salmon
+s3:()=>`<div class="a" style="left:0;right:0;top:606px;text-align:center">${chipMark(140,'#1A1A1E')}</div>
+  <div class="a ticks" style="left:64px;top:790px;width:952px;height:470px;border:4px solid #97533C;border-radius:16px;transform:rotate(-1deg)">
+    ${corner(-15)}
+    <div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;font-weight:800;font-size:188px;line-height:.88;letter-spacing:-.065em;color:#1A1A1E">
+      <div>Off Grid</div><div>AI<span style="width:30px;height:30px;background:#97533C;border-radius:5px;display:inline-block;margin-left:14px"></span></div></div></div>
+  <div class="a" style="left:0;right:0;top:1330px;text-align:center">
+    <span class="pill" style="font-size:30px;padding:16px 30px"><span class="dot" style="background:#97533C"></span>github.com/off-grid-ai/OGAM</span></div>
+  <div class="a mono" style="left:0;right:0;top:1428px;text-align:center;font-size:25px;letter-spacing:.2em;color:#97533C">MIT · OPEN SOURCE · FREE</div>
+  <div class="a" style="left:0;right:0;top:1500px;text-align:center"><span style="display:inline-flex;gap:22px;align-items:center;font-family:Jakarta;font-weight:800;font-size:30px;color:#7D4430"><span>${star(40)}</span>3,451 stars</span></div>`,
+// 4 · the repo
+s4:()=>`<div class="a lc" style="left:46px;top:592px;width:988px;transform:rotate(-1.1deg);transform-origin:50% 0">
+  ${bar('github.com',repoIcon)}
+  <div style="padding:44px 54px 48px">
+   <div class="mono" style="display:flex;align-items:center;gap:12px;font-size:29px;color:#6E6B64">off-grid-ai / <b style="color:#1A1A1E">OGAM</b></div>
+   <div style="font-size:94px;font-weight:800;letter-spacing:-.045em;margin-top:20px;line-height:1">Off Grid AI</div>
+   <div style="font-size:32px;color:#6E6B64;margin-top:12px;line-height:1.32">The Swiss Army Knife of Offline AI — chat, images,<br>speech, on your CPU, GPU or NPU.</div>
+   <div style="height:2px;background:#EFECE7;margin:32px 0"></div>
+   <div style="display:flex;align-items:baseline;gap:18px">${star(74)}<span style="font-size:158px;font-weight:800;letter-spacing:-.05em;line-height:.85">3,451</span><span style="font-size:34px;color:#6E6B64;font-weight:600">stars</span>
+     <span style="margin-left:auto;font-size:56px;font-weight:800">346 <span style="font-size:29px;color:#6E6B64;font-weight:600">forks</span></span></div>
+   <div style="display:flex;height:16px;border-radius:8px;overflow:hidden;margin-top:22px;background:#F2F0EC">
+     <div style="width:78%;background:#F4A884"></div><div style="width:14%;background:#E0875F"></div><div style="width:8%;background:#C8693F"></div></div>
+   <div class="mono" style="font-size:21px;color:#8A8780;margin-top:9px">TypeScript 95.9% · other 4.1% · 12 contributors</div>
+   <div style="display:flex;gap:10px;margin-top:20px;white-space:nowrap">${green('MIT · free')}${grey('open source')}${grey('iPhone · Mac')}</div>
+   <div class="mono" style="font-size:20px;color:#A9A49C;margin-top:16px;letter-spacing:.04em">v0.0.125 · latest commit 21 nov 2026</div>
+  </div></div>`,
+// 5 · it checks the phone and sets itself up
+s5:()=>phone(`
+  ${island}${statusBar()}
+  <div style="padding:36px 30px 0;display:flex;flex-direction:column;align-items:center">
+    ${chipMark(76,'#F4A884',8)}
+    <div style="font-size:36px;font-weight:800;color:#F5EFEA;margin-top:12px;letter-spacing:-.02em">Finding model choices</div>
+    <div class="mono" style="font-size:18px;letter-spacing:.06em;color:#8A8780;margin-top:6px">on-device · no account · no internet</div>
+  </div>
+  <div style="padding:22px 26px 0;display:flex;flex-direction:column;gap:10px">
+    ${[['DEVICE','iPhone 17 Pro'],['MEMORY','12 GB RAM'],['CHIP','A19 Pro · Metal'],['PHONE CLASS','Flagship · 8 GB+']].map(([k,v])=>`
+      <div style="background:#1B1917;border:1px solid #332E29;border-radius:16px;padding:13px 18px;display:flex;align-items:center">
+        <div><div class="mono" style="font-size:17px;letter-spacing:.12em;color:#8A8780">${k}</div>
+        <div style="font-size:28px;font-weight:800;color:#F5EFEA;margin-top:2px">${v}</div></div>
+        <div style="margin-left:auto">${check(28)}</div></div>`).join('')}
+    <div style="background:#211E1B;border:2px solid #E0875F;border-radius:16px;padding:13px 18px">
+      <div class="mono" style="font-size:17px;letter-spacing:.12em;color:#E0875F">BEST FIT FOR 12 GB</div>
+      <div style="display:flex;align-items:baseline;gap:10px"><div style="font-size:30px;font-weight:800;color:#F5EFEA;margin-top:2px">Qwen3 4B</div>
+      <div class="mono" style="font-size:18px;color:#8A8780">2.5 GB</div></div>
+      <div style="height:9px;border-radius:5px;background:#332E29;margin-top:11px;overflow:hidden"><div style="width:64%;height:100%;background:#F4A884"></div></div>
+      <div class="mono" style="font-size:17px;color:#8A8780;margin-top:7px">setting up · 64% · <span style="color:#3FB950">fits your phone</span></div>
+    </div>
+  </div>
+`,{w:596,h:1120,rot:-2,left:242,top:596,cut:1014},
+`<div style="position:absolute;left:26px;right:26px;top:${1014-172}px"><div style="height:60px;border-radius:30px;background:#F4A884;display:grid;place-items:center;font-weight:800;font-size:24px;color:#1A1A1E">Continue</div>
+   <div class="mono" style="text-align:center;font-size:17px;color:#6E6B64;margin-top:12px">no download until you choose</div></div>`),
+// 6 · model browser: any model, uncensored included
+s6:()=>`<div class="a lc" style="left:44px;top:600px;width:992px;transform:rotate(.9deg);transform-origin:50% 0">
+  <div style="padding:30px 40px 0;display:flex;align-items:center;gap:16px">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#1A1A1E" stroke-width="2.6" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>
+    <div style="font-size:42px;font-weight:800;letter-spacing:-.03em">Models</div>
+    <div style="margin-left:auto;display:flex;background:#F2F0EC;border-radius:22px;padding:5px">
+      <span style="padding:7px 20px;border-radius:18px;background:#1A1A1E;color:#fff;font-size:21px;font-weight:700">Text</span>
+      <span style="padding:7px 20px;border-radius:18px;color:#8A8780;font-size:21px;font-weight:700">Image</span></div></div>
+  <div style="margin:20px 40px 0;border:2px solid #E0875F;border-radius:20px;padding:15px 22px;display:flex;align-items:center;gap:14px;background:#FBF8F4">
+    <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#C8693F" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg>
+    <span class="mono" style="font-size:26px;color:#1A1A1E">uncensored<span style="color:#E0875F">|</span></span>
+    <span class="mono" style="margin-left:auto;font-size:19px;color:#8A8780">hugging face</span></div>
+  <div class="mono" style="margin:20px 40px 0;font-size:19px;letter-spacing:.14em;color:#8A8780">4 RESULTS · FIT YOUR 12 GB</div>
+  <div style="padding:12px 40px 34px;display:flex;flex-direction:column;gap:11px">
+   ${[['Llama 3.2 3B','abliterated','2.0 GB · Q4_K_M',true],['Qwen3 4B','instruct','2.5 GB · Q4_K_M',false],['Gemma 3 4B','instruct','2.5 GB · Q4_K_M',false],['Llama 3.2 3B','instruct','2.0 GB · Q4_K_M',false]].map(([n,sub,meta,hl])=>`
+    <div style="display:flex;align-items:center;gap:18px;border:2px solid ${hl?'#E0875F':'#EFECE7'};background:${hl?'#FCEFE8':'#fff'};border-radius:20px;padding:15px 22px">
+      <div><div style="font-size:30px;font-weight:800;letter-spacing:-.02em">${n}<span style="font-weight:600;color:#6E6B64;font-size:24px;margin-left:9px">${sub}</span></div>
+      <div style="display:flex;align-items:center;gap:10px;margin-top:6px"><span class="mono" style="font-size:19px;color:#8A8780">${meta}</span>${hl?sal('uncensored'):''}${green('fits your phone')}</div></div>
+      <div style="margin-left:auto;width:52px;height:52px;border-radius:26px;border:3px solid ${hl?'#E0875F':'#D8D4CE'};display:grid;place-items:center">${arrowDl(26,hl?'#1E7A36':'#8A8780')}</div></div>`).join('')}
+  </div>
+  <div style="display:flex;align-items:center;gap:14px;margin:0 40px 30px;padding-top:20px;border-top:2px solid #EFEFEA">${grey('gguf')}${grey('q4_k_m')}${grey('search · hugging face')}</div></div>`,
+// 7 · offline chat, the dark beat
+s7:()=>phone(`
+  ${island}${statusBar()}
+  <div style="padding:44px 30px 0;display:flex;align-items:center;gap:14px">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#F5EFEA" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>
+    <div style="font-size:31px;font-weight:800;color:#F5EFEA;letter-spacing:-.02em">Roast my code</div>
+    <div class="mono" style="margin-left:auto;font-size:18px;color:#F4A884;border:1px solid #E0875F;border-radius:14px;padding:5px 12px;display:flex;align-items:center;gap:8px">${plane(16,'#F4A884')} airplane</div></div>
+  <div style="padding:0 30px">
+    ${bubble('Roast my code. No filter.')}
+    ${bubble('Three nested try/catch blocks isn\'t error handling. It\'s hiding.'+caret)}
+    <div style="display:flex;gap:10px;margin-top:22px;flex-wrap:wrap">
+      ${['make it worse','try again'].map(t=>`<span class="mono" style="font-size:19px;color:#C9C2B8;border:1px solid #3A342F;border-radius:16px;padding:9px 16px">${t}</span>`).join('')}</div>
+    <div class="mono" style="font-size:19px;color:#8A8780;margin-top:22px;display:flex;align-items:center;gap:10px">${plane(18,'#8A8780')} offline · llama 3.2 3b · <span style="color:#3FB950">0 requests</span></div>
+  </div>`,{w:626,h:1160,rot:-2,left:250,top:616,cut:900},composerWin(900))+
+  `<div class="a ticks" style="left:70px;top:1300px;transform:rotate(-7deg)">
+    <div style="position:relative;background:#F4A884;border:3px solid #E0875F;border-radius:22px;padding:20px 30px;box-shadow:0 30px 60px -22px rgba(0,0,0,.6)">${corner(-12)}
+      <div style="font-size:60px;font-weight:800;letter-spacing:-.04em;line-height:1">OFFLINE</div>
+      <div class="mono" style="font-size:20px;letter-spacing:.12em;color:#97533C;margin-top:6px">WI-FI AND CELLULAR OFF</div></div></div>
+   <div class="a" style="left:24px;width:210px;top:760px;text-align:left">
+     <div class="mono" style="font-size:22px;letter-spacing:.1em;color:#9a948b;line-height:2.1">NO SERVER<br>NO ACCOUNT<br>NO UPLOAD</div></div>`,
+// 8 · on-device image generation
+s8:()=>`<div class="a lc" style="left:50px;top:598px;width:980px;transform:rotate(-1deg);transform-origin:50% 0">
+  <div style="padding:28px 38px 0;display:flex;align-items:center;gap:14px">
+    <div style="font-size:38px;font-weight:800;letter-spacing:-.03em">Image Studio</div>
+    <div style="margin-left:auto">${green('✓ on device')}</div></div>
+  <div style="margin:20px 38px 0;border:2px solid #E2DFDA;border-radius:18px;padding:15px 22px;font-size:27px;color:#1A1A1E;background:#FBF8F4">a lighthouse at dusk, film photo<span style="color:#E0875F">|</span></div>
+  <div style="margin:18px 38px 0;height:552px;border-radius:22px;overflow:hidden;border:2px solid #E2DFDA;position:relative">${lighthouse}
+    <div class="mono" style="position:absolute;left:16px;bottom:14px;font-size:19px;letter-spacing:.1em;color:#F5EFEA;background:rgba(20,18,16,.55);padding:7px 14px;border-radius:10px">REALVISXL · 24 STEPS · 18.4 S</div></div>
+  <div style="margin:18px 38px 28px;display:flex;gap:12px;align-items:center">${grey('stable diffusion')}${grey('seed 42')}${green('no network calls')}</div></div>`,
+// 9 · the CTA
+s9:()=>`<div class="a" style="left:90px;top:646px;width:900px;text-align:center">
+    <div class="ticks" style="position:relative;width:900px;height:300px;background:#F4A884;border:3px solid #E0875F;border-radius:26px;display:grid;place-items:center;box-shadow:0 34px 70px -24px rgba(151,83,60,.55);transform:rotate(-1.6deg)">${corner(-13)}
+      <span style="font-weight:800;font-size:196px;letter-spacing:-.055em;line-height:1">PHONE</span></div></div>
+  <div class="a lc" style="left:90px;top:1000px;width:900px;padding:22px 36px 32px">
+   <div style="width:70px;height:7px;border-radius:4px;background:#E2DFDA;margin:0 auto 16px"></div>
+   <div style="display:flex;align-items:center;gap:14px;font-size:42px;font-weight:800">
+     <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1A1A1E" stroke-width="2.4"><path d="M4 5h16v11H9l-5 4z"/></svg>Comments</div>
+   <div style="display:flex;align-items:center;gap:20px;margin-top:18px;background:#FCEFE8;border-left:6px solid #E0875F;border-radius:14px;padding:16px 22px">${av('you',72)}<div><div style="font-size:28px;font-weight:600">@you <span style="color:#C8693F">now</span></div><div style="font-size:44px;font-weight:800;letter-spacing:-.02em">PHONE</div></div></div>
+   <div style="margin:14px 0 0 108px"><span class="tag" style="background:#FCEFE8;border:2px solid #F2C9B4;color:#97533C;font-family:Jakarta;font-weight:700;font-size:28px">link sent <span style="color:#3FB950">✓</span> <span class="mono" style="font-size:21px;color:#6E6B64;font-weight:400">· github.com/off-grid-ai/OGAM</span></span></div>
+   <div style="display:flex;align-items:center;gap:18px;margin-top:18px;opacity:.55">${av('RJ',60,'#F6DCCD')}<div style="font-size:34px;font-weight:800;color:#8A8780">PHONE</div></div>
+   <div style="display:flex;align-items:center;gap:16px;margin-top:20px">${av('you',60)}<div style="flex:1;border:2px solid #E2DFDA;border-radius:40px;padding:16px 26px;font-size:30px;color:#8A8780">Add a comment…</div>
+    <div style="width:70px;height:70px;border-radius:35px;background:#F4A884;display:grid;place-items:center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1A1A1E" stroke-width="2.8" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></div></div></div>`,
+};
+// ---------- frames (stage first, chrome painted on top, like the kit) ----------
+const F=(()=>{
+ // [theme, tag, pill, dot, footer, stage, headline, size, lead, key]
+ const B=[
+ ['paper','ON-DEVICE · CHAT','airplane mode',null,'● recreated demo',S.s1,'You can now run {uncensored} AI on your [phone.]',76],
+ ['paper','THE PRIVACY','nothing leaves',null,'● recreated demo',S.s2,"No {internet}. No account. And it's [free.]",80],
+ ['salmon','THE NAME','now open','var(--pkd)','● recreated demo',S.s3,"It's called [Off Grid AI]",96,'#97533C','#1A1A1E'],
+ ['paper','GITHUB · REPO','free','var(--gr)','● recreated demo',S.s4,'the whole thing is [open source] on {GitHub.}',74],
+ ['paper','THE SETUP','checking phone',null,'● recreated demo',S.s5,'It checks what your phone can [run]',78],
+ ['paper','THE MODELS','hugging face',null,'● recreated demo',S.s6,'Download any model you [want]',82],
+ ['dark','THE OFFLINE','0 requests',null,CREDIT,S.s7,'Then chat with it completely [offline.]',78,'#9A948B','#F5EFEA'],
+ ['paper','IMAGE STUDIO','rendering',null,'● recreated demo',S.s8,'It even generates {AI images} on your phone.',72],
+ ['paper','COMMENT','link ready','var(--gr)',CREDIT,S.s9,"So comment {PHONE} and I'll send you the [repo.]",72],
+ ];
+ const out={};
+ B.forEach(([th,tag,pill,dot,foot,st,hl,size,lead,key],i)=>{
+   out[i+1]=()=>bgOnly(th)+st()+uiChrome(th,tag,pill,dot??'var(--pk)',foot)+head(hl,size,lead,key);
+ });
+ out[10]=()=>bgOnly('paper')+`<div class="a" style="inset:0;filter:url(#mb)"><div class="a" style="inset:0;transform:translateX(-250px)">${S.s4()}</div><div class="a" style="inset:0;transform:translateX(210px)">${S.s5()}</div></div>`
+  +uiChrome('paper','THE SETUP','checking phone')+head('It checks what your phone can <span style="filter:blur(8px);opacity:.4">run</span>',78);
+ return out;
+})();
+const id=new URLSearchParams(location.search).get('f')||'1';
+document.getElementById('root').innerHTML=`<div class="f">${F[id]()}</div>`;
+document.fonts.ready.then(()=>{
+  const h=document.querySelector('.hl'); if(!h) return;
+  let z=+h.dataset.s;
+  const fits=()=>h.offsetHeight<=z*1.1*2+12 && h.scrollWidth<=964;
+  while(!fits()&&z>58){z-=2;h.style.fontSize=z+'px'}
+});
+</script>
+<svg width="0" height="0" style="position:absolute"><filter id="mb" x="-30%" y="-5%" width="160%" height="110%"><feGaussianBlur stdDeviation="16 0"/></filter></svg>
+</body></html>

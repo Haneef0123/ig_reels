@@ -1,0 +1,239 @@
+<!doctype html>
+<!-- higgsfield_claude style frames — haneefbuilds look, 1080x1920. ?f=1 … 14
+     Reference story ("Claude can now fix your slow Wi-Fi"), recreated demo, keyword WIFI. -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Jakarta;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/PlusJakartaSans.ttf");font-weight:200 800}
+@font-face{font-family:GMono;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/GeistMonoVar.ttf")}
+@font-face{font-family:InterH;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/InterTight-400.ttf")}
+:root{--ink:#1A1A1E;--sub:#6E6B64;--lead:#8A8780;--pk:#F4A884;--pkl:#E0875F;--pki:#C8693F;--pkd:#97533C;--gr:#3FB950;--grt:#1E7A36;--dark:#2C2724}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#000}
+.f{position:absolute;inset:0;overflow:hidden;font-family:Jakarta,sans-serif;color:var(--ink)}
+.a{position:absolute}
+.mono{font-family:GMono,monospace}
+.bg-paper{background:linear-gradient(176deg,#E9E7E3,#D9D6D0)}
+.bg-salmon{background:radial-gradient(90% 60% at 50% 45%,#F7B896,#F4A884 45%,#E48F69 100%)}
+.bg-dark{background:radial-gradient(60% 40% at 50% 52%,#3B332E,#2C2724 55%,#1F1B19 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(var(--gl) 1px,transparent 1px),linear-gradient(90deg,var(--gl) 1px,transparent 1px);background-size:64px 64px}
+.glow{position:absolute;left:-200px;top:500px;width:1480px;height:1200px;background:radial-gradient(closest-side,rgba(240,190,160,.38),rgba(240,190,160,0))}
+.grain{position:absolute;inset:0;opacity:.28;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .47  0 0 0 0 .44  0 0 0 .4 0'/></filter><rect width='260' height='260' filter='url(%23n)'/></svg>")}
+.lc{background:#fff;border:2px solid #E2DFDA;border-radius:30px;box-shadow:0 34px 70px -24px rgba(70,58,46,.30),0 10px 24px -8px rgba(70,58,46,.12)}
+.bar{display:flex;align-items:center;height:84px;padding:0 30px;border-bottom:2px solid #EFECE7;position:relative}
+.dots i{display:inline-block;width:18px;height:18px;border-radius:50%;margin-right:10px}
+.bar .t{position:absolute;left:0;right:0;text-align:center;font-size:30px;font-weight:600;color:#3a3833;display:flex;justify-content:center;align-items:center;gap:12px}
+.pill{display:inline-flex;align-items:center;gap:12px;background:#fff;border-radius:40px;padding:12px 26px;font-family:GMono;font-size:26px;box-shadow:0 8px 20px -8px rgba(70,58,46,.25)}
+.dot{width:12px;height:12px;border-radius:50%}
+.tag{display:inline-flex;align-items:center;gap:10px;border-radius:30px;padding:10px 24px;font-family:GMono;font-size:28px}
+.chip{background:var(--pk);border-radius:.2em;padding:0 .14em;color:var(--ink);font-weight:800}
+.box{position:relative;display:inline-block;outline:3px solid var(--pkl);outline-offset:4px;padding:0 .06em;font-weight:800;color:var(--ink);background:rgba(244,168,132,.10)}
+.box i{position:absolute;width:13px;height:13px;background:var(--pkl)}
+.boxS{outline-color:#97533C;background:transparent}
+.boxS i{background:#97533C}
+.boxD{outline-color:#F4A884;background:rgba(244,168,132,.10)}
+.boxD i{background:#F4A884}
+.ticks i{position:absolute;width:22px;height:22px;background:var(--pkl);border-radius:3px}
+.chip,.box{white-space:nowrap}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><filter id="mb" x="-40%" y="-8%" width="180%" height="116%"><feGaussianBlur stdDeviation="22 0"/></filter></svg>
+<div id="root"></div>
+<script>
+// ---------- shared pieces ----------
+const corner=(o=-10)=>`<i style="left:${o}px;top:${o}px"></i><i style="right:${o}px;top:${o}px"></i><i style="left:${o}px;bottom:${o}px"></i><i style="right:${o}px;bottom:${o}px"></i>`;
+// headline: {chip} [box] — other words are lead grey
+function head(s,size=92,lead='var(--lead)',key='var(--ink)',pad=60,lh=1.14,boxCls=''){
+  const html=s.replace(/\{([^}]+)\}/g,(_,w)=>`<span class="chip">${w}</span>`)
+              .replace(/\[([^\]]+)\]/g,(_,w)=>`<span class="box ${boxCls}" style="color:${key}">${w}${corner(-11)}</span>`);
+  return `<div class="a hl" data-s="${size}" data-lh="${lh}" style="left:${pad}px;right:${pad}px;top:250px;text-align:center;font-size:${size}px;font-weight:600;line-height:${lh};letter-spacing:-.035em;color:${lead}">${html}</div>`}
+function chrome(theme,tag,pill,pillDot='var(--pk)',footer='● recreated demo'){
+  const c={paper:{h:'#8A8780',t:'#6E6B64',gl:'rgba(20,20,22,.06)'},salmon:{h:'#97533C',t:'#7d4430',gl:'rgba(120,50,20,.10)'},dark:{h:'#8A8780',t:'#9a948b',gl:'rgba(255,255,255,.045)'}}[theme];
+  return `<div class="bg-${theme} a" style="inset:0"></div><div class="grid" style="--gl:${c.gl}"></div>${theme==='paper'?'<div class="glow"></div>':''}<div class="grain"></div>
+  <div class="a" style="left:0;right:0;top:192px;text-align:center;font-family:InterH;font-size:24px;letter-spacing:.45em;color:${c.h};opacity:.85">HANEEFBUILDS.AI</div>
+  <div class="a mono" style="left:80px;top:548px;display:flex;align-items:center;gap:14px;font-size:26px;letter-spacing:.12em;color:${c.t}"><span style="width:14px;height:14px;background:${theme==='salmon'?'#97533C':'var(--pk)'}"></span>${tag}</div>
+  <div class="a" style="right:80px;top:530px"><span class="pill"><span class="dot" style="background:${pillDot}"></span>${pill}</span></div>
+  <div class="a mono" style="left:0;right:0;top:1640px;text-align:center;font-size:24px;color:${c.t}">${footer}</div>`}
+const bar=(t,icon='')=>`<div class="bar"><span class="dots"><i style="background:#EE9A92"></i><i style="background:#EED38E"></i><i style="background:#CFCBC4"></i></span><div class="t mono">${icon}${t}</div></div>`;
+const green=t=>`<span class="tag" style="background:#E8F5EA;color:var(--grt);border:2px solid #BfE3C6">${t}</span>`;
+const grey=t=>`<span class="tag" style="background:#F2F0EC;color:#5a574f;border:2px solid #E2DFDA">${t}</span>`;
+const salmonTag=t=>`<span class="tag" style="background:#FCEFE8;color:var(--pkd);border:2px solid #F2C9B4">${t}</span>`;
+const myRun=`<span class="tag" style="background:#F2F0EC;color:#8A8780;border:2px solid #E2DFDA;font-size:21px;padding:5px 15px;border-radius:20px">my run</span>`;
+const cursor=(s=46)=>`<svg width="${s}" height="${s*1.08}" viewBox="0 0 24 26"><path d="M3 2l16 10-6.6 1.4L16 21l-3.4 1.4-3.6-7.6L3 19z" fill="#1A1A1E" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/></svg>`;
+const caret=`<span style="display:inline-block;width:4px;height:1.02em;background:#E0875F;vertical-align:-.16em;margin:0 2px"></span>`;
+const claude=(s,c='#C8693F')=>{let r='';for(let k=0;k<12;k++)r+=`<rect x="-6" y="-46" width="12" height="${k%2?32:42}" rx="6" fill="${c}" transform="rotate(${k*30})"/>`;return `<svg width="${s}" height="${s}" viewBox="-50 -50 100 100">${r}</svg>`};
+// Higgsfield mark: our own neutral glyph (no brand logo) — a dark rounded square with "hf"
+const hf=(s=40)=>`<span style="display:inline-grid;place-items:center;width:${s}px;height:${s}px;border-radius:${s*.28}px;background:#1A1A1E;color:#F4A884;font-family:GMono;font-weight:700;font-size:${s*.42}px;flex:none">hf</span>`;
+const exTag=(t='example output')=>`<span class="tag" style="background:#F2F0EC;color:#8A8780;border:2px solid #E2DFDA;font-size:22px;padding:6px 16px">${t}</span>`;
+// stylised "generated" art — flat SVG scenes, ours, no real outputs
+const art={
+sunset:(w,h,id='a')=>`<svg width="${w}" height="${h}" viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="sk${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B4A7A"/><stop offset=".55" stop-color="#E9926E"/><stop offset="1" stop-color="#F6C48E"/></linearGradient></defs><rect width="160" height="100" fill="url(#sk${id})"/><circle cx="80" cy="66" r="20" fill="#FBE0B0"/><rect y="70" width="160" height="30" fill="#3A2E3E"/><path d="M20 70 L20 48 M20 48 q-10 -2 -14 4 M20 48 q10 -3 14 3 M20 48 q-6 -8 -12 -6 M20 48 q6 -9 13 -5" stroke="#2A2230" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M138 70 L136 44 M136 44 q-10 -1 -13 5 M136 44 q9 -4 14 2 M136 44 q-5 -9 -12 -7 M136 44 q6 -8 12 -4" stroke="#2A2230" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg>`,
+bottle:(w,h)=>`<svg width="${w}" height="${h}" viewBox="0 0 100 120"><rect x="40" y="10" width="20" height="16" rx="3" fill="#C99A3C"/><rect x="44" y="26" width="12" height="8" fill="#B8862E"/><rect x="22" y="34" width="56" height="74" rx="10" fill="#F2B04A" stroke="#C98A26" stroke-width="2.5"/><rect x="28" y="40" width="10" height="60" rx="5" fill="#FFF3D6" opacity=".55"/><circle cx="50" cy="70" r="11" fill="none" stroke="#9A6A1E" stroke-width="2.5"/><path d="M50 55v30M35 70h30M40 60l20 20M60 60L40 80" stroke="#9A6A1E" stroke-width="1.6"/></svg>`,
+duel:(w,h)=>`<svg width="${w}" height="${h}" viewBox="0 0 240 100" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="dk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B2A3A"/><stop offset=".6" stop-color="#B9705A"/><stop offset="1" stop-color="#E7A77E"/></linearGradient></defs><rect width="240" height="100" fill="url(#dk)"/><circle cx="120" cy="62" r="18" fill="#F6CFA0" opacity=".95"/><path d="M0 74 h240 v26 h-240z" fill="#1E1A20"/><path d="M150 74 v-22 h-6 l12 -10 l12 10 h-6 v22z M146 52 h20 M141 44 h30" fill="#1E1A20" stroke="#1E1A20" stroke-width="2"/><g fill="#141116"><path d="M78 74 l4 -18 l-5 -10 l7 -6 l6 6 l-2 12 l6 16z"/><path d="M104 74 l-3 -16 l4 -11 l-6 -6 l-7 5 l3 12 l-5 16z"/></g><path d="M84 42 L112 30" stroke="#FBE6CF" stroke-width="1.6"/><path d="M96 40 L70 28" stroke="#FBE6CF" stroke-width="1.6"/><g fill="#E0875F" opacity=".8"><circle cx="40" cy="20" r="1.4"/><circle cx="52" cy="30" r="1.1"/><circle cx="190" cy="24" r="1.3"/><circle cx="205" cy="40" r="1"/></g></svg>`,
+};
+const thumb=(i)=>{const c=[['#1A1A1E','#F4A884'],['#F6F1EA','#2B6CB0'],['#E9F0E6','#2F855A'],['#FFF','#C8693F'],['#232027','#F6C48E']][i];
+  return `<div style="width:150px;height:110px;border-radius:12px;background:${c[0]};border:2px solid #E2DFDA;padding:12px;box-shadow:0 8px 18px -10px rgba(70,58,46,.35)"><div style="height:10px;width:60%;border-radius:5px;background:${c[1]}"></div><div style="height:8px;width:85%;border-radius:4px;background:${c[1]};opacity:.35;margin-top:10px"></div><div style="display:flex;gap:8px;margin-top:14px"><div style="flex:1;height:34px;border-radius:6px;background:${c[1]};opacity:.55"></div><div style="flex:1;height:34px;border-radius:6px;background:${c[1]};opacity:.3"></div></div></div>`};
+const chatTop=(t)=>`${bar(t,claude(34))}`;
+const userMsg=(t)=>`<div style="display:flex;justify-content:flex-end"><div style="max-width:760px;background:#F2EEE8;border-radius:26px;padding:22px 28px;font-size:34px;line-height:1.35;color:#2a2824">${t}</div></div>`;
+const toolRow=(t,done=true)=>`<div style="display:flex;align-items:center;gap:16px;margin-top:22px;font-size:28px;color:#5a574f" class="mono">${hf(42)}<span>${t}</span><span style="margin-left:auto">${done?green('✓ done'):salmonTag('● generating')}</span></div>`;
+
+// ---------- stages ----------
+const S={
+// 1 · hook — Claude chat with a generated grid
+s1:()=>`<div class="a lc" style="left:40px;top:640px;width:1000px;transform:rotate(-1.4deg);transform-origin:50% 0;overflow:hidden">${chatTop('Claude')}
+  <div style="padding:30px 40px 36px">${userMsg('make a sunset poster, a perfume ad and a film shot')}
+   ${toolRow('higgsfield · generate_image ×3')}
+   <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px">
+    <div style="border-radius:20px;overflow:hidden;height:300px">${art.sunset(452,300,'h1')}</div>
+    <div style="border-radius:20px;overflow:hidden;height:300px;background:linear-gradient(160deg,#F7D9B8,#E9926E);display:grid;place-items:center">${art.bottle(200,240)}</div>
+    <div style="grid-column:span 2;border-radius:20px;overflow:hidden;height:250px;position:relative">${art.duel(924,250)}<span style="position:absolute;left:18px;bottom:16px" class="tag" style="">${''}</span><div style="position:absolute;left:20px;bottom:18px;display:flex;gap:10px"><span class="pill" style="font-size:22px;padding:8px 18px"><span class="dot" style="background:#E0875F"></span>video · 5 s</span></div></div></div>
+   <div style="display:flex;gap:14px;margin-top:24px">${exTag()}${grey('images')}${grey('video')}</div></div></div>`,
+// 2 · salmon — the 3-day window
+s2:()=>`<div class="a lc ticks" style="left:70px;top:660px;width:940px;padding:50px 56px 54px;transform:rotate(1.2deg)">
+   <div class="mono" style="font-size:28px;letter-spacing:.14em;color:#8A8780">UNLIMITED · ON CLAUDE</div>
+   <div style="display:flex;align-items:flex-end;gap:24px;margin-top:10px"><span style="font-size:300px;font-weight:800;letter-spacing:-.06em;line-height:.82">3</span><span style="font-size:110px;font-weight:800;letter-spacing:-.05em;line-height:1;padding-bottom:14px">days</span></div>
+   <div class="mono" style="display:flex;gap:18px;margin-top:34px">${['72','00','00'].map((v,i)=>`<div style="flex:1;text-align:center;background:#1A1A1E;color:#F4A884;border-radius:18px;padding:18px 0;font-size:84px;font-weight:700">${v}<div style="font-size:20px;color:#9a948b;letter-spacing:.2em">${['HRS','MIN','SEC'][i]}</div></div>`).join('')}</div>
+   <div style="height:2px;background:#EFECE7;margin:34px 0 26px"></div>
+   <div style="display:flex;gap:14px;flex-wrap:wrap">${green('unlimited')}${grey('images')}${grey('videos')}${grey('on Claude')}</div></div>`,
+// 3 · the list
+s3:()=>{const r=[['build a website','5 sites you love → yours'],['edit all your reels','Higgsfield Short Studio'],['a 4K film scene','Higgsfield Seedance 2.5'],['a GTA inspired ad','one product photo']];
+  return `<div class="a" style="left:70px;top:650px;width:940px;display:flex;flex-direction:column;gap:34px">${r.map((x,i)=>`<div class="lc" style="display:flex;align-items:center;gap:30px;padding:46px 40px;${i===0?'transform:scale(1.03) rotate(-.8deg);border-color:#F2C9B4':''}">
+   <span style="display:grid;place-items:center;width:92px;height:92px;border-radius:22px;background:${i===0?'#F4A884':'#F2F0EC'};font-weight:800;font-size:52px;flex:none">${i+1}</span>
+   <div><div style="font-size:62px;font-weight:800;letter-spacing:-.03em;line-height:1.05">${x[0]}</div><div class="mono" style="font-size:26px;color:#6E6B64;margin-top:8px">${x[1]}</div></div></div>`).join('')}</div>`},
+// 4 · tip 1 prompt
+s4:()=>`<div class="a lc" style="left:40px;top:650px;width:1000px;transform:rotate(-1deg)">${chatTop('Claude')}
+  <div style="padding:50px 40px 50px">
+   <div style="display:flex;gap:16px;justify-content:center;margin-bottom:44px;transform:scale(1.12)">${[0,1,2,3,4].map(i=>`<div style="transform:rotate(${(i-2)*2.5}deg) translateY(${Math.abs(i-2)*8}px)">${thumb(i)}</div>`).join('')}</div>
+   <div class="mono" style="border:3px solid #E0875F;border-radius:22px;padding:26px 30px;font-size:42px;line-height:1.55;background:#FBF8F4;box-shadow:0 0 0 8px rgba(244,168,132,.18)">
+    <span style="color:#C8693F">&gt;</span> here are 5 sites I love.<br>&nbsp;&nbsp;build mine in this look,<br>&nbsp;&nbsp;make every image with<br>&nbsp;&nbsp;higgsfield${caret}</div>
+   <div style="display:flex;gap:14px;margin-top:24px">${grey('5 references')}${grey('1 prompt')}</div></div></div>`,
+// 5 · tip 1 result — a generated landing page
+s5:()=>`<div class="a lc" style="left:30px;top:640px;width:1020px;transform:rotate(1.2deg);overflow:hidden">${bar('yourbrand.com')}
+  <div style="background:#F7F1EA;padding:40px 46px 44px;position:relative">
+   <div style="display:flex;justify-content:space-between;font-size:24px;font-weight:700;color:#6E6B64"><span style="color:#1A1A1E">● yourbrand</span><span>shop · story · cart</span></div>
+   <div style="font-size:104px;font-weight:800;letter-spacing:-.05em;line-height:.98;margin-top:40px">Gifts that<br>make <span style="color:#E0875F">noise.</span></div>
+   <div style="font-size:30px;color:#6E6B64;margin-top:20px">Speakers, synths and radios. Shipped in 2 days.</div>
+   <div style="display:flex;gap:18px;margin-top:36px">
+    <div style="flex:1.3;height:300px;border-radius:24px;background:linear-gradient(150deg,#F4A884,#E0875F);position:relative;overflow:hidden"><div style="position:absolute;left:40px;top:60px;width:180px;height:180px;border-radius:50%;background:#1A1A1E"></div><div style="position:absolute;left:90px;top:110px;width:80px;height:80px;border-radius:50%;background:#F4A884"></div><div style="position:absolute;right:30px;top:40px;width:110px;height:220px;border-radius:20px;background:#FFF3EA"></div></div>
+    <div style="flex:1;display:flex;flex-direction:column;gap:18px"><div style="flex:1;border-radius:24px;background:#1A1A1E;position:relative"><div style="position:absolute;inset:30px;display:grid;grid-template-columns:repeat(4,1fr);gap:8px">${Array(8).fill('<div style="border-radius:6px;background:#F4A884;opacity:.8"></div>').join('')}</div></div><div style="flex:1;border-radius:24px;background:#C9B8F2"></div></div></div>
+   <div style="position:absolute;right:36px;top:36px">${exTag()}</div></div></div>`,
+// 6 · tip 2 — reel editor timeline
+s6:()=>{const words=['this','is','exactly','how','I','edit','my','reels'];
+  return `<div class="a" style="left:330px;top:640px;width:420px;height:620px;border-radius:56px;border:10px solid #1A1A1E;background:linear-gradient(170deg,#3B332E,#1F1B19);overflow:hidden;transform:rotate(-3deg);box-shadow:0 34px 70px -24px rgba(40,30,20,.5)">
+    <div style="position:absolute;left:30px;right:30px;top:80px;height:200px;border-radius:22px;background:#fff;padding:22px"><div style="font-size:30px;font-weight:800">graphic</div><div style="height:12px;border-radius:6px;background:#F4A884;margin-top:16px;width:80%"></div><div style="height:12px;border-radius:6px;background:#E2DFDA;margin-top:12px;width:60%"></div><div class="mono" style="font-size:18px;color:#8A8780;margin-top:22px">auto · every 2 s</div></div>
+    <div style="position:absolute;left:0;right:0;bottom:120px;text-align:center;font-size:44px;font-weight:800;color:#fff">edit <span class="chip">my reels</span></div></div>
+   <div class="a lc" style="left:40px;top:1210px;width:1000px;padding:28px 32px 30px;transform:rotate(.8deg)">
+    <div style="display:flex;align-items:center;gap:16px"><span style="font-size:34px;font-weight:800;display:flex;align-items:center;gap:12px">${hf(40)} Short Studio</span><span style="margin-left:auto">${salmonTag('cuts every single word')}</span></div>
+    <div style="display:flex;gap:6px;margin-top:22px">${words.map((w,i)=>`<div style="flex:${w.length+2};height:66px;border-radius:10px;background:${i%2?'#FCEFE8':'#F4A884'};display:grid;place-items:center;font-size:22px;font-weight:700;border-left:${i?'4px solid #1A1A1E':'none'}">${w}</div>`).join('')}</div>
+    <div style="display:flex;gap:6px;margin-top:10px">${[0,1,2,3].map(i=>`<div style="flex:1;height:40px;border-radius:10px;background:#1A1A1E;color:#F4A884;font-size:18px;display:grid;place-items:center" class="mono">gfx ${i*2}s</div>`).join('')}</div></div>`},
+// 7 · dark — film scene
+s7:()=>`<div class="a" style="left:20px;top:700px;width:1040px;height:600px;border-radius:26px;overflow:hidden;box-shadow:0 40px 80px -20px rgba(0,0,0,.7);transform:rotate(-1deg)">
+   <div style="position:absolute;inset:0">${art.duel(1040,600)}</div>
+   <div style="position:absolute;left:0;right:0;top:0;height:70px;background:#000"></div><div style="position:absolute;left:0;right:0;bottom:0;height:70px;background:#000"></div>
+   <div class="mono" style="position:absolute;left:30px;top:20px;font-size:24px;color:#F4A884">● REC</div><div class="mono" style="position:absolute;right:30px;top:20px;font-size:24px;color:#cfc8c0">4K · 3840 × 2160</div>
+   <div class="mono" style="position:absolute;left:30px;bottom:20px;font-size:22px;color:#cfc8c0">slow-motion katana strike · sunrise · ruined temple</div></div>
+  <div class="a" style="left:0;right:0;top:1360px;display:flex;justify-content:center;gap:18px"><span class="pill" style="font-size:30px;padding:14px 30px">${hf(34)} Seedance 2.5</span><span class="pill" style="font-size:30px;padding:14px 30px;background:#F4A884">4K</span><span class="pill" style="font-size:30px;padding:14px 30px;background:#3B332E;color:#e9e2dc">example shot</span></div>`,
+// 8 · tip 4 — product photo → game-style ad
+s8:()=>`<div class="a lc" style="left:60px;top:660px;width:380px;padding:24px;transform:rotate(-4deg)"><div style="height:400px;border-radius:18px;background:#F2EEE8;display:grid;place-items:center">${art.bottle(220,270)}</div><div class="mono" style="font-size:24px;color:#6E6B64;margin-top:16px">product.jpg</div></div>
+  <svg class="a" style="left:0;top:0" width="1080" height="1920"><path d="M430 900 C520 860 560 900 600 960" stroke="#E0875F" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M582 944 L602 966 L612 938" stroke="#E0875F" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div class="a" style="left:330px;top:900px;width:710px;height:720px;border-radius:30px;overflow:hidden;border:8px solid #fff;box-shadow:0 40px 80px -24px rgba(90,50,30,.55);transform:rotate(2.5deg)">
+   <div style="position:absolute;inset:0">${art.sunset(710,720,'p')}</div>
+   <div style="position:absolute;left:190px;top:200px">${art.bottle(330,400)}</div>
+   <div style="position:absolute;left:28px;top:26px;font-weight:800;font-size:58px;color:#fff;letter-spacing:-.02em;text-shadow:0 4px 0 #97533C">GTA<br>INSPIRED</div>
+   <div style="position:absolute;left:24px;bottom:24px;display:flex;gap:10px"><span class="pill" style="font-size:24px;padding:8px 20px">${hf(28)} /miami-hf</span>${exTag()}</div></div>`,
+// 9 · connect — Claude connectors
+s9:()=>`<div class="a lc" style="left:40px;top:650px;width:1000px;transform:rotate(-1deg)">${bar('Claude · Settings',claude(34))}
+  <div style="padding:36px 44px 44px">
+   <div style="font-size:50px;font-weight:800;letter-spacing:-.03em">Connectors</div>
+   <div style="display:flex;align-items:center;gap:24px;margin-top:30px;padding:28px;border-radius:24px;border:3px solid #E0875F;background:#FBF8F4;box-shadow:0 0 0 8px rgba(244,168,132,.18)">${hf(84)}
+    <div><div style="font-size:46px;font-weight:800">Higgsfield MCP</div><div class="mono" style="font-size:26px;color:#6E6B64;margin-top:6px">mcp.higgsfield.ai/mcp</div></div>
+    <div style="margin-left:auto;width:120px;height:66px;border-radius:40px;background:#3FB950;position:relative"><div style="position:absolute;right:6px;top:6px;width:54px;height:54px;border-radius:50%;background:#fff"></div></div></div>
+   ${['Google Drive','GitHub'].map(n=>`<div style="display:flex;align-items:center;gap:24px;margin-top:18px;padding:22px 28px;opacity:.45"><span style="width:60px;height:60px;border-radius:16px;background:#E2DFDA"></span><span style="font-size:36px;font-weight:700">${n}</span></div>`).join('')}
+   <div style="display:flex;gap:14px;margin-top:22px">${green('✓ connected')}${grey('custom connector')}</div></div></div>
+  <div class="a" style="left:640px;top:880px">${cursor(56)}</div>`,
+// 10 · CTA
+s10:()=>`<div class="a ticks" style="left:60px;top:650px;width:960px;height:300px;background:#F4A884;border:3px solid #E0875F;border-radius:26px;display:grid;place-items:center;box-shadow:0 30px 60px -24px rgba(151,83,60,.55);transform:rotate(-1.5deg)">${corner(-13)}
+   <div style="text-align:center"><div class="mono" style="font-size:30px;letter-spacing:.3em;color:#97533C">BLACK FRIDAY SALE</div><div style="font-weight:800;font-size:150px;letter-spacing:-.05em;line-height:1">HIGGSFIELD</div></div></div>
+  <div class="a lc" style="left:90px;top:1000px;width:900px;padding:22px 36px 34px">
+   <div style="width:70px;height:7px;border-radius:4px;background:#E2DFDA;margin:0 auto 18px"></div>
+   <div style="display:flex;align-items:center;gap:16px;font-size:44px;font-weight:800"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1A1A1E" stroke-width="2.4"><path d="M4 5h16v11H9l-5 4z"/></svg>Comments</div>
+   <div style="display:flex;align-items:center;gap:20px;margin-top:20px;background:#FCEFE8;border-left:6px solid #E0875F;border-radius:14px;padding:18px 22px"><span style="display:inline-grid;place-items:center;width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,#F7C3A6,#E48F69);font-weight:800;font-size:26px">you</span><div><div style="font-size:30px;font-weight:600">@you <span style="color:#C8693F">now</span></div><div style="font-size:46px;font-weight:800;letter-spacing:-.02em">HIGGSFIELD</div></div></div>
+   <div style="margin:16px 0 0 110px"><span class="tag" style="background:#FCEFE8;border:2px solid #F2C9B4;color:#97533C;font-family:Jakarta;font-weight:700;font-size:30px">link sent <span style="color:#3FB950">✓</span> <span class="mono" style="font-size:24px;color:#6E6B64;font-weight:400">· Black Friday sale</span></span></div>
+   <div style="display:flex;align-items:center;gap:16px;margin-top:26px"><div style="flex:1;border:2px solid #E2DFDA;border-radius:40px;padding:18px 28px;font-size:32px;color:#8A8780">Add a comment…</div>
+    <div style="width:76px;height:76px;border-radius:50%;background:#F4A884;display:grid;place-items:center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1A1A1E" stroke-width="2.8" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></div></div></div>`,
+
+// 11 · salmon — credits draining
+s11:()=>`<div class="a lc ticks" style="left:70px;top:660px;width:940px;padding:50px 56px 54px;transform:rotate(1.2deg)">
+   <div style="display:flex;align-items:center;gap:20px">${hf(64)}<div><div style="font-size:50px;font-weight:800;letter-spacing:-.03em">Usage credits</div><div class="mono" style="font-size:26px;color:#8A8780;margin-top:4px">after the 3 days</div></div><span style="margin-left:auto">${salmonTag('paid')}</span></div>
+   <div style="font-size:220px;font-weight:800;letter-spacing:-.06em;line-height:.9;margin-top:40px">−<span style="color:#E0875F">40</span></div>
+   <div class="mono" style="font-size:30px;color:#6E6B64">credits · one video</div>
+   <div style="height:44px;border-radius:22px;background:#F2F0EC;margin-top:36px;overflow:hidden"><div style="width:22%;height:100%;background:linear-gradient(90deg,#E0875F,#F4A884)"></div></div>
+   <div class="mono" style="display:flex;justify-content:space-between;font-size:24px;color:#8A8780;margin-top:12px"><span>balance</span><span>running low</span></div>
+   <div style="display:flex;gap:14px;margin-top:30px">${exTag('example data')}${grey('images')}${grey('videos')}</div></div>`,
+// 12 · type /shortstudio
+s12:()=>`<div class="a lc" style="left:40px;top:650px;width:1000px;transform:rotate(-1deg)">${chatTop('Claude')}
+  <div style="padding:40px 40px 44px">
+   <div class="lc" style="border-radius:22px;padding:10px;box-shadow:none;margin-bottom:22px">${['shortstudio|edit reels · cut every word','shorts-captions|captions only'].map((r,i)=>{const [c,d]=r.split('|');return `<div style="display:flex;align-items:center;gap:18px;padding:18px 20px;border-radius:14px;${i?'opacity:.5':'background:#FCEFE8'}">${hf(44)}<span class="mono" style="font-size:34px;font-weight:700;color:#C8693F">/${c}</span><span class="mono" style="font-size:24px;color:#8A8780;margin-left:auto">${d}</span></div>`}).join('')}</div>
+   <div class="mono" style="border:3px solid #E0875F;border-radius:22px;padding:30px;font-size:52px;background:#FBF8F4;box-shadow:0 0 0 8px rgba(244,168,132,.18)"><span style="color:#C8693F">/shortstudio</span>${caret}</div>
+   <div style="display:flex;gap:14px;margin-top:24px">${grey('+ my_reel.mp4')}${green('✓ it works')}</div></div></div>`,
+// 13 · the commands behind this shot
+s13:()=>`<div class="a lc" style="left:40px;top:650px;width:1000px;transform:rotate(1deg)">${chatTop('Claude')}
+  <div style="padding:36px 40px 40px">
+   <div style="display:flex;gap:22px;align-items:center"><div style="width:180px;height:180px;border-radius:20px;background:#F2EEE8;display:grid;place-items:center">${art.bottle(120,150)}</div><div class="mono" style="font-size:28px;color:#6E6B64">product.jpg<br><span style="color:#1A1A1E">+ 3 commands</span></div></div>
+   ${[['miami-hf','sunset boulevard'],['supercar-hf','car in the shot'],['helicopter-hf','aerial city']].map((c,i)=>`<div style="display:flex;align-items:center;gap:20px;margin-top:20px;padding:24px 28px;border-radius:20px;border:2px solid ${i?'#E2DFDA':'#E0875F'};background:${i?'#fff':'#FBF8F4'}">${hf(48)}<span class="mono" style="font-size:44px;font-weight:700;color:#C8693F">/${c[0]}</span><span class="mono" style="font-size:24px;color:#8A8780;margin-left:auto">${c[1]}</span></div>`).join('')}
+   <div style="display:flex;gap:14px;margin-top:26px">${salmonTag('GTA inspired')}${grey('3 shots')}</div></div></div>`,
+};
+// ---------- frames ----------
+const F={
+1:()=>chrome('paper','THE CLOCK','3 days')+head('So you have {three days}',100)+S.s2(),
+2:()=>chrome('paper','THE NEWS','on Claude')+head('to generate {unlimited} images and videos on [Claude]',84)+S.s1(),
+3:()=>chrome('salmon','THE CATCH','then paid')+head('before it goes [paid] and uses up credits',88,'#97533C','var(--ink)',60,1.14,'boxS')+S.s11(),
+4:()=>chrome('paper','THE LIST','top 4')+head('The top {four things} to do before it goes paid',84)+S.s3(),
+5:()=>chrome('paper','NO. 1 · WEBSITE','1 / 4')+head('Number one, build a [website]',92)+S.s4(),
+6:()=>chrome('paper','NO. 1 · RESULT','built','var(--gr)')+head('Claude builds it out {in that look}',88)+S.s5(),
+7:()=>chrome('paper','NO. 2 · REELS','2 / 4')+head('Claude edits all your reels with [Short Studio]',84)+S.s6(),
+8:()=>chrome('paper','NO. 2 · THE COMMAND','it works','var(--gr)')+head('Just type {/shortstudio}',96)+S.s12(),
+9:()=>chrome('dark','NO. 3 · FILM','3 / 4')+head('Make a {4K} film scene',96,'#8A8780','#F5EFEA')+S.s7(),
+10:()=>chrome('paper','NO. 4 · PRODUCT AD','4 / 4')+head('Turn a product photo into a [GTA inspired] ad',84)+S.s8(),
+11:()=>chrome('paper','NO. 4 · COMMANDS','3 shots')+head('Here are the {commands} behind this shot',88)+S.s13(),
+12:()=>chrome('paper','THE SETUP','MCP')+head('Connect [Higgsfield MCP] to Claude',92)+S.s9(),
+13:()=>chrome('paper','COMMENT','keyword HIGGSFIELD','var(--gr)','● recreated demo · not affiliated with Higgsfield or Anthropic')+head("Comment {Higgsfield,} I'll send it to [you]",88)+S.s10(),
+14:()=>chrome('paper','NO. 1 · WEBSITE','1 / 4')+head("Number one, build a <span style='filter:blur(10px);opacity:.5'>website</span>",92)
+  +`<div class="a" style="inset:0;filter:url(#mb)"><div class="a" style="inset:0;transform:translateX(-430px)">${S.s4()}</div><div class="a" style="inset:0;transform:translateX(330px)">${S.s5()}</div></div>`,
+};
+
+// ---------- covers (9:16; message inside the 4:5 band y 285–1635 and the 1:1 band y 420–1500) ----------
+const big=(html,size,top,color='var(--ink)')=>`<div class="a" style="left:40px;right:40px;top:${top}px;text-align:center;font-weight:800;font-size:${size}px;line-height:.98;letter-spacing:-.055em;color:${color}">${html}</div>`;
+const hdr=(c='#8A8780')=>`<div class="a" style="left:0;right:0;top:330px;text-align:center;font-family:InterH;font-size:26px;letter-spacing:.45em;color:${c};opacity:.85">HANEEFBUILDS.AI</div>`;
+const tile=(inner,w,h,rot,extra='')=>`<div style="width:${w}px;height:${h}px;border-radius:22px;overflow:hidden;position:relative;border:6px solid #fff;box-shadow:0 26px 50px -20px rgba(70,50,35,.5);transform:rotate(${rot}deg);flex:none">${inner}${extra}</div>`;
+const T={
+ sunset:(w,h)=>art.sunset(w,h,'c'+w),
+ gta:(w,h)=>`<div style="position:absolute;inset:0">${art.sunset(w,h,'g'+w)}</div><div style="position:absolute;left:${w*.3}px;top:${h*.28}px">${art.bottle(w*.45,h*.6)}</div><div style="position:absolute;left:14px;top:12px;font-weight:800;font-size:${w*.11}px;line-height:1;color:#fff;text-shadow:0 3px 0 #97533C">GTA<br>INSPIRED</div>`,
+ film:(w,h)=>`<div style="position:absolute;inset:0">${art.duel(w,h)}</div><div style="position:absolute;left:0;right:0;top:0;height:${h*.12}px;background:#000"></div><div style="position:absolute;left:0;right:0;bottom:0;height:${h*.12}px;background:#000"></div><div class="mono" style="position:absolute;right:10px;top:4px;font-size:${h*.07}px;color:#F4A884">4K</div>`,
+ site:(w,h)=>`<div style="position:absolute;inset:0;background:#F7F1EA;padding:${w*.07}px"><div style="font-weight:800;font-size:${w*.13}px;line-height:.95;letter-spacing:-.05em">Gifts that<br>make <span style="color:#E0875F">noise.</span></div><div style="display:flex;gap:8px;margin-top:${h*.1}px"><div style="flex:1.3;height:${h*.32}px;border-radius:12px;background:linear-gradient(150deg,#F4A884,#E0875F)"></div><div style="flex:1;height:${h*.32}px;border-radius:12px;background:#1A1A1E"></div></div></div>`,
+};
+const C1=()=>`<div class="bg-paper a" style="inset:0"></div><div class="grid" style="--gl:rgba(20,20,22,.06)"></div><div class="glow"></div><div class="grain"></div>
+ ${hdr()}
+ ${big(`<span style="color:#8A8780">Claude can now</span><br><span class="chip" style="padding:0 .12em">make videos</span>`,124,400)}
+ <div class="a mono" style="left:0;right:0;top:690px;text-align:center;font-size:36px;color:#6E6B64">4 things to make before it goes paid</div>
+ <div class="a" style="left:0;right:0;top:790px;display:flex;justify-content:center;gap:24px;flex-wrap:wrap;padding:0 40px">
+  ${tile(T.film(470,320),470,320,-3)}${tile(T.gta(470,320),470,320,2.5)}
+  ${tile(T.site(470,320),470,320,1.5)}${tile(T.sunset(470,320),470,320,-2)}</div>
+ <div class="a" style="left:0;right:0;top:1540px;display:flex;justify-content:center;gap:16px"><span class="pill" style="font-size:30px;padding:14px 30px">${hf(36)} Higgsfield × Claude</span><span class="pill" style="font-size:30px;padding:14px 30px;background:#F4A884">4 ideas</span></div>`;
+const C2=()=>`<div class="bg-dark a" style="inset:0"></div><div class="grid" style="--gl:rgba(255,255,255,.045)"></div><div class="grain"></div>
+ ${hdr('#9a948b')}
+ ${big(`<span style="color:#8A8780">You have</span> <span class="chip">3 days</span>`,124,400,'#F5EFEA')}
+ <div class="a mono" style="left:0;right:0;top:590px;display:flex;justify-content:center;gap:18px">${['72','00','00'].map((v,i)=>`<div style="width:220px;text-align:center;background:#F5EFEA;color:#1A1A1E;border-radius:22px;padding:16px 0;font-size:120px;font-weight:700;line-height:1">${v}<div style="font-size:22px;color:#6E6B64;letter-spacing:.2em;margin-top:6px">${['HRS','MIN','SEC'][i]}</div></div>`).join('')}</div>
+ ${big(`to make AI videos<br><span style="color:#F4A884">in Claude.</span>`,108,860,'#F5EFEA')}
+ <div class="a" style="left:60px;top:1130px;width:960px;height:420px;border-radius:26px;overflow:hidden;box-shadow:0 40px 80px -20px rgba(0,0,0,.7);transform:rotate(-1.5deg)">${T.film(960,420)}</div>`;
+const C3=()=>`<div class="bg-salmon a" style="inset:0"></div><div class="grid" style="--gl:rgba(120,50,20,.10)"></div><div class="grain"></div>
+ ${hdr('#97533C')}
+ ${big(`4 things to make<br>in Claude <span style="color:#fff">now</span>`,124,410)}
+ <div class="a" style="left:60px;top:720px;width:960px;display:grid;grid-template-columns:1fr 1fr;gap:26px">
+  ${[['website',T.site],['reel edit',null],['film scene',T.film],['GTA ad',T.gta]].map(([n,f],i)=>`<div class="lc" style="padding:16px;transform:rotate(${[-1.5,1.2,1,-1.2][i]}deg)"><div style="height:270px;border-radius:18px;overflow:hidden;position:relative;background:${f?'#000':'linear-gradient(170deg,#3B332E,#1F1B19)'}">${f?f(428,270):`<div style="position:absolute;left:24px;right:24px;top:30px;height:110px;border-radius:14px;background:#fff;padding:16px"><div style="height:14px;width:70%;border-radius:7px;background:#F4A884"></div><div style="height:12px;width:50%;border-radius:6px;background:#E2DFDA;margin-top:12px"></div></div><div style="position:absolute;left:0;right:0;bottom:30px;display:flex;gap:4px;padding:0 24px">${['this','is','how','I','edit'].map((w,k)=>`<div style="flex:1;height:46px;border-radius:8px;background:${k%2?'#FCEFE8':'#F4A884'};display:grid;place-items:center;font-size:18px;font-weight:700">${w}</div>`).join('')}</div>`}</div>
+   <div style="display:flex;align-items:center;gap:14px;margin-top:14px"><span style="display:grid;place-items:center;width:58px;height:58px;border-radius:14px;background:${i?'#F2F0EC':'#F4A884'};font-weight:800;font-size:34px">${i+1}</span><span style="font-size:40px;font-weight:800;letter-spacing:-.03em">${n}</span></div></div>`).join('')}</div>
+ <div class="a" style="left:0;right:0;top:1550px;display:flex;justify-content:center"><span class="pill" style="font-size:30px;padding:14px 30px">${hf(36)} with Higgsfield · before it goes paid</span></div>`;
+Object.assign(F,{A:C1,B:C2,C:C3});
+const id=new URLSearchParams(location.search).get('f')||'1';
+document.getElementById('root').innerHTML=`<div class="f">${F[id]()}</div>`;
+document.fonts.ready.then(()=>{const h=document.querySelector('.hl');if(!h)return;let z=+h.dataset.s;const lh=+(h.dataset.lh||1.14);
+ while(h.offsetHeight>z*lh*2+12&&z>56){z-=4;h.style.fontSize=z+'px'}});
+</script></body></html>

@@ -1,0 +1,11 @@
+Claude Code is the agent. Claude is the brain. This repo swaps the brain.
+
+FreeLLMAPI runs a tiny server on your computer that speaks Claude's API, so Claude Code thinks it's talking to Claude — while every request goes to a free model. You add your own free keys (Gemini, Qwen, DeepSeek and 84 more) and when one hits its limit it jumps to the next.
+
+The repo lists 87 free providers, 1,313 endpoints and about 10.1B free tokens a month as of 21 Nov 2026 — those numbers move, so check the README before you rely on them. MIT, actively maintained.
+
+Two honest notes: it is not real Claude, and I wouldn't use it for client work. Side projects, experiments, glue code? Go for it.
+
+Comment "FREE" and I'll send you the repo.
+
+#claudecode #aitools #llm #sideprojects #buildinpublic #vibecoding

@@ -1,0 +1,46 @@
+{
+ "name": "off_grid",
+ "keyword": "PHONE",
+ "composition": "OffGrid",
+ "format": "9:16",
+ "size": "1080x1920",
+ "fps": 30,
+ "look": "haneefbuilds theme (skill haneefbuilds-reel)",
+ "voice": {
+  "engine": "voicestudio",
+  "profile_id": "4aacc994",
+  "name": "Haneef Shaik",
+  "speed": 1.05,
+  "seed": 7,
+  "take": "voice/take.wav",
+  "duration_s": 23.95,
+  "check": "89/89 words heard by small.en with no prompt, nothing filled; seeds 21 (23.5 s) and 42 (21.4 s, rushed) rejected"
+ },
+ "music": "Kraft Twerk (Arulo) bed reused from claude_ultra, vol 0.42; its break sits under 'So comment PHONE' and the beat return lands at 22.30 s, 3 frames after the keyword slam (22.20)",
+ "decisions": [
+  "reference: 720x1280 talking-head reel, 24.9 s, 107 words (4.31 w/s), keyword 'Phone', zero hard cuts, all motion transitions",
+  "the reference calls the product 'Private LLM' and shows github.com/ogham/private-llm, which returns 404; the app in its own App Store screenshot is Off Grid AI (Wednesday Solutions), repo off-grid-ai/OGAM - owner chose the real name (2026-11-22)",
+  "owner: tighten the script into our voice (~3.2 w/s), no talking head, no fabricated screenshots, reuse the Kraft Twerk bed (2026-11-22)",
+  "script 89 words -> 23.95 s at 3.72 w/s (reference 4.31; our approved reels ~3.0-3.4)",
+  "'completely free' corrected: app is free, Pro is an optional paid add-on - no price on screen, and the voice says 'free', not 'completely free'",
+  "'no internet at all' corrected: offline once a model is downloaded; the first download, the HF search and the optional web tool need internet - shown as 'UPLOADS 0 KB' and a Hugging Face search row",
+  "'checking your phone' / 'setting things up' are the reference's invented strings -> the app's real copy 'Finding model choices' is used instead",
+  "models are real: Qwen3 4B (Apache-2.0), Llama 3.2 3B Instruct, Llama 3.2 3B abliterated; the reference's 'Dolphin 3.0 Llama 3.2 3B' no longer exists on HF and is not used",
+  "device facts: iPhone 17 Pro, 12 GB RAM, A19 Pro (GSMArena/MacRumors, 2026-11-22)",
+  "keyword PHONE, link github.com/off-grid-ai/OGAM",
+  "look only from the reference, not its talking head, blue chips, orange phone glow or fabricated browser screenshots",
+  "QA: 12 picture defects found and fixed across 6 render passes (see reels/off_grid/qa.md); dark-beat stamp retimed to 'completely'; CTA rise moved under the wipe"
+ ],
+ "outputs": {
+  "file": "reels/off_grid/reel_off_grid_v1.mp4",
+  "master": "remotion/out/off_grid_final.mp4",
+  "frames": 766,
+  "duration_s": 25.6,
+  "lufs": -14.0,
+  "true_peak_dbfs": -1.5,
+  "contact_sheet": "reels/off_grid/contact_sheet_v1.png",
+  "render": "cd remotion && npx remotion render OffGrid out/off_grid_final.mp4 --codec=h264 --crf=16 --concurrency=5 --port=3417",
+  "export": "$PY .claude/skills/haneefbuilds-reel/scripts/export_ig.py remotion/out/off_grid_final.mp4 reels/off_grid/reel_off_grid_v1.mp4",
+  "word_check": "89/89 words, no diffs (faster-whisper small.en, no prompt, on the export)"
+ }
+}

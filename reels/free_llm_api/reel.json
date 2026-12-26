@@ -1,0 +1,40 @@
+{
+ "name": "free_llm_api",
+ "keyword": "FREE",
+ "composition": "FreeLlmApi",
+ "format": "9:16",
+ "size": "1080x1920",
+ "fps": 30,
+ "look": "haneefbuilds theme (skill haneefbuilds-reel)",
+ "voice": {
+  "engine": "voicestudio",
+  "profile_id": "4aacc994",
+  "name": "Haneef Shaik",
+  "speed": 1.04,
+  "seed": 7,
+  "take": "voice/take.wav",
+  "duration_s": 36.31
+ },
+ "music": "v1 bed \u2014 Mixkit Cat Walk, cut to 37.6 s (owner choice)",
+ "decisions": [
+  "script verbatim from reel_freellmapi_v1_bed.mp4; no research or fact-check pass (owner: facts confirmed)",
+  "voice re-recorded fresh in VoiceStudio (owner choice), 3 seeds at speed 1.04, picked by no-prompt Whisper + length",
+  "music: reuse the v1 Mixkit Cat Walk bed",
+  "style: rebuilt on the current haneefbuilds kit; the v1 reel is the approved style reference",
+  "16 beats kept: price \u2192 agent \u2192 brain \u2192 swap \u2192 salmon name \u2192 87 providers \u2192 10B tokens \u2192 one key \u2192 trick \u2192 localhost \u2192 route \u2192 failover \u2192 catch \u2192 not real Claude \u2192 fit \u2192 comment FREE",
+  "keyword FREE (was 'free' in the spoken take)"
+ ],
+ "source_reel": "/Users/haneefshaikh/Documents/Video_production/reels/free_llm_api/reel_freellmapi_v1_bed.mp4",
+ "reference_breakdown": "1080x1920, 30 fps, 37.8 s, 126 words, 16 spoken lines, bed mix",
+ "script": "approved v1 script verbatim, 126 words / 16 lines (owner: same script, facts already confirmed)",
+ "outputs": {
+  "file": "reels/free_llm_api/reel_free_llm_api_v1.mp4",
+  "master": "remotion/out/free_llm_api_v4.mp4",
+  "frames": 1131,
+  "duration_s": 37.7,
+  "lufs": -14.0,
+  "true_peak_dbfs": -1.4,
+  "render": "cd remotion && npx remotion render FreeLlmApi out/free_llm_api_v4.mp4 --codec=h264 --crf=16 --concurrency=8 --port=3417",
+  "export": "$PY .claude/skills/haneefbuilds-reel/scripts/export_ig.py remotion/out/free_llm_api_v4.mp4 reels/free_llm_api/reel_free_llm_api_v1.mp4"
+ }
+}

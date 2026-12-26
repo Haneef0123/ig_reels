@@ -1,0 +1,530 @@
+[
+  {
+    "w": "Your",
+    "start": 0.0,
+    "end": 0.28,
+    "phrase": 0
+  },
+  {
+    "w": "app",
+    "start": 0.28,
+    "end": 0.5,
+    "phrase": 0
+  },
+  {
+    "w": "looks",
+    "start": 0.5,
+    "end": 0.72,
+    "phrase": 0
+  },
+  {
+    "w": "like",
+    "start": 0.72,
+    "end": 0.94,
+    "phrase": 0
+  },
+  {
+    "w": "AI",
+    "start": 0.94,
+    "end": 1.22,
+    "phrase": 0
+  },
+  {
+    "w": "built",
+    "start": 1.22,
+    "end": 1.44,
+    "phrase": 0
+  },
+  {
+    "w": "it.",
+    "start": 1.44,
+    "end": 1.7,
+    "phrase": 0
+  },
+  {
+    "w": "And",
+    "start": 1.88,
+    "end": 2.02,
+    "phrase": 0
+  },
+  {
+    "w": "everyone",
+    "start": 2.02,
+    "end": 2.4,
+    "phrase": 0
+  },
+  {
+    "w": "can",
+    "start": 2.4,
+    "end": 2.68,
+    "phrase": 0
+  },
+  {
+    "w": "tell.",
+    "start": 2.68,
+    "end": 2.92,
+    "phrase": 0
+  },
+  {
+    "w": "It's",
+    "start": 3.14,
+    "end": 3.36,
+    "phrase": 1
+  },
+  {
+    "w": "the",
+    "start": 3.36,
+    "end": 3.5,
+    "phrase": 1
+  },
+  {
+    "w": "purple",
+    "start": 3.5,
+    "end": 3.8,
+    "phrase": 1
+  },
+  {
+    "w": "gradient,",
+    "start": 3.8,
+    "end": 4.26,
+    "phrase": 1
+  },
+  {
+    "w": "the",
+    "start": 4.56,
+    "end": 4.66,
+    "phrase": 1
+  },
+  {
+    "w": "glow,",
+    "start": 4.66,
+    "end": 4.9,
+    "phrase": 1
+  },
+  {
+    "w": "the",
+    "start": 5.22,
+    "end": 5.34,
+    "phrase": 1
+  },
+  {
+    "w": "emoji",
+    "start": 5.34,
+    "end": 5.74,
+    "phrase": 1
+  },
+  {
+    "w": "labels.",
+    "start": 5.74,
+    "end": 6.06,
+    "phrase": 1
+  },
+  {
+    "w": "This",
+    "start": 6.3,
+    "end": 6.58,
+    "phrase": 2
+  },
+  {
+    "w": "dashboard",
+    "start": 6.58,
+    "end": 7.02,
+    "phrase": 2
+  },
+  {
+    "w": "has",
+    "start": 7.02,
+    "end": 7.22,
+    "phrase": 2
+  },
+  {
+    "w": "all",
+    "start": 7.22,
+    "end": 7.5,
+    "phrase": 2
+  },
+  {
+    "w": "three.",
+    "start": 7.5,
+    "end": 7.84,
+    "phrase": 2
+  },
+  {
+    "w": "So",
+    "start": 8.08,
+    "end": 8.24,
+    "phrase": 3
+  },
+  {
+    "w": "I",
+    "start": 8.34,
+    "end": 8.44,
+    "phrase": 3
+  },
+  {
+    "w": "pointed",
+    "start": 8.44,
+    "end": 8.84,
+    "phrase": 3
+  },
+  {
+    "w": "unslop",
+    "start": 8.84,
+    "end": 9.24,
+    "phrase": 3
+  },
+  {
+    "w": "at",
+    "start": 9.24,
+    "end": 9.4,
+    "phrase": 3
+  },
+  {
+    "w": "it.",
+    "start": 9.4,
+    "end": 9.54,
+    "phrase": 3
+  },
+  {
+    "w": "It's",
+    "start": 9.68,
+    "end": 9.86,
+    "phrase": 4
+  },
+  {
+    "w": "a",
+    "start": 9.86,
+    "end": 9.96,
+    "phrase": 4
+  },
+  {
+    "w": "free",
+    "start": 9.96,
+    "end": 10.16,
+    "phrase": 4
+  },
+  {
+    "w": "skill",
+    "start": 10.16,
+    "end": 10.38,
+    "phrase": 4
+  },
+  {
+    "w": "for",
+    "start": 10.38,
+    "end": 10.62,
+    "phrase": 4
+  },
+  {
+    "w": "Claude",
+    "start": 10.62,
+    "end": 10.86,
+    "phrase": 4
+  },
+  {
+    "w": "Code",
+    "start": 10.9,
+    "end": 11.1,
+    "phrase": 4
+  },
+  {
+    "w": "and",
+    "start": 11.22,
+    "end": 11.56,
+    "phrase": 4
+  },
+  {
+    "w": "Codex.",
+    "start": 11.56,
+    "end": 11.9,
+    "phrase": 4
+  },
+  {
+    "w": "Twenty",
+    "start": 11.92,
+    "end": 12.16,
+    "phrase": 5
+  },
+  {
+    "w": "thousand",
+    "start": 12.16,
+    "end": 12.5,
+    "phrase": 5
+  },
+  {
+    "w": "stars",
+    "start": 12.5,
+    "end": 12.82,
+    "phrase": 5
+  },
+  {
+    "w": "on",
+    "start": 12.82,
+    "end": 13.08,
+    "phrase": 5
+  },
+  {
+    "w": "GitHub.",
+    "start": 13.08,
+    "end": 13.3,
+    "phrase": 5
+  },
+  {
+    "w": "It",
+    "start": 13.64,
+    "end": 13.82,
+    "phrase": 6
+  },
+  {
+    "w": "audits",
+    "start": 13.82,
+    "end": 14.1,
+    "phrase": 6
+  },
+  {
+    "w": "every",
+    "start": 14.1,
+    "end": 14.44,
+    "phrase": 6
+  },
+  {
+    "w": "tell",
+    "start": 14.44,
+    "end": 14.64,
+    "phrase": 6
+  },
+  {
+    "w": "first.",
+    "start": 14.64,
+    "end": 14.98,
+    "phrase": 6
+  },
+  {
+    "w": "Then",
+    "start": 15.32,
+    "end": 15.44,
+    "phrase": 7
+  },
+  {
+    "w": "it",
+    "start": 15.44,
+    "end": 15.58,
+    "phrase": 7
+  },
+  {
+    "w": "picks",
+    "start": 15.58,
+    "end": 15.7,
+    "phrase": 7
+  },
+  {
+    "w": "one",
+    "start": 15.7,
+    "end": 16.04,
+    "phrase": 7
+  },
+  {
+    "w": "design",
+    "start": 16.04,
+    "end": 16.36,
+    "phrase": 7
+  },
+  {
+    "w": "direction",
+    "start": 16.36,
+    "end": 16.68,
+    "phrase": 7
+  },
+  {
+    "w": "that",
+    "start": 16.68,
+    "end": 17.04,
+    "phrase": 7
+  },
+  {
+    "w": "fits",
+    "start": 17.04,
+    "end": 17.2,
+    "phrase": 7
+  },
+  {
+    "w": "the",
+    "start": 17.2,
+    "end": 17.42,
+    "phrase": 7
+  },
+  {
+    "w": "product.",
+    "start": 17.42,
+    "end": 17.68,
+    "phrase": 7
+  },
+  {
+    "w": "Then",
+    "start": 17.92,
+    "end": 18.18,
+    "phrase": 8
+  },
+  {
+    "w": "it",
+    "start": 18.18,
+    "end": 18.38,
+    "phrase": 8
+  },
+  {
+    "w": "rebuilds",
+    "start": 18.38,
+    "end": 18.76,
+    "phrase": 8
+  },
+  {
+    "w": "the",
+    "start": 18.76,
+    "end": 18.9,
+    "phrase": 8
+  },
+  {
+    "w": "screen",
+    "start": 18.9,
+    "end": 19.16,
+    "phrase": 8
+  },
+  {
+    "w": "in",
+    "start": 19.16,
+    "end": 19.34,
+    "phrase": 8
+  },
+  {
+    "w": "nine",
+    "start": 19.34,
+    "end": 19.58,
+    "phrase": 8
+  },
+  {
+    "w": "passes.",
+    "start": 19.58,
+    "end": 20.06,
+    "phrase": 8
+  },
+  {
+    "w": "Spacing.",
+    "start": 20.32,
+    "end": 20.78,
+    "phrase": 9
+  },
+  {
+    "w": "Color.",
+    "start": 20.93,
+    "end": 21.24,
+    "phrase": 9
+  },
+  {
+    "w": "Icons.",
+    "start": 21.56,
+    "end": 21.88,
+    "phrase": 9
+  },
+  {
+    "w": "Copy.",
+    "start": 22.22,
+    "end": 22.42,
+    "phrase": 9
+  },
+  {
+    "w": "Type.",
+    "start": 22.62,
+    "end": 22.86,
+    "phrase": 9
+  },
+  {
+    "w": "Layout.",
+    "start": 23.16,
+    "end": 23.32,
+    "phrase": 9
+  },
+  {
+    "w": "Details.",
+    "start": 23.76,
+    "end": 24.06,
+    "phrase": 9
+  },
+  {
+    "w": "Visuals.",
+    "start": 24.5,
+    "end": 24.94,
+    "phrase": 9
+  },
+  {
+    "w": "Motion.",
+    "start": 25.06,
+    "end": 25.24,
+    "phrase": 9
+  },
+  {
+    "w": "Same",
+    "start": 25.64,
+    "end": 25.82,
+    "phrase": 10
+  },
+  {
+    "w": "app.",
+    "start": 25.82,
+    "end": 26.04,
+    "phrase": 10
+  },
+  {
+    "w": "Designed.",
+    "start": 26.32,
+    "end": 26.6,
+    "phrase": 10
+  },
+  {
+    "w": "Comment",
+    "start": 26.92,
+    "end": 27.12,
+    "phrase": 11
+  },
+  {
+    "w": "unslop",
+    "start": 27.12,
+    "end": 27.7,
+    "phrase": 11
+  },
+  {
+    "w": "and",
+    "start": 27.7,
+    "end": 27.88,
+    "phrase": 11
+  },
+  {
+    "w": "I'll",
+    "start": 27.9,
+    "end": 28.04,
+    "phrase": 11
+  },
+  {
+    "w": "send",
+    "start": 28.04,
+    "end": 28.18,
+    "phrase": 11
+  },
+  {
+    "w": "you",
+    "start": 28.18,
+    "end": 28.36,
+    "phrase": 11
+  },
+  {
+    "w": "the",
+    "start": 28.36,
+    "end": 28.48,
+    "phrase": 11
+  },
+  {
+    "w": "link.",
+    "start": 28.48,
+    "end": 28.68,
+    "phrase": 11
+  }
+]

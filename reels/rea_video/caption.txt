@@ -1,0 +1,7 @@
+You can reverse engineer any viral video now — shot by shot.
+
+It tells you whether each shot was filmed, AI-generated or built in code, pulls every caption with its timing, every cut, the BPM and where each sound effect lands — then gives you a prompt per shot and a full remake plan.
+
+Comment "REVERSE" and I'll send you the link.
+
+#claudecode #aitools #videoediting #contentcreation #remotion

@@ -1,0 +1,27 @@
+node_modules/
+dist/
+out/
+.DS_Store
+.env*
+__pycache__/
+*.pyc
+.claude/settings.local.json
+
+# media and renders: code only
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.npy
+
+# third-party reference material
+_ref*/
+reels/_ref*/
+rv_site.html

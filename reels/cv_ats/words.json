@@ -1,0 +1,1040 @@
+[
+ {
+  "w": "Nobody",
+  "start": 0.0,
+  "end": 0.42,
+  "phrase": 0
+ },
+ {
+  "w": "rejects",
+  "start": 0.42,
+  "end": 0.86,
+  "phrase": 0
+ },
+ {
+  "w": "your",
+  "start": 0.86,
+  "end": 1.18,
+  "phrase": 0
+ },
+ {
+  "w": "CV",
+  "start": 1.18,
+  "end": 1.52,
+  "phrase": 0
+ },
+ {
+  "w": "because",
+  "start": 1.52,
+  "end": 1.86,
+  "phrase": 0
+ },
+ {
+  "w": "it's",
+  "start": 1.86,
+  "end": 2.1,
+  "phrase": 0
+ },
+ {
+  "w": "bad.",
+  "start": 2.1,
+  "end": 2.38,
+  "phrase": 0
+ },
+ {
+  "w": "They",
+  "start": 2.72,
+  "end": 2.84,
+  "phrase": 0
+ },
+ {
+  "w": "reject",
+  "start": 2.84,
+  "end": 3.12,
+  "phrase": 0
+ },
+ {
+  "w": "it",
+  "start": 3.12,
+  "end": 3.36,
+  "phrase": 0
+ },
+ {
+  "w": "because",
+  "start": 3.36,
+  "end": 3.56,
+  "phrase": 0
+ },
+ {
+  "w": "it",
+  "start": 3.56,
+  "end": 3.68,
+  "phrase": 0
+ },
+ {
+  "w": "sounds",
+  "start": 3.68,
+  "end": 4.06,
+  "phrase": 0
+ },
+ {
+  "w": "like",
+  "start": 4.06,
+  "end": 4.36,
+  "phrase": 0
+ },
+ {
+  "w": "everyone",
+  "start": 4.36,
+  "end": 4.76,
+  "phrase": 0
+ },
+ {
+  "w": "else's.",
+  "start": 4.76,
+  "end": 5.22,
+  "phrase": 0
+ },
+ {
+  "w": "I've",
+  "start": 5.4,
+  "end": 5.62,
+  "phrase": 1
+ },
+ {
+  "w": "read",
+  "start": 5.62,
+  "end": 5.74,
+  "phrase": 1
+ },
+ {
+  "w": "a",
+  "start": 5.74,
+  "end": 5.86,
+  "phrase": 1
+ },
+ {
+  "w": "lot",
+  "start": 5.86,
+  "end": 6.0,
+  "phrase": 1
+ },
+ {
+  "w": "of",
+  "start": 6.0,
+  "end": 6.14,
+  "phrase": 1
+ },
+ {
+  "w": "these.",
+  "start": 6.14,
+  "end": 6.34,
+  "phrase": 1
+ },
+ {
+  "w": "They",
+  "start": 6.58,
+  "end": 6.64,
+  "phrase": 1
+ },
+ {
+  "w": "all",
+  "start": 6.64,
+  "end": 6.9,
+  "phrase": 1
+ },
+ {
+  "w": "open",
+  "start": 6.9,
+  "end": 7.2,
+  "phrase": 1
+ },
+ {
+  "w": "the",
+  "start": 7.2,
+  "end": 7.36,
+  "phrase": 1
+ },
+ {
+  "w": "same",
+  "start": 7.36,
+  "end": 7.58,
+  "phrase": 1
+ },
+ {
+  "w": "way.",
+  "start": 7.58,
+  "end": 7.9,
+  "phrase": 1
+ },
+ {
+  "w": "Results-driven",
+  "start": 8.04,
+  "end": 8.72,
+  "phrase": 1
+ },
+ {
+  "w": "professional.",
+  "start": 8.72,
+  "end": 9.34,
+  "phrase": 1
+ },
+ {
+  "w": "Passionate",
+  "start": 9.78,
+  "end": 10.14,
+  "phrase": 1
+ },
+ {
+  "w": "about",
+  "start": 10.14,
+  "end": 10.42,
+  "phrase": 1
+ },
+ {
+  "w": "innovation.",
+  "start": 10.42,
+  "end": 10.94,
+  "phrase": 1
+ },
+ {
+  "w": "Detail-oriented",
+  "start": 11.2,
+  "end": 11.98,
+  "phrase": 1
+ },
+ {
+  "w": "team",
+  "start": 11.98,
+  "end": 12.46,
+  "phrase": 1
+ },
+ {
+  "w": "player.",
+  "start": 12.46,
+  "end": 12.74,
+  "phrase": 1
+ },
+ {
+  "w": "By",
+  "start": 13.08,
+  "end": 13.2,
+  "phrase": 1
+ },
+ {
+  "w": "line",
+  "start": 13.2,
+  "end": 13.38,
+  "phrase": 1
+ },
+ {
+  "w": "three,",
+  "start": 13.38,
+  "end": 13.68,
+  "phrase": 1
+ },
+ {
+  "w": "the",
+  "start": 13.8,
+  "end": 13.86,
+  "phrase": 1
+ },
+ {
+  "w": "recruiter",
+  "start": 13.86,
+  "end": 14.28,
+  "phrase": 1
+ },
+ {
+  "w": "has",
+  "start": 14.28,
+  "end": 14.46,
+  "phrase": 1
+ },
+ {
+  "w": "already",
+  "start": 14.46,
+  "end": 14.78,
+  "phrase": 1
+ },
+ {
+  "w": "stopped",
+  "start": 14.78,
+  "end": 15.14,
+  "phrase": 1
+ },
+ {
+  "w": "reading.",
+  "start": 15.14,
+  "end": 15.5,
+  "phrase": 1
+ },
+ {
+  "w": "And",
+  "start": 15.8,
+  "end": 15.94,
+  "phrase": 2
+ },
+ {
+  "w": "this",
+  "start": 15.94,
+  "end": 16.12,
+  "phrase": 2
+ },
+ {
+  "w": "is",
+  "start": 16.12,
+  "end": 16.24,
+  "phrase": 2
+ },
+ {
+  "w": "the",
+  "start": 16.24,
+  "end": 16.36,
+  "phrase": 2
+ },
+ {
+  "w": "part",
+  "start": 16.36,
+  "end": 16.58,
+  "phrase": 2
+ },
+ {
+  "w": "people",
+  "start": 16.58,
+  "end": 16.84,
+  "phrase": 2
+ },
+ {
+  "w": "get",
+  "start": 16.84,
+  "end": 17.1,
+  "phrase": 2
+ },
+ {
+  "w": "wrong.",
+  "start": 17.1,
+  "end": 17.46,
+  "phrase": 2
+ },
+ {
+  "w": "It's",
+  "start": 17.78,
+  "end": 18.02,
+  "phrase": 2
+ },
+ {
+  "w": "not",
+  "start": 18.02,
+  "end": 18.18,
+  "phrase": 2
+ },
+ {
+  "w": "the",
+  "start": 18.18,
+  "end": 18.36,
+  "phrase": 2
+ },
+ {
+  "w": "AI.",
+  "start": 18.36,
+  "end": 18.72,
+  "phrase": 2
+ },
+ {
+  "w": "It's",
+  "start": 19.06,
+  "end": 19.26,
+  "phrase": 2
+ },
+ {
+  "w": "that",
+  "start": 19.26,
+  "end": 19.42,
+  "phrase": 2
+ },
+ {
+  "w": "you",
+  "start": 19.42,
+  "end": 19.58,
+  "phrase": 2
+ },
+ {
+  "w": "asked",
+  "start": 19.58,
+  "end": 19.88,
+  "phrase": 2
+ },
+ {
+  "w": "it",
+  "start": 19.88,
+  "end": 20.08,
+  "phrase": 2
+ },
+ {
+  "w": "to",
+  "start": 20.08,
+  "end": 20.24,
+  "phrase": 2
+ },
+ {
+  "w": "write",
+  "start": 20.24,
+  "end": 20.38,
+  "phrase": 2
+ },
+ {
+  "w": "a",
+  "start": 20.38,
+  "end": 20.54,
+  "phrase": 2
+ },
+ {
+  "w": "CV",
+  "start": 20.54,
+  "end": 20.86,
+  "phrase": 2
+ },
+ {
+  "w": "without",
+  "start": 20.86,
+  "end": 21.24,
+  "phrase": 2
+ },
+ {
+  "w": "telling",
+  "start": 21.24,
+  "end": 21.56,
+  "phrase": 2
+ },
+ {
+  "w": "it",
+  "start": 21.56,
+  "end": 21.74,
+  "phrase": 2
+ },
+ {
+  "w": "what",
+  "start": 21.74,
+  "end": 21.92,
+  "phrase": 2
+ },
+ {
+  "w": "job",
+  "start": 21.92,
+  "end": 22.14,
+  "phrase": 2
+ },
+ {
+  "w": "you're",
+  "start": 22.14,
+  "end": 22.36,
+  "phrase": 2
+ },
+ {
+  "w": "going",
+  "start": 22.36,
+  "end": 22.58,
+  "phrase": 2
+ },
+ {
+  "w": "for.",
+  "start": 22.58,
+  "end": 22.88,
+  "phrase": 2
+ },
+ {
+  "w": "So",
+  "start": 23.14,
+  "end": 23.34,
+  "phrase": 2
+ },
+ {
+  "w": "it",
+  "start": 23.34,
+  "end": 23.46,
+  "phrase": 2
+ },
+ {
+  "w": "wrote",
+  "start": 23.46,
+  "end": 23.64,
+  "phrase": 2
+ },
+ {
+  "w": "the",
+  "start": 23.64,
+  "end": 23.8,
+  "phrase": 2
+ },
+ {
+  "w": "average",
+  "start": 23.8,
+  "end": 24.14,
+  "phrase": 2
+ },
+ {
+  "w": "of",
+  "start": 24.14,
+  "end": 24.3,
+  "phrase": 2
+ },
+ {
+  "w": "every",
+  "start": 24.3,
+  "end": 24.68,
+  "phrase": 2
+ },
+ {
+  "w": "CV",
+  "start": 24.68,
+  "end": 25.04,
+  "phrase": 2
+ },
+ {
+  "w": "it",
+  "start": 25.04,
+  "end": 25.32,
+  "phrase": 2
+ },
+ {
+  "w": "has",
+  "start": 25.32,
+  "end": 25.44,
+  "phrase": 2
+ },
+ {
+  "w": "ever",
+  "start": 25.44,
+  "end": 25.66,
+  "phrase": 2
+ },
+ {
+  "w": "seen.",
+  "start": 25.66,
+  "end": 26.06,
+  "phrase": 2
+ },
+ {
+  "w": "Average",
+  "start": 26.42,
+  "end": 26.7,
+  "phrase": 2
+ },
+ {
+  "w": "is",
+  "start": 26.7,
+  "end": 26.94,
+  "phrase": 2
+ },
+ {
+  "w": "the",
+  "start": 26.94,
+  "end": 27.08,
+  "phrase": 2
+ },
+ {
+  "w": "one",
+  "start": 27.08,
+  "end": 27.3,
+  "phrase": 2
+ },
+ {
+  "w": "thing",
+  "start": 27.3,
+  "end": 27.58,
+  "phrase": 2
+ },
+ {
+  "w": "no",
+  "start": 27.58,
+  "end": 27.84,
+  "phrase": 2
+ },
+ {
+  "w": "recruiter",
+  "start": 27.84,
+  "end": 28.24,
+  "phrase": 2
+ },
+ {
+  "w": "is",
+  "start": 28.24,
+  "end": 28.44,
+  "phrase": 2
+ },
+ {
+  "w": "looking",
+  "start": 28.44,
+  "end": 28.66,
+  "phrase": 2
+ },
+ {
+  "w": "for.",
+  "start": 28.66,
+  "end": 29.0,
+  "phrase": 2
+ },
+ {
+  "w": "Fix",
+  "start": 29.38,
+  "end": 29.46,
+  "phrase": 3
+ },
+ {
+  "w": "it",
+  "start": 29.46,
+  "end": 29.64,
+  "phrase": 3
+ },
+ {
+  "w": "in",
+  "start": 29.64,
+  "end": 29.82,
+  "phrase": 3
+ },
+ {
+  "w": "one",
+  "start": 29.82,
+  "end": 30.04,
+  "phrase": 3
+ },
+ {
+  "w": "step.",
+  "start": 30.04,
+  "end": 30.36,
+  "phrase": 3
+ },
+ {
+  "w": "Take",
+  "start": 30.68,
+  "end": 30.78,
+  "phrase": 3
+ },
+ {
+  "w": "the",
+  "start": 30.78,
+  "end": 30.96,
+  "phrase": 3
+ },
+ {
+  "w": "job",
+  "start": 30.96,
+  "end": 31.16,
+  "phrase": 3
+ },
+ {
+  "w": "description,",
+  "start": 31.16,
+  "end": 31.54,
+  "phrase": 3
+ },
+ {
+  "w": "put",
+  "start": 31.92,
+  "end": 32.04,
+  "phrase": 3
+ },
+ {
+  "w": "it",
+  "start": 32.04,
+  "end": 32.16,
+  "phrase": 3
+ },
+ {
+  "w": "into",
+  "start": 32.16,
+  "end": 32.44,
+  "phrase": 3
+ },
+ {
+  "w": "an",
+  "start": 32.44,
+  "end": 32.58,
+  "phrase": 3
+ },
+ {
+  "w": "ATS",
+  "start": 32.58,
+  "end": 33.1,
+  "phrase": 3
+ },
+ {
+  "w": "checker",
+  "start": 33.1,
+  "end": 33.58,
+  "phrase": 3
+ },
+ {
+  "w": "along",
+  "start": 33.58,
+  "end": 33.86,
+  "phrase": 3
+ },
+ {
+  "w": "with",
+  "start": 33.86,
+  "end": 34.06,
+  "phrase": 3
+ },
+ {
+  "w": "your",
+  "start": 34.06,
+  "end": 34.22,
+  "phrase": 3
+ },
+ {
+  "w": "CV.",
+  "start": 34.22,
+  "end": 34.46,
+  "phrase": 3
+ },
+ {
+  "w": "It",
+  "start": 34.92,
+  "end": 35.08,
+  "phrase": 3
+ },
+ {
+  "w": "scores",
+  "start": 35.08,
+  "end": 35.38,
+  "phrase": 3
+ },
+ {
+  "w": "you",
+  "start": 35.38,
+  "end": 35.62,
+  "phrase": 3
+ },
+ {
+  "w": "out",
+  "start": 35.62,
+  "end": 35.8,
+  "phrase": 3
+ },
+ {
+  "w": "of",
+  "start": 35.8,
+  "end": 35.92,
+  "phrase": 3
+ },
+ {
+  "w": "a",
+  "start": 35.92,
+  "end": 36.02,
+  "phrase": 3
+ },
+ {
+  "w": "hundred,",
+  "start": 36.02,
+  "end": 36.32,
+  "phrase": 3
+ },
+ {
+  "w": "shows",
+  "start": 36.56,
+  "end": 36.8,
+  "phrase": 3
+ },
+ {
+  "w": "the",
+  "start": 36.8,
+  "end": 37.04,
+  "phrase": 3
+ },
+ {
+  "w": "words",
+  "start": 37.04,
+  "end": 37.24,
+  "phrase": 3
+ },
+ {
+  "w": "the",
+  "start": 37.24,
+  "end": 37.46,
+  "phrase": 3
+ },
+ {
+  "w": "job",
+  "start": 37.46,
+  "end": 37.7,
+  "phrase": 3
+ },
+ {
+  "w": "ad",
+  "start": 37.7,
+  "end": 37.96,
+  "phrase": 3
+ },
+ {
+  "w": "uses",
+  "start": 37.96,
+  "end": 38.22,
+  "phrase": 3
+ },
+ {
+  "w": "that",
+  "start": 38.22,
+  "end": 38.5,
+  "phrase": 3
+ },
+ {
+  "w": "your",
+  "start": 38.5,
+  "end": 38.64,
+  "phrase": 3
+ },
+ {
+  "w": "CV",
+  "start": 38.64,
+  "end": 38.92,
+  "phrase": 3
+ },
+ {
+  "w": "doesn't,",
+  "start": 38.92,
+  "end": 39.44,
+  "phrase": 3
+ },
+ {
+  "w": "and",
+  "start": 39.44,
+  "end": 39.62,
+  "phrase": 3
+ },
+ {
+  "w": "the",
+  "start": 39.62,
+  "end": 39.74,
+  "phrase": 3
+ },
+ {
+  "w": "parts",
+  "start": 39.74,
+  "end": 39.96,
+  "phrase": 3
+ },
+ {
+  "w": "the",
+  "start": 39.96,
+  "end": 40.2,
+  "phrase": 3
+ },
+ {
+  "w": "software",
+  "start": 40.2,
+  "end": 40.58,
+  "phrase": 3
+ },
+ {
+  "w": "can't",
+  "start": 40.58,
+  "end": 40.96,
+  "phrase": 3
+ },
+ {
+  "w": "even",
+  "start": 40.96,
+  "end": 41.12,
+  "phrase": 3
+ },
+ {
+  "w": "read.",
+  "start": 41.12,
+  "end": 41.4,
+  "phrase": 3
+ },
+ {
+  "w": "Then",
+  "start": 41.62,
+  "end": 41.7,
+  "phrase": 3
+ },
+ {
+  "w": "you",
+  "start": 41.7,
+  "end": 41.86,
+  "phrase": 3
+ },
+ {
+  "w": "fix",
+  "start": 41.86,
+  "end": 42.06,
+  "phrase": 3
+ },
+ {
+  "w": "five",
+  "start": 42.06,
+  "end": 42.38,
+  "phrase": 3
+ },
+ {
+  "w": "things,",
+  "start": 42.38,
+  "end": 42.78,
+  "phrase": 3
+ },
+ {
+  "w": "not",
+  "start": 42.92,
+  "end": 43.06,
+  "phrase": 3
+ },
+ {
+  "w": "fifty.",
+  "start": 43.06,
+  "end": 43.46,
+  "phrase": 3
+ },
+ {
+  "w": "Ten",
+  "start": 43.9,
+  "end": 44.08,
+  "phrase": 4
+ },
+ {
+  "w": "minutes.",
+  "start": 44.08,
+  "end": 44.4,
+  "phrase": 4
+ },
+ {
+  "w": "Same",
+  "start": 44.8,
+  "end": 44.96,
+  "phrase": 4
+ },
+ {
+  "w": "experience,",
+  "start": 44.96,
+  "end": 45.56,
+  "phrase": 4
+ },
+ {
+  "w": "same",
+  "start": 45.82,
+  "end": 45.98,
+  "phrase": 4
+ },
+ {
+  "w": "you,",
+  "start": 45.98,
+  "end": 46.28,
+  "phrase": 4
+ },
+ {
+  "w": "just",
+  "start": 46.48,
+  "end": 46.64,
+  "phrase": 4
+ },
+ {
+  "w": "aimed",
+  "start": 46.64,
+  "end": 46.92,
+  "phrase": 4
+ },
+ {
+  "w": "at",
+  "start": 46.92,
+  "end": 47.08,
+  "phrase": 4
+ },
+ {
+  "w": "the",
+  "start": 47.08,
+  "end": 47.22,
+  "phrase": 4
+ },
+ {
+  "w": "job",
+  "start": 47.22,
+  "end": 47.48,
+  "phrase": 4
+ },
+ {
+  "w": "you",
+  "start": 47.48,
+  "end": 47.7,
+  "phrase": 4
+ },
+ {
+  "w": "actually",
+  "start": 47.7,
+  "end": 48.04,
+  "phrase": 4
+ },
+ {
+  "w": "want.",
+  "start": 48.04,
+  "end": 48.38,
+  "phrase": 4
+ },
+ {
+  "w": "I",
+  "start": 48.9,
+  "end": 49.08,
+  "phrase": 4
+ },
+ {
+  "w": "built",
+  "start": 49.08,
+  "end": 49.28,
+  "phrase": 4
+ },
+ {
+  "w": "one.",
+  "start": 49.28,
+  "end": 49.58,
+  "phrase": 4
+ },
+ {
+  "w": "Comment",
+  "start": 49.92,
+  "end": 50.18,
+  "phrase": 4
+ },
+ {
+  "w": "CV",
+  "start": 50.24,
+  "end": 50.64,
+  "phrase": 4
+ },
+ {
+  "w": "and",
+  "start": 50.64,
+  "end": 51.0,
+  "phrase": 4
+ },
+ {
+  "w": "I'll",
+  "start": 51.0,
+  "end": 51.16,
+  "phrase": 4
+ },
+ {
+  "w": "send",
+  "start": 51.16,
+  "end": 51.34,
+  "phrase": 4
+ },
+ {
+  "w": "it",
+  "start": 51.34,
+  "end": 51.48,
+  "phrase": 4
+ },
+ {
+  "w": "to",
+  "start": 51.48,
+  "end": 51.62,
+  "phrase": 4
+ },
+ {
+  "w": "you.",
+  "start": 51.62,
+  "end": 51.8,
+  "phrase": 4
+ }
+]

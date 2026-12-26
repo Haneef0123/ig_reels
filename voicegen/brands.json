@@ -1,0 +1,20 @@
+{
+  "_note": "How the voice should say things that get misread. Edit freely; both maps are case-insensitive and whole-word.",
+  "_words": "spelling that comes out wrong -> how to say it, e.g. \"Ootto\": \"auto\", \"Kubernetes\": \"kubernetes\"",
+  "words": {
+    "Ootto": "auto"
+  },
+  "_acronyms": "letters the voice should spell out instead of reading as a word",
+  "acronyms": {
+    "AI": "A I",
+    "API": "A P I",
+    "CLI": "C L I",
+    "GPT": "G P T",
+    "LLM": "L L M",
+    "UI": "U I",
+    "UX": "U X",
+    "SDK": "S D K",
+    "MCP": "M C P",
+    "SEO": "S E O"
+  }
+}

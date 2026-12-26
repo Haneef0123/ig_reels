@@ -1,0 +1,9 @@
+Uncensored AI, running on your phone, with the internet switched off.
+
+Off Grid AI is a free, MIT-licensed app (repo: off-grid-ai/OGAM). It finds models that fit your RAM, downloads any GGUF you want — uncensored ones included — and then runs the chat, and even Stable Diffusion images, entirely on the device. No account, no API key, nothing uploaded.
+
+Pro is an optional paid add-on; chat, images, vision and transcription are free.
+
+Comment "PHONE" and I'll send you the repo.
+
+#offgridai #localai #ondeviceai #privacy #opensource #aitools

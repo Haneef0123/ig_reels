@@ -1,0 +1,236 @@
+[
+ {
+  "w": "This",
+  "start": 0.0,
+  "end": 0.18,
+  "phrase": 0
+ },
+ {
+  "w": "entire",
+  "start": 0.18,
+  "end": 0.64,
+  "phrase": 0
+ },
+ {
+  "w": "reel",
+  "start": 0.64,
+  "end": 1.0,
+  "phrase": 0
+ },
+ {
+  "w": "was",
+  "start": 1.0,
+  "end": 1.22,
+  "phrase": 0
+ },
+ {
+  "w": "made",
+  "start": 1.22,
+  "end": 1.48,
+  "phrase": 0
+ },
+ {
+  "w": "with",
+  "start": 1.48,
+  "end": 1.72,
+  "phrase": 0
+ },
+ {
+  "w": "React",
+  "start": 1.72,
+  "end": 2.02,
+  "phrase": 0
+ },
+ {
+  "w": "code.",
+  "start": 2.02,
+  "end": 2.38,
+  "phrase": 0
+ },
+ {
+  "w": "It's",
+  "start": 2.68,
+  "end": 2.78,
+  "phrase": 1
+ },
+ {
+  "w": "called",
+  "start": 2.78,
+  "end": 2.96,
+  "phrase": 1
+ },
+ {
+  "w": "Remotion,",
+  "start": 2.96,
+  "end": 3.46,
+  "phrase": 1
+ },
+ {
+  "w": "and",
+  "start": 3.46,
+  "end": 3.78,
+  "phrase": 1
+ },
+ {
+  "w": "it",
+  "start": 3.78,
+  "end": 3.88,
+  "phrase": 1
+ },
+ {
+  "w": "has",
+  "start": 3.88,
+  "end": 4.04,
+  "phrase": 1
+ },
+ {
+  "w": "70K+",
+  "start": 4.04,
+  "end": 4.96,
+  "phrase": 1
+ },
+ {
+  "w": "stars",
+  "start": 4.96,
+  "end": 5.3,
+  "phrase": 1
+ },
+ {
+  "w": "on",
+  "start": 5.3,
+  "end": 5.54,
+  "phrase": 1
+ },
+ {
+  "w": "GitHub.",
+  "start": 5.54,
+  "end": 5.78,
+  "phrase": 1
+ },
+ {
+  "w": "It's",
+  "start": 6.22,
+  "end": 6.36,
+  "phrase": 2
+ },
+ {
+  "w": "free",
+  "start": 6.36,
+  "end": 6.58,
+  "phrase": 2
+ },
+ {
+  "w": "for",
+  "start": 6.58,
+  "end": 6.78,
+  "phrase": 2
+ },
+ {
+  "w": "creators",
+  "start": 6.78,
+  "end": 7.14,
+  "phrase": 2
+ },
+ {
+  "w": "and",
+  "start": 7.14,
+  "end": 7.36,
+  "phrase": 2
+ },
+ {
+  "w": "tiny",
+  "start": 7.36,
+  "end": 7.64,
+  "phrase": 2
+ },
+ {
+  "w": "teams,",
+  "start": 7.64,
+  "end": 8.12,
+  "phrase": 2
+ },
+ {
+  "w": "but",
+  "start": 8.3,
+  "end": 8.46,
+  "phrase": 2
+ },
+ {
+  "w": "bigger",
+  "start": 8.46,
+  "end": 8.7,
+  "phrase": 2
+ },
+ {
+  "w": "companies",
+  "start": 8.7,
+  "end": 9.08,
+  "phrase": 2
+ },
+ {
+  "w": "need",
+  "start": 9.08,
+  "end": 9.34,
+  "phrase": 2
+ },
+ {
+  "w": "a",
+  "start": 9.34,
+  "end": 9.5,
+  "phrase": 2
+ },
+ {
+  "w": "licence.",
+  "start": 9.5,
+  "end": 9.78,
+  "phrase": 2
+ },
+ {
+  "w": "Comment",
+  "start": 10.06,
+  "end": 10.44,
+  "phrase": 3
+ },
+ {
+  "w": "VIDEO",
+  "start": 10.48,
+  "end": 10.84,
+  "phrase": 3
+ },
+ {
+  "w": "and",
+  "start": 10.88,
+  "end": 10.98,
+  "phrase": 3
+ },
+ {
+  "w": "I'll",
+  "start": 10.98,
+  "end": 11.1,
+  "phrase": 3
+ },
+ {
+  "w": "send",
+  "start": 11.1,
+  "end": 11.34,
+  "phrase": 3
+ },
+ {
+  "w": "you",
+  "start": 11.34,
+  "end": 11.5,
+  "phrase": 3
+ },
+ {
+  "w": "the",
+  "start": 11.5,
+  "end": 11.62,
+  "phrase": 3
+ },
+ {
+  "w": "link.",
+  "start": 11.62,
+  "end": 11.8,
+  "phrase": 3
+ }
+]

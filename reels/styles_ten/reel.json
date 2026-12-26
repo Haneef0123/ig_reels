@@ -1,0 +1,76 @@
+{
+ "name": "styles_ten",
+ "keyword": "STYLES",
+ "composition": "StylesV1 / StylesV2 / StylesV3",
+ "format": "9:16",
+ "size": "1080x1920",
+ "fps": 30,
+ "look": "haneefbuilds theme (skill haneefbuilds-reel) + full-colour art window",
+ "voice": {
+  "engine": "voicestudio",
+  "profile_id": "4aacc994",
+  "name": "Haneef Shaik"
+ },
+ "music": "reused owned bed (styles_ten/music/bed.wav)",
+ "reference": "IG reel by @ai.nxtlvl, 32 s \u2014 'one rocket, 10 art styles' (analysed, nothing reused)",
+ "decisions": [
+  "2026-11-22 owner: three versions = three visual treatments of ONE script and ONE voice take",
+  "2026-11-22 owner: full colour per style (each style keeps its palette) inside the art window; house palette for chrome",
+  "2026-11-22 owner: the rocket, redrawn from scratch on our kit (SVG components, no assets)",
+  "2026-11-22 owner: fresh VoiceStudio take, my script (profile 4aacc994)",
+  "2026-11-22 owner: reuse an existing bed from the workspace",
+  "2026-11-22 owner: own keyword 'STYLES' \u2192 DM the ten prompts",
+  "2026-11-22 owner: no on-screen credit to the reference author",
+  "2026-11-22 owner: show a 3-up style board before building",
+  "2026-11-22 owner: ~30 s target"
+ ],
+ "versions": {
+  "v1": "GALLERY \u2014 white mat card, Y-axis flip per style, progress dashes, salmon ten-up grid, dark code beat",
+  "v2": "FULL BLEED \u2014 the art fills the frame, camera moves inside it, headline on a paper band",
+  "v3": "PROMPT \u2192 RENDER \u2014 Claude window types the prompt, art resolves below it, ends on the prompt list"
+ },
+ "outputs": {
+  "v1": {
+   "file": "reel_styles_ten_v1.mp4",
+   "master": "remotion/out/styles_v1.mp4",
+   "composition": "StylesV1",
+   "frames": 939,
+   "duration": 31.4,
+   "lufs": -14.0,
+   "true_peak_dbfs": -1.4,
+   "size": "1080x1920",
+   "contact_sheet": "contact_sheet_v1.png"
+  },
+  "v2": {
+   "file": "reel_styles_ten_v2.mp4",
+   "master": "remotion/out/styles_v2.mp4",
+   "composition": "StylesV2",
+   "frames": 939,
+   "duration": 31.4,
+   "lufs": -14.0,
+   "true_peak_dbfs": -1.4,
+   "size": "1080x1920",
+   "contact_sheet": "contact_sheet_v2.png"
+  },
+  "v3": {
+   "file": "reel_styles_ten_v3.mp4",
+   "master": "remotion/out/styles_v3.mp4",
+   "composition": "StylesV3",
+   "frames": 939,
+   "duration": 31.4,
+   "lufs": -14.0,
+   "true_peak_dbfs": -1.4,
+   "size": "1080x1920",
+   "contact_sheet": "contact_sheet_v3.png"
+  },
+  "render_command": "cd remotion && npx remotion render <StylesV1|StylesV2|StylesV3> out/styles_vN.mp4 --codec=h264 --crf=16 --concurrency=8 --port=3417"
+ },
+ "qa": "qa.md \u2014 frame scan clean (only real transitions flagged); word check clean; stained flicker and clipped 'Glass' fixed",
+ "render_command": "cd remotion && npx remotion render <StylesV1|StylesV2|StylesV3> out/styles_vN.mp4 --codec=h264 --crf=16 --concurrency=8 --port=3417   (motion blur: 8 samples)",
+ "cover": {
+  "tall": "cover_v1_tall.png (1080x1920, Reels tab / feed)",
+  "square": "cover_v1_square.png (1080x1080, profile grid)",
+  "composition": "StylesCover / StylesCoverSquare (remotion/src/reels/styles_ten/Cover.tsx)",
+  "render": "npx remotion still StylesCover ../reels/styles_ten/cover_v1_tall.png --frame=0 --port=3417"
+ }
+}

@@ -1,0 +1,284 @@
+[
+{
+"w": "Claude",
+"start": 0.0,
+"end": 0.28,
+"phrase": 0
+},
+{
+"w": "can",
+"start": 0.28,
+"end": 0.56,
+"phrase": 0
+},
+{
+"w": "animate",
+"start": 0.56,
+"end": 0.98,
+"phrase": 0
+},
+{
+"w": "anything.",
+"start": 0.98,
+"end": 1.5,
+"phrase": 0
+},
+{
+"w": "One",
+"start": 1.88,
+"end": 2.06,
+"phrase": 1
+},
+{
+"w": "rocket,",
+"start": 2.06,
+"end": 2.42,
+"phrase": 1
+},
+{
+"w": "ten",
+"start": 2.64,
+"end": 2.74,
+"phrase": 1
+},
+{
+"w": "art",
+"start": 2.74,
+"end": 3.02,
+"phrase": 1
+},
+{
+"w": "styles.",
+"start": 3.02,
+"end": 3.38,
+"phrase": 1
+},
+{
+"w": "Blueprint.",
+"start": 4.0,
+"end": 4.22,
+"phrase": 2
+},
+{
+"w": "Paper",
+"start": 5.7,
+"end": 5.94,
+"phrase": 3
+},
+{
+"w": "cutout.",
+"start": 5.94,
+"end": 6.32,
+"phrase": 3
+},
+{
+"w": "Neon.",
+"start": 7.4,
+"end": 7.58,
+"phrase": 4
+},
+{
+"w": "Isometric.",
+"start": 9.1,
+"end": 9.54,
+"phrase": 5
+},
+{
+"w": "Watercolor.",
+"start": 10.8,
+"end": 11.3,
+"phrase": 6
+},
+{
+"w": "ASCII",
+"start": 12.5,
+"end": 13.42,
+"phrase": 7
+},
+{
+"w": "code.",
+"start": 13.42,
+"end": 13.7,
+"phrase": 7
+},
+{
+"w": "Stained",
+"start": 14.2,
+"end": 14.44,
+"phrase": 8
+},
+{
+"w": "glass.",
+"start": 14.44,
+"end": 14.76,
+"phrase": 8
+},
+{
+"w": "Glass.",
+"start": 15.9,
+"end": 16.14,
+"phrase": 9
+},
+{
+"w": "Notebook",
+"start": 17.6,
+"end": 18.08,
+"phrase": 10
+},
+{
+"w": "doodle.",
+"start": 18.3,
+"end": 18.38,
+"phrase": 10
+},
+{
+"w": "Sticker.",
+"start": 19.3,
+"end": 19.52,
+"phrase": 11
+},
+{
+"w": "Same",
+"start": 21.15,
+"end": 21.23,
+"phrase": 12
+},
+{
+"w": "prompt,",
+"start": 21.23,
+"end": 21.55,
+"phrase": 12
+},
+{
+"w": "ten",
+"start": 21.81,
+"end": 21.97,
+"phrase": 12
+},
+{
+"w": "times.",
+"start": 21.97,
+"end": 22.31,
+"phrase": 12
+},
+{
+"w": "Only",
+"start": 22.67,
+"end": 22.83,
+"phrase": 12
+},
+{
+"w": "the",
+"start": 22.83,
+"end": 23.03,
+"phrase": 12
+},
+{
+"w": "style",
+"start": 23.03,
+"end": 23.31,
+"phrase": 12
+},
+{
+"w": "changes.",
+"start": 23.31,
+"end": 23.65,
+"phrase": 12
+},
+{
+"w": "Every",
+"start": 24.03,
+"end": 24.31,
+"phrase": 13
+},
+{
+"w": "frame",
+"start": 24.31,
+"end": 24.59,
+"phrase": 13
+},
+{
+"w": "you",
+"start": 24.59,
+"end": 24.79,
+"phrase": 13
+},
+{
+"w": "just",
+"start": 24.79,
+"end": 25.07,
+"phrase": 13
+},
+{
+"w": "saw",
+"start": 25.07,
+"end": 25.35,
+"phrase": 13
+},
+{
+"w": "is",
+"start": 25.35,
+"end": 25.61,
+"phrase": 13
+},
+{
+"w": "code.",
+"start": 25.61,
+"end": 25.95,
+"phrase": 13
+},
+{
+"w": "Comment",
+"start": 27.0,
+"end": 27.24,
+"phrase": 14
+},
+{
+"w": "styles",
+"start": 27.24,
+"end": 27.6,
+"phrase": 14
+},
+{
+"w": "and",
+"start": 27.98,
+"end": 28.0,
+"phrase": 14
+},
+{
+"w": "I'll",
+"start": 28.0,
+"end": 28.18,
+"phrase": 14
+},
+{
+"w": "send",
+"start": 28.18,
+"end": 28.36,
+"phrase": 14
+},
+{
+"w": "you",
+"start": 28.36,
+"end": 28.56,
+"phrase": 14
+},
+{
+"w": "all",
+"start": 28.56,
+"end": 28.84,
+"phrase": 14
+},
+{
+"w": "ten",
+"start": 28.84,
+"end": 29.1,
+"phrase": 14
+},
+{
+"w": "prompts.",
+"start": 29.1,
+"end": 29.6,
+"phrase": 14
+}
+]

@@ -1,0 +1,94 @@
+{
+ "name": "off_grid_pro",
+ "keyword": "PRO",
+ "composition": "OffGridPro",
+ "format": "9:16",
+ "size": "1080x1920",
+ "fps": 30,
+ "look": "haneefbuilds theme (skill haneefbuilds-reel)",
+ "status": "v1 rendered, exported and checked. Awaiting owner: listen to the mix, then post.",
+ "offer": {
+  "from": "Mac (Off Grid AI), 2026-12-07",
+  "code": "HANEEFBUILDSAIPRO",
+  "price_with_code": 30,
+  "regular_price": 119,
+  "commission_pct": 30,
+  "link": "https://getoffgridai.co/pro/?utm_source=haneefbuilds-ai&utm_medium=creator&utm_campaign=HANEEFBUILDSAIPRO#buy",
+  "achieved_by": "creator code in the link (utm_medium=creator + utm_campaign), verified live"
+ },
+ "scripts": {
+  "v1_price_slam_best_plan": "scripts/v1_price_slam_best_plan.txt (91 words, ~28 s) - previous script + 'best plan they sell, 30 once not 7.99/month'",
+  "v2_best_plan_hook": "scripts/v2_best_plan_hook.txt (91 words, ~28 s) - opens on the three prices and picks the third",
+  "v3_feature_led_price": "scripts/v3_feature_led_price.txt (93 words, ~29 s) - what Pro is first, price last",
+  "v4_short_deal": "scripts/v4_short_deal.txt (65 words, ~20 s) - deal only, no feature tour",
+  "chosen": "v3_feature_led_price, with the spoken disclosure line removed (owner, 2026-12-07)"
+ },
+ "style_frames": {
+  "board": "reels/off_grid_pro/style_frames/board.png",
+  "frames": 9,
+  "status": "approved by owner 2026-12-07 (\"okay build it\") - built as drawn, with 3 fixes found in stills (see qa.md)",
+  "footer": "\u25cf paid partnership \u00b7 recreated demo - replaces the spoken disclosure line; paid-partnership label still goes on the post at upload"
+ },
+ "voice": {
+  "engine": "voicestudio",
+  "profile_id": "4aacc994",
+  "name": "Haneef Shaik",
+  "speed": 1.05,
+  "plan": "3 seeds (7, 21, 42), pick on Whisper word check + length, target 27-29 s",
+  "target_words": 90,
+  "rate_target_wps": "3.1-3.3",
+  "takes": {
+   "s7": "27.59 s",
+   "s21": "24.40 s",
+   "s42": "25.44 s"
+  },
+  "chosen": "seed 7 (27.59 s). Cleanest word check: no false starts, no mid-name pause, last word at 27.48 s. s21 opens on a hallucinated \"But\"; s42 breaks \"off grid.\" into a separate sentence.",
+  "word_check": "s7 missing only 39.99 heard as \"39 .99\" (spoken form, expected); low-confidence 39(0.42), and(0.44)",
+  "alignment": "align_words.py, 86 words; the filled 39.99 was moved to 18.62-19.54 where it is actually spoken"
+ },
+ "decisions": [
+  "Mac's email gives the offer; verified independently 2026-12-07: licence server returns amount_off 89 for the code, so 119 - 89 = $30; made-up codes return null",
+  "the code overrides the $39.99 Christmas sale (it computes from $119), so 'still goes under it' is true today but must be re-checked before posting",
+  "the $39.99 sale is named in the script and caption on purpose: a viewer who opens the page without the code sees $39.99, and an unexplained jump reads as bait",
+  "commission disclosed in the voice ('full disclosure: they're paying me for this') as well as the caption and the on-screen paid-partner tag; Instagram's paid partnership label to be set at post time",
+  "no 'cheapest' or '75% off' claim: country pricing is $20 in 82 countries (India included) and the creator code overrides it - caption tells those viewers to check the page first (flag sent to Mac)",
+  "AppSumo $34.99 and the $7.99/month plan left out: competing checkouts, and they muddy a one-payment story",
+  "keyword PRO (lowercase in tts.txt); 'pro' also appears in the body, so the CTA line must be visually isolated in the last beat",
+  "reuse the Kraft Twerk bed at ~0.42 like off_grid/claude_ultra, with the break under the price slam and the beat return on the keyword",
+  "visual plan (unbuilt): 119 card slams to 30, one full-salmon price beat, one dark beat on the disclosure line",
+  "owner 2026-12-07: picked v3, dropped the spoken 'full disclosure' line; disclosure stays in the caption and in the on-screen 'paid partnership' footer",
+  "owner 2026-12-07: style frames approved, \"okay build it\"",
+  "reveal order on the price beat: $119 struck on \"real price\", $39.99 on \"39.99\", $30 on \"30\" - each number lands on its own word"
+ ],
+ "open_items": [
+  "re-check $39.99 sale and the creator endpoint the day it posts",
+  "ask Mac to charge min(30, country price) so the code never beats the local price upwards",
+  "confirm Instagram paid-partnership label + 'ad' in caption satisfy his brand review"
+ ],
+ "render": {
+  "command": "cd remotion && npx remotion render src/index.ts OffGridPro out/off_grid_pro_v1.mp4 --port=3417",
+  "duration": "29.4 s (882 frames)",
+  "music": "off_grid_pro/music/bed.wav (Kraft Twerk cut, reused from off_grid) at 0.40"
+ },
+ "outputs": {
+  "final": "reels/off_grid_pro/reel_off_grid_pro_v1.mp4 (1080x1920, 30 fps, 882 frames, 29.5 s, -14.0 LUFS, TP -1.0 dBFS)",
+  "contact_sheet": "reels/off_grid_pro/contact_sheet_v2.png",
+  "qa": "reels/off_grid_pro/qa.md"
+ },
+ "cover": {
+  "source": "reels/off_grid_pro/cover/covers.html (?c=A|B|C|A45|A11|C45|C11)",
+  "files": [
+   "cover_A.png (1080x1920)",
+   "cover_B.png",
+   "cover_C.png",
+   "cover_A_4x5.png (1080x1350)",
+   "cover_A_1x1.png (1080x1080)",
+   "cover_C_4x5.png",
+   "cover_C_1x1.png"
+  ],
+  "board": "cover/board.png \u00b7 cover/board_sizes.png",
+  "method": "headless Chrome screenshots at each size; the phone screen is laid out once at 574 px and scaled, so rows keep their proportions at 9:16/4:5/1:1",
+  "recommended": "A for curiosity/feed, C for the offer (carries $30 + code). 4:5 reflows are the ones to use in the feed.",
+  "carries": "\u25cf paid partnership \u00b7 recreated demo; price figures read 7 Dec 2026"
+ }
+}

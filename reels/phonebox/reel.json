@@ -1,0 +1,105 @@
+{
+ "name": "phonebox",
+ "keyword": "PHONE",
+ "compositions": [
+  "PhoneBoxA",
+  "PhoneBoxB",
+  "PhoneBoxC"
+ ],
+ "format": "9:16",
+ "size": "1080x1920",
+ "fps": 30,
+ "look": "haneefbuilds theme (skill haneefbuilds-reel)",
+ "voice": {
+  "engine": "voicestudio",
+  "profile_id": "4aacc994",
+  "name": "Haneef Shaik",
+  "take": "voice/take_s42.wav",
+  "seconds": 23.84,
+  "words_per_second": 3.24,
+  "seeds_considered": [
+   7,
+   21,
+   42
+  ]
+ },
+ "reference": "/private/var/folders/4r/clhnbykj3vl0xmj0r4shf1y40000gp/T/opencode/uploads/41ea50d6-feba-4297-9f1e-dd276c8491f0/0e98021a-d619-4036-935c-2bdf290099e8.mp4",
+ "decisions": [
+  {
+   "when": "2026-11-21",
+   "what": "Script",
+   "choice": "The reference's script, verbatim, 77 words in 12 sentences. The reference file has no audio track, so the script was recovered from its burned-in captions and re-voiced."
+  },
+  {
+   "when": "2026-11-21",
+   "what": "Look",
+   "choice": "haneefbuilds house look (paper grid, salmon accent, white cards, mono labels), not the reference's warm-orange/mascot style."
+  },
+  {
+   "when": "2026-11-21",
+   "what": "Voice",
+   "choice": "Owner's VoiceStudio voice, seed 42 (23.84 s, 3.24 words/s): no duplicate word starts, every word heard except Wi-Fi (Whisper splits it into two tokens; times interpolated). Seeds 21 (23.68 s) and 7 (24.80 s, duplicate 'of' start) rejected."
+  },
+  {
+   "when": "2026-11-21",
+   "what": "Three versions",
+   "choice": "Same script, same voice take, three genuinely different picture directions: A 'desk' (product film), B 'big type' (editorial/print), C 'blueprint' (annotated spec sheet). One music bed per version."
+  },
+  {
+   "when": "2026-11-21",
+   "what": "Facts",
+   "choice": "PhoneBox is Ersin Koç's real MIT project (4,472 stars on 2026-11-21). The owner allowed the reference's claims, so the script is unchanged; the research still confirmed every claim, and the screen says 'no account, no PhoneBox cloud' rather than a bare 'no cloud'. Invented numbers (32/42/5%, 1d 5h) carry an 'example data' tag. End footer: not affiliated with PhoneBox."
+  },
+  {
+   "when": "2026-11-21",
+   "what": "Widgets",
+   "choice": "Drawn in code in the house palette (no screenshots, no third-party logos): CPU sparkline, Now Playing, Weather, Claude Code sessions, quota rings, burn-rate chart, 24-tile widget contact sheet, OS cards."
+  },
+  {
+   "when": "2026-11-21",
+   "what": "Transitions",
+   "choice": "Every scene is an opaque paper slab, so a move never crossfades: rise into the desk, the monitor screen bursting into the salmon name, the grid growing out of the name's first tile, the dark buzz falling in, whips elsewhere, and the salmon diagonal wipe into the CTA."
+  },
+  {
+   "when": "2026-11-21",
+   "what": "Pacing",
+   "choice": "9 scenes on 25.30 s: hook 2.1, desk 2.3, name 2.8, widgets 4.4 (four sub-beats), buzz 2.1, quota 3.2, widgets/usb/cloud 3.2, platforms 1.9, CTA 3.3."
+  }
+ ],
+ "outputs": {
+  "files": {
+   "a": "reels/phonebox/reel_phonebox_a_desk.mp4",
+   "b": "reels/phonebox/reel_phonebox_b_bigtype.mp4",
+   "c": "reels/phonebox/reel_phonebox_c_blueprint.mp4"
+  },
+  "masters": {
+   "a": "remotion/out/phonebox_a_final.mp4",
+   "b": "remotion/out/phonebox_b_final.mp4",
+   "c": "remotion/out/phonebox_c_final.mp4"
+  },
+  "frames": 759,
+  "seconds": 25.3,
+  "lufs": -14.0,
+  "true_peak_dbfs": -1.4,
+  "res": "1080x1920 · 30/1 · H.264 High · AAC 192k 44.1 kHz stereo",
+  "render": "cd remotion && npx remotion render PhoneBox<A|B|C> out/phonebox_<a|b|c>_final.mp4 --codec=h264 --crf=17 --concurrency=6 --port=3417",
+  "export": "$PY $SKILL/scripts/export_ig.py remotion/out/phonebox_<x>_final.mp4 reels/phonebox/reel_phonebox_<x>_<name>.mp4",
+  "frame_check": "check_frames.py: A 0 TILED / 0 BLANK, B 0 / 0, C 1 TILED fixed by re-render, 2-frame blank card at 16.60 accepted",
+  "word_check": "77/77 words heard in order on all three exports; Claude heard as 'cloud' (expected)",
+  "music": {
+   "a": "Cat Walk (Arulo) 129.2 BPM, vol .38",
+   "b": "Kraft Twerk (Arulo) 117.5 BPM, vol .46",
+   "c": "Golden Storm (Diego Nava) 129.2 BPM, vol .40"
+  },
+  "style_boards": [
+   "reels/phonebox/style_frames/board_a.png",
+   "reels/phonebox/style_frames/board_b.png",
+   "reels/phonebox/style_frames/board_c.png"
+  ],
+  "contact_sheets": [
+   "reels/phonebox/contact_sheet_v_a.png",
+   "reels/phonebox/contact_sheet_v_b.png",
+   "reels/phonebox/contact_sheet_v_c.png"
+  ]
+ }
+}

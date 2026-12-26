@@ -1,0 +1,73 @@
+{
+ "name": "motion_repos",
+ "keyword": "STUDIO",
+ "composition": "MotionRepos",
+ "format": "9:16",
+ "size": "1080x1920",
+ "fps": 30,
+ "look": "haneefbuilds theme (skill haneefbuilds-reel)",
+ "voice": {
+  "engine": "voicestudio",
+  "profile_id": "4aacc994",
+  "name": "Haneef Shaik",
+  "speed": 1.04,
+  "seed": 7,
+  "take": "voice/take.wav",
+  "duration_s": 36.07
+ },
+ "music": "v1 Mixkit Cat Walk \u00b7 v2 Tick Tick Boom (content_skills bed) \u00b7 v3 none",
+ "decisions": [
+  "owner: same topic and same script as the reference; house haneefbuilds look; 3 edits on one voice take",
+  "line 5 of the reference script is false for this reel (it is Remotion, not HyperFrames) - replaced with a true beat",
+  "85,000 stars -> 85K+ (87,594 today; 85K+ stays true)",
+  "'official' only for GSAP skills; Blender MCP labelled unofficial; GSAP/Remotion never called open source",
+  "facts checked twice by independent research passes (research.md, verify.md)"
+ ],
+ "reference": "/private/var/folders/4r/clhnbykj3vl0xmj0r4shf1y40000gp/T/opencode/uploads/15e370d0-5e65-4d65-9d1f-242fa65b6f93/867c329d-9c93-4059-bd83-d37a9ab83cb1.mov",
+ "reference_breakdown": "1080x1920, 30 fps, 38.3 s, 110 words, 2.86 w/s, 0 hard cuts, dark/orange, 12 spoken beats",
+ "script": "the reference script, same words; two truth fixes: 'this whole reel was made with it' -> 'No timeline. No keyframes.' and 85,000 -> 85K+",
+ "versions": {
+  "v1": "reference order, marquee hook (two drifting rows of 10 + a 20 \u2192 4 card), full-salmon HyperFrames, HTML\u2192video, no-timeline, GSAP, easing, Blender, 3D viewport, Shotcraft, editable; Mixkit Cat Walk bed",
+  "v2": "marquee hook, salmon shortlist grid, paper HyperFrames card, DM-sent CTA; Tick Tick Boom bed",
+  "v3": "short cut 29.4 s from the same take (drops no-timeline, easing explanation, editable line); SFX only"
+ },
+ "outputs": {
+  "v1": {
+   "file": "reels/motion_repos/reel_motion_repos_v1_bed.mp4",
+   "master": "remotion/out/mr_final_v1.mp4",
+   "frames": 1127,
+   "duration_s": 37.6,
+   "lufs": -14.0,
+   "peak": -1.5,
+   "music": "Mixkit Cat Walk"
+  },
+  "v2": {
+   "file": "reels/motion_repos/reel_motion_repos_v2_ttb.mp4",
+   "master": "remotion/out/mr_final_v2.mp4",
+   "frames": 1127,
+   "duration_s": 37.6,
+   "lufs": -14.0,
+   "peak": -1.4,
+   "music": "Tick Tick Boom"
+  },
+  "v3": {
+   "file": "reels/motion_repos/reel_motion_repos_v3_short.mp4",
+   "master": "remotion/out/mr_final_v3.mp4",
+   "frames": 881,
+   "duration_s": 29.4,
+   "lufs": -14.0,
+   "peak": -1.3,
+   "music": "none"
+  },
+  "render": "cd remotion && npx remotion render src/index_motion_repos.ts MotionReposV<N> out/mr_final_v<N>.mp4 --codec=h264 --crf=16 --concurrency=8",
+  "export": "$PY .claude/skills/haneefbuilds-reel/scripts/export_ig.py remotion/out/mr_final_v<N>.mp4 reels/motion_repos/reel_motion_repos_v<N>_<variant>.mp4",
+  "entry_note": "private entry point because another session was editing video_effects in Root.tsx"
+ },
+ "cover": {
+  "file": "reels/motion_repos/covers/cover.png",
+  "square": "covers/cover_1x1.png",
+  "feed_4x5": "covers/cover_4x5.png",
+  "design": "C \u2014 picks first: 'a motion studio for Claude' + 2x2 pick cards + 'out of 20' sticker",
+  "source": "remotion/src/reels/motion_repos/Covers.tsx \u2192 CoverC"
+ }
+}

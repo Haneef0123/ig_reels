@@ -1,0 +1,196 @@
+<!doctype html>
+<!-- Style frames: claude_ultra — Claude for Open Source (6 months Claude Ultra free). haneefbuilds house look.
+     Render one: frames.html?f=1 … 8 -->
+<html><head><meta charset="utf-8"><title>claude_ultra style frames</title>
+<style>
+@font-face{font-family:Jakarta;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/PlusJakartaSans.ttf");font-weight:200 800}
+@font-face{font-family:GMono;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/GeistMonoVar.ttf")}
+@font-face{font-family:InterH;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/InterTight-400.ttf")}
+:root{--ink:#1A1A1E;--sub:#6E6B64;--lead:#8A8780;--pk:#F4A884;--pkl:#E0875F;--pki:#C8693F;--pkd:#97533C;--gr:#3FB950;--grt:#1E7A36;--dark:#2C2724}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#000}
+.f{position:absolute;inset:0;overflow:hidden;font-family:Jakarta,sans-serif;color:var(--ink)}
+.a{position:absolute}
+.mono{font-family:GMono,monospace}
+.ln{display:block;white-space:nowrap}
+.bg-paper{background:linear-gradient(176deg,#E9E7E3,#D9D6D0)}
+.bg-salmon{background:radial-gradient(90% 60% at 50% 45%,#F7B896,#F4A884 45%,#E48F69 100%)}
+.bg-dark{background:radial-gradient(80% 55% at 50% 52%,#3b332e,#2C2724 55%,#1f1b19 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(var(--gl) 1px,transparent 1px),linear-gradient(90deg,var(--gl) 1px,transparent 1px);background-size:64px 64px}
+.glow{position:absolute;left:-200px;top:500px;width:1480px;height:1200px;background:radial-gradient(closest-side,rgba(240,190,160,.38),rgba(240,190,160,0))}
+.grain{position:absolute;inset:0;opacity:.28;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .47  0 0 0 0 .44  0 0 0 .4 0'/></filter><rect width='260' height='260' filter='url(%23n)'/></svg>")}
+.lc{background:#fff;border:2px solid #E2DFDA;border-radius:30px;box-shadow:0 34px 70px -24px rgba(70,58,46,.30),0 10px 24px -8px rgba(70,58,46,.12)}
+.bar{display:flex;align-items:center;height:84px;padding:0 30px;border-bottom:2px solid #EFECE7;position:relative}
+.dots i{display:inline-block;width:18px;height:18px;border-radius:50%;margin-right:10px}
+.bar .t{position:absolute;left:0;right:0;text-align:center;font-family:GMono;font-size:29px;color:#3a3833;display:flex;justify-content:center;align-items:center;gap:12px}
+.pill{display:inline-flex;align-items:center;gap:12px;background:#fff;border-radius:40px;padding:12px 26px;font-family:GMono;font-size:26px;box-shadow:0 8px 20px -8px rgba(70,58,46,.25);white-space:nowrap}
+.dot{width:12px;height:12px;border-radius:50%}
+.tag{display:inline-flex;align-items:center;gap:10px;border-radius:30px;padding:10px 24px;font-family:GMono;font-size:26px;white-space:nowrap}
+.chip{background:var(--pk);border-radius:.2em;padding:0 .14em;color:var(--ink);font-weight:800}
+.box{position:relative;display:inline-block;margin:0 .13em;outline:3px solid var(--pkl);outline-offset:5px;padding:0 .05em;font-weight:800;background:rgba(244,168,132,.10)}
+.box i{position:absolute;width:13px;height:13px;background:var(--pkl)}
+.ticks i{position:absolute;width:22px;height:22px;background:var(--pkl);border-radius:3px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><filter id="mb" x="-30%" y="-5%" width="160%" height="110%"><feGaussianBlur stdDeviation="26 0"/></filter></svg>
+<div id="root"></div>
+<script>
+// ---------- shared pieces ----------
+const corner=(o=-10)=>`<i style="left:${o}px;top:${o}px"></i><i style="right:${o}px;top:${o}px"></i><i style="left:${o}px;bottom:${o}px"></i><i style="right:${o}px;bottom:${o}px"></i>`;
+const m=(s,key='var(--ink)',chip='')=>s.replace(/\{([^}]+)\}/g,(_,w)=>`<span class="chip" style="${chip}">${w}</span>`)
+                                        .replace(/\[([^\]]+)\]/g,(_,w)=>`<span class="box" style="color:${key}">${w}${corner(-12)}</span>`);
+// two fixed lines, one fit loop shrinks until both fit the 960 px column
+function hl(l1,l2,size=92,o={}){
+  const lead=o.lead||'var(--lead)',key=o.key||'var(--ink)',chip=o.chip||'';
+  return `<div class="a hl" data-s="${size}" style="left:60px;right:60px;top:246px;text-align:center;font-size:${size}px;font-weight:600;line-height:1.12;letter-spacing:-.035em;color:${lead}"><div class="ln">${m(l1,key,chip)}</div>${l2?`<div class="ln">${m(l2,key,chip)}</div>`:''}</div>`}
+function skin(theme,tagText,pillText,pillDot='var(--pk)'){
+  const c={paper:{h:'#8A8780',t:'#6E6B64',gl:'rgba(20,20,22,.06)'},salmon:{h:'#97533C',t:'#7d4430',gl:'rgba(120,50,20,.10)'},dark:{h:'#A8A29A',t:'#B8B0A7',gl:'rgba(255,255,255,.045)'}}[theme];
+  return `<div class="bg-${theme} a" style="inset:0"></div><div class="grid" style="--gl:${c.gl}"></div>${theme==='paper'?'<div class="glow"></div>':''}<div class="grain"></div>
+  <div class="a" style="left:0;right:0;top:192px;text-align:center;font-family:InterH;font-size:24px;letter-spacing:.45em;color:${c.h};opacity:.85">HANEEFBUILDS.AI</div>
+  <div class="a mono" style="left:80px;top:548px;display:flex;align-items:center;gap:14px;font-size:26px;letter-spacing:.12em;color:${c.t}"><span style="width:14px;height:14px;background:${theme==='salmon'?'#97533C':'var(--pk)'}"></span>${tagText}</div>
+  <div class="a" style="right:80px;top:530px"><span class="pill"><span class="dot" style="background:${pillDot}"></span>${pillText}</span></div>`}
+const foot=(theme,credit='● recreated demo')=>{const t={paper:'#6E6B64',salmon:'#7d4430',dark:'#9a948b'}[theme];
+  return `<div class="a mono" style="left:0;right:0;top:1640px;text-align:center;font-size:24px;color:${t}">${credit}</div>`}
+const chrome=(theme,t,p,d,c)=>skin(theme,t,p,d)+foot(theme,c);
+const bar=t=>`<div class="bar"><span class="dots"><i style="background:#EE9A92"></i><i style="background:#EED38E"></i><i style="background:#CFCBC4"></i></span><div class="t">${t}</div></div>`;
+const av=(t,s=72,bg='linear-gradient(135deg,#F7C3A6,#E48F69)',fg='#3a1f12')=>`<span style="display:inline-grid;place-items:center;width:${s}px;height:${s}px;border-radius:50%;background:${bg};font-weight:800;font-size:${s*.36}px;color:${fg};flex:none">${t}</span>`;
+const claude=(s,c='#C8693F')=>{let r='';for(let k=0;k<12;k++)r+=`<rect x="-6" y="-46" width="12" height="${k%2?32:42}" rx="6" fill="${c}" transform="rotate(${k*30})"/>`;return `<svg width="${s}" height="${s}" viewBox="-50 -50 100 100">${r}</svg>`};
+const green=t=>`<span class="tag" style="background:#E8F5EA;color:var(--grt);border:2px solid #BFE3C6">${t}</span>`;
+const grey=t=>`<span class="tag" style="background:#F2F0EC;color:#5a574f;border:2px solid #E2DFDA">${t}</span>`;
+const tick=s=>`<span style="display:inline-grid;place-items:center;width:${s}px;height:${s}px;border-radius:50%;background:#E8F5EA;border:2px solid #BFE3C6;color:#1E7A36;font-weight:800;font-size:${Math.round(s*.52)}px;flex:none">✓</span>`;
+const mag=`<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#C8693F" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg>`;
+const arrow=`<svg width="58" height="40" viewBox="0 0 58 40"><path d="M2 20h42" stroke="#E0875F" stroke-width="5" stroke-linecap="round"/><path d="M38 8l14 12-14 12" stroke="#E0875F" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+// ---------- stages ----------
+const S={
+// F1 — the offer card
+s1:()=>{const mo=['JAN','FEB','MAR','APR','MAY','JUN'];
+  let tiles='';mo.forEach((t,i)=>{const lit=i===5;
+   tiles+=`<div style="width:138px;height:150px;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:linear-gradient(160deg,${lit?'#F7BE9E,#F4A884 40%,#E48F69':'#F8CDB6,#F3B395'});${lit?'box-shadow:0 16px 34px -14px rgba(151,83,60,.7),0 0 0 4px #fff':'opacity:.62'};transform:${lit?'scale(1.05)':'none'}">
+     <span class="mono" style="font-size:26px;letter-spacing:.06em;color:${lit?'#1A1A1E':'#8a4a2e'}">${t}</span>
+     ${lit?`<span style="font-weight:800;font-size:30px;color:#1A1A1E;line-height:1">✓</span>`:`<span style="width:38px;height:6px;border-radius:3px;background:rgba(255,255,255,.65)"></span>`}</div>`});
+ return `<div class="a lc" style="left:40px;top:720px;width:1000px;transform:rotate(-1.1deg);transform-origin:50% 0">
+  <div style="padding:52px 46px 46px">
+   <div style="display:flex;align-items:center;gap:26px">${claude(96)}
+     <div><div style="font-size:78px;font-weight:800;letter-spacing:-.045em;line-height:1">Claude Ultra</div>
+       <div class="mono" style="font-size:26px;color:#6E6B64;margin-top:10px">claude.ai/pricing</div></div></div>
+   <div style="display:flex;gap:16px;margin-top:46px">${tiles}</div>
+   <div style="display:flex;align-items:baseline;gap:26px;margin-top:50px">
+     <span style="font-size:42px;color:#8A8780;font-weight:600;text-decoration:line-through;text-decoration-thickness:4px">$200 / month</span>
+     ${arrow}
+     <span style="font-size:186px;font-weight:800;letter-spacing:-.05em;line-height:.82">$0</span>
+     <span class="mono" style="font-size:25px;color:#6E6B64;padding-bottom:10px">per month</span></div>
+   <div style="display:flex;gap:14px;margin-top:46px">${green('6 months · $1,200 value')}${grey('Claude for Open Source')}</div>
+   <div style="display:flex;gap:14px;margin-top:13px">${grey('approved applicants only')}</div>
+  </div></div>`},
+// F2 — full salmon, the number
+s2:()=>`<div class="a ticks" style="left:86px;top:686px;width:908px;height:628px;border:4px solid #97533C;border-radius:18px;transform:rotate(-1.2deg);background:rgba(255,255,255,.10)">${corner(-15)}
+   <div style="position:absolute;inset:0;display:grid;place-items:center;font-weight:800;font-size:430px;letter-spacing:-.06em;line-height:1;color:#1A1A1E;padding-bottom:14px">$0</div></div>
+  <div class="a mono" style="left:0;right:0;top:1386px;text-align:center;font-size:35px;letter-spacing:.02em;color:#7d4430">six months · $0 · Claude Ultra</div>`,
+// F3 — the search card + sticker
+s3:()=>{const rs=[['MK','@mika.dev','who else is trying this'],['SR','@sre_dan','six months, actually free'],['JT','@jt_builds','where do I apply']];
+  let r='';rs.forEach(([a,n,t])=>{r+=`<div style="display:flex;align-items:center;gap:20px;padding:20px 0;border-top:2px solid #F1EEE9">
+   <span style="display:inline-grid;place-items:center;width:74px;height:74px;border-radius:50%;background:#E6E3DD;color:#8A8780;font-weight:800;font-size:27px;flex:none">${a}</span>
+   <div style="flex:1;min-width:0"><div style="font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1.1">${n}</div>
+    <div style="font-size:27px;color:#6E6B64;margin-top:5px">${t}</div></div>
+   <div class="mono" style="font-size:23px;color:#8A8780;text-align:right;line-height:1.6">0 likes<br>0 shares</div></div>`});
+  return `<div class="a lc" style="left:40px;top:640px;width:1000px;transform:rotate(-1deg);transform-origin:50% 0">
+   ${bar('search · claude ultra free')}
+   <div style="padding:34px 44px 42px">
+    <div style="display:flex;align-items:center;gap:16px;border:2px solid #E2DFDA;border-radius:22px;padding:22px 26px;background:#FBF9F6">${mag}
+      <span class="mono" style="font-size:30px;color:#3a3833">claude ultra free</span><span style="width:9px;height:34px;background:#E0875F;border-radius:2px"></span></div>
+    <div style="margin:16px 0 2px 0;display:flex;justify-content:flex-end"><span class="mono" style="font-size:24px;color:#6E6B64;background:#F2F0EC;border:2px solid #E2DFDA;border-radius:24px;padding:8px 20px">example data · counts illustrative</span></div>
+    ${r}
+   </div></div>  <div class="a ticks" style="left:496px;top:1272px;width:544px;height:212px;background:linear-gradient(160deg,#F7BE9E,#F4A884 45%,#E48F69);border:3px solid #E0875F;border-radius:26px;transform:rotate(-2.6deg);display:grid;place-items:center;box-shadow:0 30px 60px -22px rgba(151,83,60,.6)">${corner(-13)}
+   <span style="font-weight:800;font-size:62px;letter-spacing:-.035em;line-height:1.04;text-align:center;color:#1A1A1E">nobody's<br>talking</span></div>`},
+// F4 — the plan list
+s4:()=>{const P=[['Free','$0','Try Claude'],['Pro','$20','For everyday work'],['Max 5×','$100','5× Pro, daily coding'],['Ultra','$200','10× Pro weekly']];
+  let r='';P.forEach(([n,p,d],i)=>{const hi=i===3;
+   r+=`<div style="display:flex;align-items:center;height:${hi?'170':'146'}px;border-radius:24px;padding:0 30px;margin-bottom:14px;background:${hi?'linear-gradient(155deg,#F8C4A6,#F4A884 45%,#E48F69)':'#FBF9F6'};border:2px solid ${hi?'#E0875F':'#EEEBE5'};${hi?'box-shadow:0 20px 44px -18px rgba(151,83,60,.55)':''}">
+    <div style="flex:1;min-width:0"><div style="display:flex;align-items:center;gap:14px"><span style="font-size:${hi?'54':'46'}px;font-weight:800;letter-spacing:-.03em;line-height:1">${n}</span>
+      ${hi?'<span class="mono" style="background:#fff;color:#1A1A1E;border-radius:18px;padding:6px 16px;font-size:23px">top plan</span>':''}</div>
+      <div style="font-size:25px;color:${hi?'#7a3b26':'#6E6B64'};margin-top:9px;font-weight:600;padding-right:22px">${d}</div></div>
+    <div style="font-size:${hi?'62':'50'}px;font-weight:800;letter-spacing:-.045em;color:${hi?'#1A1A1E':'#3a3833'}">${p}</div></div>`});
+  return `<div class="a lc" style="left:60px;top:682px;width:960px;transform:rotate(-.8deg);transform-origin:50% 0">
+   <div style="padding:44px 130px 42px">
+     <div class="mono" style="font-size:26px;letter-spacing:.1em;color:#6E6B64;margin-bottom:22px">claude.ai/pricing · monthly</div>
+     ${r}</div></div>`},
+// F5 — usage bars
+s5:()=>{const B=[['Pro','1×',10],['Max 5×','5×',50],['Ultra','10×',100]];
+  let r='';B.forEach(([n,v,f],i)=>{const hi=i===2;
+   r+=`<div style="margin-top:${i?40:0}px">
+    <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:14px">
+      <span style="font-size:33px;font-weight:800;letter-spacing:-.02em">${n}</span>
+      <span class="mono" style="font-size:29px;font-weight:800;color:${hi?'#C8693F':'#8A8780'}">${v}</span></div>
+    <div style="height:54px;border-radius:27px;background:#F1EEE9;overflow:hidden;box-shadow:inset 0 2px 4px rgba(70,58,46,.07)">
+      <div style="width:${f}%;min-width:${hi?0:56}px;height:100%;border-radius:27px;background:${hi?'linear-gradient(90deg,#F4A884,#E48F69 55%,#97533C)':'linear-gradient(90deg,#F8CDB6,#EFA385)'}"></div></div></div>`});
+  return `<div class="a lc" style="left:50px;top:740px;width:980px;transform:rotate(-.9deg);transform-origin:50% 0">
+   <div style="padding:48px 48px 44px">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:34px">
+      <span class="mono" style="font-size:29px;letter-spacing:.1em;color:#6E6B64">weekly usage</span>
+      <span class="mono" style="font-size:25px;color:#A9A59D">× pro</span></div>
+    ${r}
+    <div style="height:2px;background:#EFECE7;margin:42px 0 30px"></div>
+    <div style="display:flex;align-items:center;gap:14px">
+      <span class="pill" style="font-size:26px;padding:14px 24px"><span class="dot" style="background:#E0875F"></span>messages ↑</span>
+      <span class="pill" style="font-size:26px;padding:14px 24px"><span class="dot" style="background:#E0875F"></span>coding ↑</span>
+      ${green('limit not hit ✓')}</div>
+   </div></div>`},
+// F6 — dark beat
+s6:()=>{const rows=['500+ dependent repos','or 100+ merged PRs','one application'];
+  let r='';rows.forEach(t=>{r+=`<div style="display:flex;align-items:center;gap:16px;margin-bottom:16px">${tick(42)}<span style="font-size:34px;font-weight:700;letter-spacing:-.02em;color:#1A1A1E">${t}</span></div>`});
+  return `<div class="a mono" style="left:0;right:0;top:864px;text-align:center;font-size:26px;letter-spacing:.34em;color:#9a948b">CLAUDE FOR OPEN SOURCE</div>
+  <div class="a" style="left:0;right:0;top:908px;text-align:center;font-weight:800;font-size:252px;letter-spacing:-.055em;color:#F5EFEA;line-height:1">APPLY<span style="display:inline-block;width:50px;height:50px;background:#F4A884;margin-left:14px;border-radius:5px"></span></div>
+  <div class="a lc" style="left:120px;top:1186px;width:840px;background:#fff">
+   <div style="padding:34px 42px 30px">${r}
+     <div class="mono" style="font-size:23px;color:#6E6B64;margin-top:22px;border-top:2px solid #EFECE7;padding-top:20px">10,000 recipients · rolling review</div></div></div>`},
+// F7 — comment CTA
+s7:()=>`<div class="a ticks" style="left:80px;top:612px;width:920px;height:296px;background:linear-gradient(155deg,#F8C4A6,#F4A884 45%,#E48F69);border:3px solid #E0875F;border-radius:28px;display:grid;place-items:center;box-shadow:0 32px 64px -24px rgba(151,83,60,.6);transform:rotate(-1.4deg)">${corner(-14)}
+   <span style="font-weight:800;font-size:212px;letter-spacing:-.05em;line-height:1;color:#1A1A1E">FREE</span></div>
+  <div class="a lc" style="left:90px;top:936px;width:900px;padding:22px 38px 30px">
+   <div style="display:flex;align-items:center;gap:14px;font-size:44px;font-weight:800;letter-spacing:-.02em"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#1A1A1E" stroke-width="2.4"><path d="M4 5h16v11H9l-5 4z"/></svg>Comments</div>
+   <div style="display:flex;align-items:center;gap:18px;margin-top:20px;background:#FCEFE8;border-left:6px solid #E0875F;border-radius:14px;padding:16px 20px">${av('you',66)}<div><div style="font-size:28px;font-weight:600">@you <span style="color:#C8693F">now</span></div><div style="font-size:46px;font-weight:800;letter-spacing:-.02em;line-height:1.05">FREE</div></div></div>
+   <div style="margin:14px 0 0 104px"><span class="tag" style="background:#FCEFE8;border:2px solid #F2C9B4;color:#97533C;font-family:Jakarta;font-weight:700;font-size:29px">link sent <span style="color:#3FB950">✓</span> <span class="mono" style="font-size:23px;color:#6E6B64;font-weight:400">· claude.com/…for-oss</span></span></div>
+   <div style="display:flex;align-items:center;gap:18px;margin-top:18px;opacity:.6">${av('RJ',60,'#E6E3DD','#6E6B64')}<div style="font-size:36px;font-weight:800;color:#8A8780">FREE</div></div>
+   <div style="display:flex;align-items:center;gap:16px;margin-top:20px">${av('you',60)}<div style="flex:1;border:2px solid #E2DFDA;border-radius:40px;padding:16px 26px;font-size:31px;color:#1A1A1E;font-weight:600">FREE<span style="color:#E0875F">|</span></div>
+     <div style="width:72px;height:72px;border-radius:50%;background:#F4A884;display:grid;place-items:center"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#1A1A1E" stroke-width="2.8" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></div></div></div>
+  <div class="a lc" style="left:90px;top:1408px;width:900px;height:112px;display:flex;align-items:center;gap:18px;padding:0 26px">
+   ${av('HS',72)}<div style="flex:1"><div style="font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1">@haneefbuilds.ai</div>
+    <div class="mono" style="font-size:23px;color:#6E6B64;margin-top:7px">AI stuff every day</div></div>
+   <span style="background:#F4A884;color:#1A1A1E;font-weight:800;font-size:30px;border-radius:34px;padding:13px 34px;box-shadow:0 10px 22px -10px rgba(151,83,60,.6)">Follow</span></div>`,
+};
+
+// ---------- frames ----------
+const F={
+1:()=>chrome('paper','THE OFFER','open now','var(--gr)')+hl('Anthropic is giving away {six months}','of [Claude Ultra]',92)+S.s1(),
+2:()=>chrome('salmon','COMPLETELY FREE','offer live','#97533C')+hl('completely {free}.','',118,{lead:'#97533C',chip:'background:#F5EFEA'})+S.s2(),
+3:()=>chrome('paper',"NOBODY'S TALKING",'9 months live')+hl("and somehow [nobody's]",'talking about it',94)+S.s3(),
+4:()=>chrome('paper','THE TOP PLAN','usage 10×')+hl("That's their {top plan},",'the most usage on Claude',92)+S.s4(),
+5:()=>chrome('paper','THE USAGE','10× pro')+hl('Way more messages,','way more {coding}',92)+S.s5(),
+6:()=>chrome('dark','THE SIMPLE WAY','apply','var(--pk)')+hl("And there's a {simple} way",'to get it',92,{lead:'#8A8780',key:'#F5EFEA'})+S.s6(),
+7:()=>chrome('paper','COMMENT','link ready','var(--gr)','● recreated demo · not affiliated with Anthropic')+hl("Comment {free} and I'll",'send you the link',92)+S.s7(),
+// F8 — whip-pan / salmon wipe from the usage beat into the dark beat
+8:()=>{const paperSlab=`<div class="a" style="inset:0;transform:translateX(-170px)"><div class="a bg-paper" style="inset:0"></div><div class="grid" style="--gl:rgba(20,20,22,.06)"></div><div class="glow"></div>
+    <div class="a" style="left:0;right:0;top:192px;text-align:center;font-family:InterH;font-size:24px;letter-spacing:.45em;color:#8A8780;opacity:.85">HANEEFBUILDS.AI</div>
+    ${S.s5()}</div>`;
+  const darkSlab=`<div class="a" style="inset:0;transform:translateX(170px)"><div class="a bg-dark" style="inset:0"></div>
+    <div class="a" style="left:0;right:0;top:192px;text-align:center;font-family:InterH;font-size:24px;letter-spacing:.45em;color:#8A8780;opacity:.85">HANEEFBUILDS.AI</div>
+    ${hl("And there's a {simple} way",'to get it',92,{lead:'#8A8780',key:'#F5EFEA'})}${S.s6()}</div>`;
+  return `<div class="a" style="inset:0;background:#1f1b19"></div>
+  <div class="a" style="inset:0;filter:url(#mb)">
+    ${paperSlab}
+    <div class="a" style="inset:0;clip-path:polygon(48% 0,100% 0,100% 100%,32% 100%)">${darkSlab}</div></div>
+  <div class="a" style="inset:0;background:linear-gradient(90deg,#F7B896,#F4A884 45%,#E48F69);clip-path:polygon(49.5% 0,62% 0,46% 100%,33.5% 100%)"></div>
+  <div class="a" style="inset:0;background:linear-gradient(90deg,rgba(151,83,60,.55),rgba(151,83,60,0));clip-path:polygon(62% 0,62.9% 0,46.9% 100%,46% 100%)"></div>
+  <div class="a mono" style="left:80px;top:548px;display:flex;align-items:center;gap:14px;font-size:26px;letter-spacing:.12em;color:#6E6B64"><span style="width:14px;height:14px;background:#F4A884"></span>THE USAGE</div>
+  <div class="a" style="right:80px;top:530px"><span class="pill"><span class="dot" style="background:#F4A884"></span>10× pro</span></div>
+  <div class="a mono" style="left:80px;top:1640px;font-size:24px;color:#6E6B64">● recreated demo</div>`},
+};
+const id=new URLSearchParams(location.search).get('f')||'1';
+document.getElementById('root').innerHTML=`<div class="f">${F[id]()}</div>`;
+document.fonts.ready.then(()=>{const out=[];
+  document.querySelectorAll('.hl').forEach(h=>{let z=+h.dataset.s;const maxW=h.clientWidth;const lns=[...h.querySelectorAll('.ln')];
+   const fits=()=>lns.every(l=>l.scrollWidth<=maxW+1)&&h.offsetHeight<=z*1.12*2+16;
+   while(!fits()&&z>40){z-=2;h.style.fontSize=z+'px'}
+   out.push(z)});
+  document.body.dataset.fit=out.join(',');});
+</script></body></html>
