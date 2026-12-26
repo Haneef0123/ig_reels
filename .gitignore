@@ -25,3 +25,7 @@ __pycache__/
 _ref*/
 reels/_ref*/
 rv_site.html
+
+# sound effects ship with the repo
+!remotion/public/sfx/*.wav
+.venv/
