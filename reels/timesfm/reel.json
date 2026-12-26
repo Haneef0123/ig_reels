@@ -1,0 +1,36 @@
+{
+ "name": "timesfm",
+ "keyword": "FUTURE",
+ "composition": "Timesfm",
+ "format": "9:16",
+ "size": "1080x1920",
+ "fps": 30,
+ "look": "haneefbuilds theme (skill haneefbuilds-reel)",
+ "voice": {
+  "engine": "voicestudio",
+  "profile_id": "4aacc994",
+  "name": "Haneef Shaik"
+ },
+ "music": "reuse an existing house bed, re-cut to this voice timing (beat return on the keyword)",
+ "decisions": [
+  "owner: recreate the @princiguptai TimesFM reference near-verbatim in our look, ~38-42 s, reuse an existing bed (2026-11-23)",
+  "reference: 47.3 s, 540x960, 133 words at 2.8 w/s, ~11 beats, no hard cuts, dark hook + dark CTA, keyword FUTURE",
+  "owner approved swapping 'holiday spikes' to 'seasonal spikes' (unsupported by Google's paper/docs) and adding 'in Sheets through BigQuery' (Connected Sheets needs BigQuery) (2026-11-23)",
+  "facts checked 2026-11-23: 35,666 stars / 3,499 forks, latest v3.0.0 (Aug 2026), code Apache-2.0, 3.0 weights non-commercial, v1 = 200M/100B points, 3.0 = 330M/1T+, AI.FORECAST not ML.FORECAST",
+  "on screen: '35.6k' stars, '100B' labelled 'TimesFM v1', 'AI.FORECAST', 'Sheets \u00b7 connected to BigQuery'",
+  "keyword FUTURE; footer 'recreated demo \u00b7 not affiliated with Google' on the end beat",
+  "approved the style board 2026-11-23 before the final export"
+ ],
+ "outputs": {
+  "file": "reels/timesfm/reel_timesfm_v3.mp4",
+  "master": "remotion/out/timesfm_v3.mp4",
+  "frames": 1162,
+  "duration_s": 38.8,
+  "lufs": -14.0,
+  "true_peak_dbfs": -1.2,
+  "codec": "H.264 High, AAC 44.1 kHz stereo, 1080x1920, 30 fps",
+  "render": "cd remotion && npx remotion render src/index_timesfm.tsx Timesfm out/timesfm_v3.mp4 --codec=h264 --crf=16 --concurrency=8 --port=3417",
+  "export": "~/Documents/Video_production/.venv/bin/python .claude/skills/haneefbuilds-reel/scripts/export_ig.py remotion/out/timesfm_v3.mp4 reels/timesfm/reel_timesfm_v3.mp4",
+  "note": "rendered from the isolated entry src/index_timesfm.tsx because the sibling reel claude_wifi in Root.tsx was missing scenes and broke the shared bundle"
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "name": "video_effects",
+ "keyword": "EFFECTS",
+ "composition": "VideoEffects",
+ "format": "9:16",
+ "size": "1080x1920",
+ "fps": 30,
+ "look": "haneefbuilds theme (skill haneefbuilds-reel)",
+ "voice": {
+  "engine": "voicestudio",
+  "profile_id": "4aacc994",
+  "name": "Haneef Shaik"
+ },
+ "music": "instrumental stem, two bar-aligned sections joined (30.0 s), widened, stop-down before the slam, downbeat on the keyword",
+ "decisions": [
+  {
+   "when": "2026-11-21",
+   "what": "Topic",
+   "choice": "Same topic as the reference: video effects you can create with Claude. Not affiliated with Anthropic (in the end footer)."
+  },
+  {
+   "when": "2026-11-21",
+   "what": "Count and length",
+   "choice": "12 effects in ~25 s (reference: 17 in 25 s), so each demo gets ~1.6 s and actually reads."
+  },
+  {
+   "when": "2026-11-21",
+   "what": "Look",
+   "choice": "haneefbuilds house look (paper grid, salmon accent, white cards, mono labels). Not the reference's blue/white look."
+  },
+  {
+   "when": "2026-11-21",
+   "what": "Audio",
+   "choice": "Owner VoiceStudio voice + a bed from the existing library."
+  },
+  {
+   "when": "2026-11-21",
+   "what": "Structure",
+   "choice": "The reference's spine: 12 numbered effects, a progress strip that fills, one hero demo per beat, one full-salmon beat (04) and one dark beat (10), comment-keyword CTA that pays off with the full list."
+  },
+  {
+   "when": "2026-11-21",
+   "what": "Demos",
+   "choice": "All 12 are drawn in code (no footage available and none wanted): orbit, digital zoom, phone mock-up, headline wall, zoom-through cut, chart grow, pull-back reveal, paper cut, doodle boil, vertigo, cover story, glass type."
+  },
+  {
+   "when": "2026-11-21",
+   "what": "Beats",
+   "choice": "All 12 beats equal on the clock: 2.60 s \u2192 18.52 s in 1.29\u20131.35 s windows, one 0.30 s move per beat (whips and scrolls alternating), and the name + filmstrip cell flip with the card at each beat start so no label ever trails its picture."
+  },
+  {
+   "when": "2026-11-21",
+   "what": "Voice take",
+   "choice": "VoiceStudio seed 42 (22.40 s, 2.59 words/s): every word heard in the Whisper pass. Seed 21 dropped \"orbit\" and seed 7 was rushed at 2.82 words/s."
+  },
+  {
+   "when": "2026-11-21",
+   "what": "Music",
+   "choice": "Content Skills bed (129.2 BPM) trimmed to 24.0 s and delayed 162 ms so a downbeat lands on the spoken keyword at 20.34 s."
+  },
+  {
+   "when": "2026-11-21",
+   "what": "Pacing v2 (owner: each effect needs more time)",
+   "choice": "Re-cut the take with measured pauses so every number sits on a 1.80 s grid: 12 effects at 1.80 s each, picture still locked to the spoken number. Reel 29.53 s."
+  },
+  {
+   "when": "2026-11-21",
+   "what": "Frame audit",
+   "choice": "All 886 frames measured for empty cards, missing text and missing titles; fixed two names superimposing at every beat boundary, the EFFECTS ghost before the slam, and the off-voice beats."
+  },
+  {
+   "when": "2026-11-21",
+   "what": "Torn-frame fix",
+   "choice": "Frames 619-724 came out tiled (the whole frame repeated 4x) in the v10 render \u2014 a browser compositor glitch, not layout (the same frames render clean as stills). Removed the backdrop-filter panel (rebuilt as a duplicated+blurred backdrop), rendered in three muted chunks with fresh tabs, concatenated and muxed the audio back."
+  },
+  {
+   "when": "2026-11-21",
+   "what": "Covers",
+   "choice": "Three covers in the house palette, same lockup (360 px 12, 'video effects', NO FOOTAGE \u00b7 ALL IN CODE, 4x3 mosaic of twelve real frames): v1 paper with the number on a salmon slab and selection ticks, v2 dark with cream type, v3 full salmon. 1080x1350 (4:5) uploads; 1080x1920 kept at 9:16."
+  }
+ ],
+ "reference": "/private/var/folders/4r/clhnbykj3vl0xmj0r4shf1y40000gp/T/opencode/uploads/b1eb442a-5d43-4b7b-9e35-5cbe0dda0c84/eda1be42-c02f-481d-8f0f-ef3df61f33e7.mov",
+ "outputs": {
+  "file": "reels/video_effects/reel_video_effects_v1.mp4",
+  "master": "remotion/out/video_effects_v12.mp4",
+  "frames": 886,
+  "seconds": 29.53,
+  "lufs": -14.0,
+  "true_peak_dbfs": -1.2,
+  "earshot": "22/23 in range, 0 critical, 0 major; sync 89% (ref 81%); stereo width -9.5 dB",
+  "render": "3 muted chunks (0-299, 300-599, 600-885) at --concurrency=6, concat, then mux audio from video_effects_v10.mp4",
+  "export": "$PY $SKILL/scripts/export_ig.py remotion/out/video_effects_v10.mp4 reels/video_effects/reel_video_effects_v1.mp4",
+  "contact_sheet": "reels/video_effects/contact_sheet_v1.png",
+  "frame_check": "0 tiled frames over 886; 21 single-frame transitions (soft title / entering card) reviewed at full res",
+  "cover_render": "CH='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'; $CH --headless=new --disable-gpu --hide-scrollbars --allow-file-access-from-files --window-size=1080,1920 --virtual-time-budget=8000 --screenshot=cover/cover.png file://$PWD/cover/cover.html",
+  "covers": {
+   "v1_paper": {
+    "4x5": "reels/video_effects/cover/cover_v1_4x5.png",
+    "9x16": "reels/video_effects/cover/cover_v1.png"
+   },
+   "v2_dark": {
+    "4x5": "reels/video_effects/cover/cover_v2_4x5.png",
+    "9x16": "reels/video_effects/cover/cover_v2.png"
+   },
+   "v3_salmon": {
+    "4x5": "reels/video_effects/cover/cover_v3_4x5.png",
+    "9x16": "reels/video_effects/cover/cover_v3.png"
+   },
+   "board": "reels/video_effects/cover/board_3up.png",
+   "thumbs": "reels/video_effects/cover/thumbs_row.png",
+   "source": "reels/video_effects/cover/covers.html?v=1|2|3"
+  }
+ }
+}

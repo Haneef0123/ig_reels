@@ -1,0 +1,102 @@
+<!doctype html>
+<!-- erase_data cover options — 1080x1920, ?f=1 dark / ?f=2 paper -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Jakarta;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/PlusJakartaSans.ttf");font-weight:200 800}
+@font-face{font-family:GMono;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/GeistMonoVar.ttf")}
+@font-face{font-family:InterH;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/InterTight-400.ttf")}
+:root{--ink:#1A1A1E;--sub:#6E6B64;--lead:#8A8780;--pk:#F4A884;--pkl:#E0875F;--pki:#C8693F;--pkd:#97533C;--gr:#3FB950;--grt:#1E7A36;--cream:#F5EFEA}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#000}
+.f{position:absolute;inset:0;overflow:hidden;font-family:Jakarta,sans-serif;color:var(--ink)}
+.a{position:absolute}
+.mono{font-family:GMono,monospace}
+.grid{position:absolute;inset:0;background-image:linear-gradient(var(--gl) 1px,transparent 1px),linear-gradient(90deg,var(--gl) 1px,transparent 1px);background-size:64px 64px}
+.grain{position:absolute;inset:0;opacity:.26;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .47  0 0 0 0 .44  0 0 0 .4 0'/></filter><rect width='260' height='260' filter='url(%23n)'/></svg>")}
+.lc{background:#fff;border:2px solid #E2DFDA;border-radius:30px;box-shadow:0 34px 70px -24px rgba(0,0,0,.45),0 10px 24px -8px rgba(0,0,0,.2)}
+.lcp{background:#fff;border:2px solid #E2DFDA;border-radius:30px;box-shadow:0 34px 70px -24px rgba(70,58,46,.30),0 10px 24px -8px rgba(70,58,46,.12)}
+.bar{display:flex;align-items:center;height:78px;padding:0 28px;border-bottom:2px solid #EFECE7;position:relative}
+.dots i{display:inline-block;width:16px;height:16px;border-radius:50%;margin-right:9px}
+.bar .t{position:absolute;left:0;right:0;text-align:center;font-family:GMono;font-size:27px;color:#3a3833}
+.tag{display:inline-flex;align-items:center;gap:10px;border-radius:30px;padding:9px 22px;font-family:GMono;font-size:26px}
+</style></head><body>
+<div id="root"></div>
+<script>
+const corner=(o=-12)=>`<i style="position:absolute;left:${o}px;top:${o}px;width:20px;height:20px;background:var(--pkl);border-radius:3px"></i><i style="position:absolute;right:${o}px;top:${o}px;width:20px;height:20px;background:var(--pkl);border-radius:3px"></i><i style="position:absolute;left:${o}px;bottom:${o}px;width:20px;height:20px;background:var(--pkl);border-radius:3px"></i><i style="position:absolute;right:${o}px;bottom:${o}px;width:20px;height:20px;background:var(--pkl);border-radius:3px"></i>`;
+const av=(t,s=92)=>`<span style="display:inline-grid;place-items:center;width:${s}px;height:${s}px;border-radius:50%;background:linear-gradient(135deg,#F7C3A6,#E48F69);font-weight:800;font-size:${s*.36}px;color:#3a1f12;flex:none">${t}</span>`;
+const repoIcon=`<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#C8693F" stroke-width="2"><path d="M5 4h11a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2z"/><path d="M5 18a2 2 0 0 1 2-2h11"/></svg>`;
+const star=s=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z" fill="#F4A884" stroke="#E0875F" stroke-width="1.2"/></svg>`;
+
+const listing=(scale=1, cls='lc')=>`<div class="a ${cls}" style="left:90px;top:1010px;width:900px;transform:rotate(-2.5deg) scale(${scale});transform-origin:50% 0">
+  ${''/* bar */}
+  <div class="bar"><span class="dots"><i style="background:#EE9A92"></i><i style="background:#EED38E"></i><i style="background:#CFCBC4"></i></span><div class="t">peoplesearch.example</div></div>
+  <div style="padding:30px 42px 34px">
+    <div style="display:flex;align-items:center;gap:20px">
+      ${av('JQ')}
+      <div><div style="font-size:56px;font-weight:800;letter-spacing:-.035em;line-height:1">Jane Q. Public</div>
+      <div class="mono" style="font-size:24px;color:#6E6B64;margin-top:7px">age 41 · Sacramento, CA</div></div>
+      <span style="margin-left:auto"><span class="tag" style="background:#F2F0EC;color:#5a574f;border:2px solid #E2DFDA;font-size:22px">example data</span></span>
+    </div>
+    <div style="height:2px;background:#EFECE7;margin:22px 0"></div>
+    <div class="mono" style="font-size:21px;color:#C8693F;letter-spacing:.1em">HOME ADDRESS</div>
+    <div style="margin-top:8px"><span style="display:inline-block;height:30px;width:320px;border-radius:6px;background:#F4A884;opacity:.85"></span><span style="display:inline-block;height:30px;width:150px;border-radius:6px;background:#F4A884;opacity:.5;margin-left:14px"></span></div>
+    <div class="mono" style="font-size:21px;color:#C8693F;letter-spacing:.1em;margin-top:18px">PHONE NUMBER</div>
+    <div style="margin-top:8px"><span class="mono" style="font-size:26px;background:#F2F0EC;border:2px solid #E2DFDA;border-radius:9px;padding:6px 14px">(916) ••• 4821</span></div>
+  </div></div>`;
+
+const F={
+// 1 · dark, threat-first
+1:()=>`<div class="a" style="inset:0;background:radial-gradient(80% 55% at 50% 38%,#3B332E,#2C2724 55%,#1F1B19 100%)"></div>
+  <div class="grid" style="--gl:rgba(255,255,255,.045)"></div><div class="grain"></div>
+  <div class="a" style="left:0;right:0;top:190px;text-align:center;font-family:InterH;font-size:24px;letter-spacing:.45em;color:#8A8780;opacity:.85">HANEEFBUILDS.AI</div>
+  <div class="a mono" style="left:0;right:0;top:396px;text-align:center;font-size:28px;letter-spacing:.30em;color:#9A948B">ON DOZENS OF PEOPLE-SEARCH SITES</div>
+  <div class="a" style="left:60px;right:60px;top:462px;text-align:center;font-weight:800;font-size:128px;line-height:1.04;letter-spacing:-.055em;color:var(--cream)">YOUR ADDRESS<span style="color:#F4A884">.</span><br/>IS FOR SALE<span style="color:#F4A884">.</span></div>
+  ${listing(1)}
+  <div class="a" style="left:600px;top:1258px;transform:rotate(6deg)">
+    <div style="background:#F4A884;border:3px solid #E0875F;border-radius:22px;padding:16px 26px;box-shadow:0 22px 40px -16px rgba(0,0,0,.5);position:relative">${corner(-10)}
+      <div style="font-size:54px;font-weight:800;letter-spacing:-.04em;line-height:1">delete it</div>
+      <div style="font-size:54px;font-weight:800;letter-spacing:-.04em;line-height:1.05">for <span style="color:#97533C">$0</span></div>
+    </div></div>
+  <div class="a" style="left:0;right:0;top:1532px;text-align:center"><span class="tag" style="background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.14);color:#E9E2DC;font-size:27px">free skill · Claude Code · Codex · Cursor</span></div>
+  <div class="a mono" style="left:0;right:0;top:1690px;text-align:center;font-size:22px;color:#8A8780">● recreated demo · not affiliated with k7cfo</div>`,
+
+// 2 · paper, benefit-first
+2:()=>`<div class="a" style="inset:0;background:linear-gradient(176deg,#E9E7E3,#D9D6D0)"></div>
+  <div class="grid" style="--gl:rgba(20,20,22,.06)"></div>
+  <div class="a" style="left:-200px;top:420px;width:1480px;height:1200px;background:radial-gradient(closest-side,rgba(240,190,160,.42),rgba(240,190,160,0))"></div>
+  <div class="grain"></div>
+  <div class="a" style="left:0;right:0;top:190px;text-align:center;font-family:InterH;font-size:24px;letter-spacing:.45em;color:#8A8780;opacity:.85">HANEEFBUILDS.AI</div>
+  <div class="a mono" style="left:0;right:0;top:392px;text-align:center;font-size:28px;letter-spacing:.28em;color:#6E6B64">A FREE SKILL FOR CLAUDE CODE</div>
+  <div class="a" style="left:60px;right:60px;top:452px;text-align:center;font-weight:800;font-size:176px;line-height:.98;letter-spacing:-.06em;color:var(--ink)">DELETE<br/>YOURSELF<span style="color:#E0875F">.</span></div>
+  <div class="a" style="left:0;right:0;top:852px;text-align:center;font-size:44px;font-weight:600;color:#6E6B64">from the internet, for <span style="color:#1A1A1E;font-weight:800">$0</span>.</div>
+  <div class="a lc" style="left:80px;top:1000px;width:920px;transform:rotate(-1.6deg)">
+    <div class="bar"><span class="dots"><i style="background:#EE9A92"></i><i style="background:#EED38E"></i><i style="background:#CFCBC4"></i></span><div class="t">github</div></div>
+    <div style="padding:30px 44px 36px">
+      <div class="mono" style="display:flex;align-items:center;gap:12px;font-size:27px;color:#6E6B64">${repoIcon} k7cfo / <b style="color:#1A1A1E">remove-your-data</b></div>
+      <div style="font-size:68px;font-weight:800;letter-spacing:-.05em;margin-top:14px;line-height:1">remove-your-data</div>
+      <div style="display:flex;align-items:baseline;gap:14px;margin-top:20px">${star(64)}<span style="font-size:110px;font-weight:800;letter-spacing:-.05em;line-height:.9">202</span><span style="font-size:32px;color:#6E6B64;font-weight:600">stars</span>
+        <span style="margin-left:auto"><span class="tag" style="background:#E8F5EA;color:#1E7A36;border:2px solid #BFE3C6;font-size:26px">$0 · Apache-2.0</span></span></div>
+    </div></div>
+  <div class="a" style="left:0;right:0;top:1440px;text-align:center"><span class="tag" style="background:#F4A884;border:3px solid #E0875F;color:#1A1A1E;font-family:Jakarta;font-weight:800;font-size:40px;padding:16px 34px;border-radius:24px">comment ERASE</span></div>
+  <div class="a mono" style="left:0;right:0;top:1690px;text-align:center;font-size:22px;color:#8A8780">● recreated demo · not affiliated with k7cfo</div>`,
+
+// 3 · the chosen hook, painted in the house palette (paper / salmon / ink)
+3:()=>`<div class="a" style="inset:0;background:linear-gradient(176deg,#E9E7E3,#D9D6D0)"></div>
+  <div class="grid" style="--gl:rgba(20,20,22,.06)"></div>
+  <div class="a" style="left:-200px;top:430px;width:1480px;height:1200px;background:radial-gradient(closest-side,rgba(240,190,160,.44),rgba(240,190,160,0))"></div>
+  <div class="grain"></div>
+  <div class="a" style="left:0;right:0;top:190px;text-align:center;font-family:InterH;font-size:24px;letter-spacing:.45em;color:#8A8780;opacity:.85">HANEEFBUILDS.AI</div>
+  <div class="a mono" style="left:0;right:0;top:396px;text-align:center;font-size:28px;letter-spacing:.30em;color:#6E6B64">ON DOZENS OF PEOPLE-SEARCH SITES</div>
+  <div class="a" style="left:60px;right:60px;top:462px;text-align:center;font-weight:800;font-size:128px;line-height:1.04;letter-spacing:-.055em;color:var(--ink)">YOUR ADDRESS<span style="color:#E0875F">.</span><br/>IS FOR SALE<span style="color:#E0875F">.</span></div>
+  ${listing(1,'lcp')}
+  <div class="a" style="left:600px;top:1258px;transform:rotate(6deg)">
+    <div style="background:#F4A884;border:3px solid #E0875F;border-radius:22px;padding:16px 26px;box-shadow:0 22px 40px -16px rgba(151,83,60,.5);position:relative">${corner(-10)}
+      <div style="font-size:54px;font-weight:800;letter-spacing:-.04em;line-height:1">delete it</div>
+      <div style="font-size:54px;font-weight:800;letter-spacing:-.04em;line-height:1.05">for <span style="color:#97533C">$0</span></div>
+    </div></div>
+  <div class="a" style="left:0;right:0;top:1532px;text-align:center"><span class="tag" style="background:#fff;border:2px solid #E2DFDA;color:#1A1A1E;font-size:27px;box-shadow:0 8px 20px -8px rgba(70,58,46,.25)"><span style="width:12px;height:12px;border-radius:6px;background:#F4A884"></span>free skill · Claude Code · Codex · Cursor</span></div>
+  <div class="a mono" style="left:0;right:0;top:1690px;text-align:center;font-size:22px;color:#8A8780">● recreated demo · not affiliated with k7cfo</div>`,
+};
+const id=new URLSearchParams(location.search).get('f')||'1';
+document.getElementById('root').innerHTML=`<div class="f">${F[id]()}</div>`;
+</script></body></html>

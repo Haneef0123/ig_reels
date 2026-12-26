@@ -1,0 +1,716 @@
+[
+{
+"w": "This",
+"start": 0.0,
+"end": 0.36,
+"phrase": 0
+},
+{
+"w": "new",
+"start": 0.4,
+"end": 0.58,
+"phrase": 0
+},
+{
+"w": "model",
+"start": 0.6,
+"end": 0.8,
+"phrase": 0
+},
+{
+"w": "from",
+"start": 0.9,
+"end": 1.02,
+"phrase": 0
+},
+{
+"w": "Google",
+"start": 1.02,
+"end": 1.28,
+"phrase": 0
+},
+{
+"w": "can",
+"start": 1.34,
+"end": 1.56,
+"phrase": 0
+},
+{
+"w": "predict",
+"start": 1.7,
+"end": 1.8,
+"phrase": 0
+},
+{
+"w": "the",
+"start": 1.9,
+"end": 2.06,
+"phrase": 0
+},
+{
+"w": "future.",
+"start": 2.14,
+"end": 2.3,
+"phrase": 0
+},
+{
+"w": "It's",
+"start": 2.48,
+"end": 2.78,
+"phrase": 1
+},
+{
+"w": "called",
+"start": 2.86,
+"end": 2.94,
+"phrase": 1
+},
+{
+"w": "TimesFM,",
+"start": 3.32,
+"end": 3.68,
+"phrase": 1
+},
+{
+"w": "which",
+"start": 4.0,
+"end": 4.06,
+"phrase": 1
+},
+{
+"w": "stands",
+"start": 4.28,
+"end": 4.36,
+"phrase": 1
+},
+{
+"w": "for",
+"start": 4.44,
+"end": 4.54,
+"phrase": 1
+},
+{
+"w": "Time",
+"start": 4.76,
+"end": 4.82,
+"phrase": 1
+},
+{
+"w": "Series",
+"start": 4.82,
+"end": 5.1,
+"phrase": 1
+},
+{
+"w": "Foundation",
+"start": 5.26,
+"end": 5.5,
+"phrase": 1
+},
+{
+"w": "Model.",
+"start": 5.72,
+"end": 5.98,
+"phrase": 1
+},
+{
+"w": "And",
+"start": 6.18,
+"end": 6.4,
+"phrase": 2
+},
+{
+"w": "here's",
+"start": 6.4,
+"end": 6.72,
+"phrase": 2
+},
+{
+"w": "how",
+"start": 6.72,
+"end": 6.84,
+"phrase": 2
+},
+{
+"w": "it",
+"start": 6.86,
+"end": 6.96,
+"phrase": 2
+},
+{
+"w": "works.",
+"start": 6.96,
+"end": 7.18,
+"phrase": 2
+},
+{
+"w": "You",
+"start": 7.44,
+"end": 7.82,
+"phrase": 3
+},
+{
+"w": "know",
+"start": 7.88,
+"end": 7.96,
+"phrase": 3
+},
+{
+"w": "how",
+"start": 7.98,
+"end": 8.14,
+"phrase": 3
+},
+{
+"w": "ChatGPT",
+"start": 8.22,
+"end": 8.96,
+"phrase": 3
+},
+{
+"w": "reads",
+"start": 8.96,
+"end": 9.3,
+"phrase": 3
+},
+{
+"w": "a",
+"start": 9.3,
+"end": 9.36,
+"phrase": 3
+},
+{
+"w": "sentence",
+"start": 9.46,
+"end": 9.74,
+"phrase": 3
+},
+{
+"w": "and",
+"start": 9.86,
+"end": 10.06,
+"phrase": 3
+},
+{
+"w": "guesses",
+"start": 10.18,
+"end": 10.34,
+"phrase": 3
+},
+{
+"w": "the",
+"start": 10.34,
+"end": 10.46,
+"phrase": 3
+},
+{
+"w": "next",
+"start": 10.58,
+"end": 10.64,
+"phrase": 3
+},
+{
+"w": "word?",
+"start": 10.7,
+"end": 10.94,
+"phrase": 3
+},
+{
+"w": "TimesFM",
+"start": 11.32,
+"end": 11.92,
+"phrase": 4
+},
+{
+"w": "does",
+"start": 11.98,
+"end": 12.16,
+"phrase": 4
+},
+{
+"w": "the",
+"start": 12.28,
+"end": 12.36,
+"phrase": 4
+},
+{
+"w": "same",
+"start": 12.54,
+"end": 12.6,
+"phrase": 4
+},
+{
+"w": "thing,",
+"start": 12.66,
+"end": 12.88,
+"phrase": 4
+},
+{
+"w": "but",
+"start": 13.1,
+"end": 13.14,
+"phrase": 4
+},
+{
+"w": "with",
+"start": 13.14,
+"end": 13.34,
+"phrase": 4
+},
+{
+"w": "numbers.",
+"start": 13.34,
+"end": 13.6,
+"phrase": 4
+},
+{
+"w": "So",
+"start": 13.7,
+"end": 14.18,
+"phrase": 5
+},
+{
+"w": "it",
+"start": 14.2,
+"end": 14.3,
+"phrase": 5
+},
+{
+"w": "reads",
+"start": 14.32,
+"end": 14.6,
+"phrase": 5
+},
+{
+"w": "your",
+"start": 14.62,
+"end": 14.72,
+"phrase": 5
+},
+{
+"w": "past",
+"start": 14.92,
+"end": 14.98,
+"phrase": 5
+},
+{
+"w": "data",
+"start": 15.06,
+"end": 15.3,
+"phrase": 5
+},
+{
+"w": "as",
+"start": 15.46,
+"end": 15.56,
+"phrase": 5
+},
+{
+"w": "small",
+"start": 15.86,
+"end": 15.92,
+"phrase": 5
+},
+{
+"w": "chunks,",
+"start": 16.0,
+"end": 16.28,
+"phrase": 5
+},
+{
+"w": "and",
+"start": 16.48,
+"end": 16.72,
+"phrase": 5
+},
+{
+"w": "predicts",
+"start": 16.78,
+"end": 17.0,
+"phrase": 5
+},
+{
+"w": "the",
+"start": 17.04,
+"end": 17.22,
+"phrase": 5
+},
+{
+"w": "chunks",
+"start": 17.36,
+"end": 17.42,
+"phrase": 5
+},
+{
+"w": "that",
+"start": 17.5,
+"end": 17.66,
+"phrase": 5
+},
+{
+"w": "come",
+"start": 17.66,
+"end": 17.8,
+"phrase": 5
+},
+{
+"w": "next.",
+"start": 17.82,
+"end": 18.08,
+"phrase": 5
+},
+{
+"w": "Google",
+"start": 18.34,
+"end": 18.66,
+"phrase": 6
+},
+{
+"w": "trained",
+"start": 18.76,
+"end": 19.02,
+"phrase": 6
+},
+{
+"w": "it",
+"start": 19.04,
+"end": 19.12,
+"phrase": 6
+},
+{
+"w": "on",
+"start": 19.26,
+"end": 19.3,
+"phrase": 6
+},
+{
+"w": "billions",
+"start": 19.54,
+"end": 19.82,
+"phrase": 6
+},
+{
+"w": "of",
+"start": 19.82,
+"end": 20.0,
+"phrase": 6
+},
+{
+"w": "real-world",
+"start": 20.0,
+"end": 20.52,
+"phrase": 6
+},
+{
+"w": "data",
+"start": 20.52,
+"end": 20.68,
+"phrase": 6
+},
+{
+"w": "points.",
+"start": 20.68,
+"end": 20.94,
+"phrase": 6
+},
+{
+"w": "So",
+"start": 21.26,
+"end": 21.48,
+"phrase": 7
+},
+{
+"w": "it",
+"start": 21.48,
+"end": 21.6,
+"phrase": 7
+},
+{
+"w": "already",
+"start": 21.6,
+"end": 21.92,
+"phrase": 7
+},
+{
+"w": "understands",
+"start": 22.36,
+"end": 22.36,
+"phrase": 7
+},
+{
+"w": "trends,",
+"start": 22.5,
+"end": 22.8,
+"phrase": 7
+},
+{
+"w": "weekly",
+"start": 23.22,
+"end": 23.32,
+"phrase": 7
+},
+{
+"w": "cycles,",
+"start": 23.56,
+"end": 23.82,
+"phrase": 7
+},
+{
+"w": "and",
+"start": 23.92,
+"end": 24.16,
+"phrase": 7
+},
+{
+"w": "seasonal",
+"start": 24.16,
+"end": 24.58,
+"phrase": 7
+},
+{
+"w": "spikes.",
+"start": 24.58,
+"end": 24.92,
+"phrase": 7
+},
+{
+"w": "That's",
+"start": 25.0,
+"end": 25.46,
+"phrase": 8
+},
+{
+"w": "why",
+"start": 25.48,
+"end": 25.56,
+"phrase": 8
+},
+{
+"w": "you",
+"start": 25.56,
+"end": 25.68,
+"phrase": 8
+},
+{
+"w": "can",
+"start": 25.68,
+"end": 25.8,
+"phrase": 8
+},
+{
+"w": "forecast",
+"start": 25.96,
+"end": 26.2,
+"phrase": 8
+},
+{
+"w": "sales,",
+"start": 26.36,
+"end": 26.58,
+"phrase": 8
+},
+{
+"w": "plan",
+"start": 27.02,
+"end": 27.06,
+"phrase": 8
+},
+{
+"w": "inventory,",
+"start": 27.2,
+"end": 27.5,
+"phrase": 8
+},
+{
+"w": "predict",
+"start": 27.82,
+"end": 27.98,
+"phrase": 8
+},
+{
+"w": "traffic,",
+"start": 28.08,
+"end": 28.36,
+"phrase": 8
+},
+{
+"w": "or",
+"start": 28.64,
+"end": 28.74,
+"phrase": 8
+},
+{
+"w": "even",
+"start": 28.74,
+"end": 28.94,
+"phrase": 8
+},
+{
+"w": "electricity",
+"start": 29.26,
+"end": 29.4,
+"phrase": 8
+},
+{
+"w": "demand.",
+"start": 29.56,
+"end": 29.84,
+"phrase": 8
+},
+{
+"w": "And",
+"start": 29.84,
+"end": 30.26,
+"phrase": 9
+},
+{
+"w": "it",
+"start": 30.26,
+"end": 30.36,
+"phrase": 9
+},
+{
+"w": "works",
+"start": 30.36,
+"end": 30.52,
+"phrase": 9
+},
+{
+"w": "right",
+"start": 30.52,
+"end": 30.88,
+"phrase": 9
+},
+{
+"w": "inside",
+"start": 30.88,
+"end": 31.16,
+"phrase": 9
+},
+{
+"w": "BigQuery,",
+"start": 31.16,
+"end": 31.66,
+"phrase": 9
+},
+{
+"w": "and",
+"start": 31.92,
+"end": 31.96,
+"phrase": 9
+},
+{
+"w": "in",
+"start": 31.96,
+"end": 32.1,
+"phrase": 9
+},
+{
+"w": "Sheets",
+"start": 32.1,
+"end": 32.44,
+"phrase": 9
+},
+{
+"w": "through",
+"start": 32.44,
+"end": 32.62,
+"phrase": 9
+},
+{
+"w": "BigQuery.",
+"start": 32.62,
+"end": 33.08,
+"phrase": 9
+},
+{
+"w": "Comment",
+"start": 33.34,
+"end": 33.56,
+"phrase": 10
+},
+{
+"w": "future,",
+"start": 33.56,
+"end": 33.9,
+"phrase": 10
+},
+{
+"w": "and",
+"start": 33.9,
+"end": 34.2,
+"phrase": 10
+},
+{
+"w": "I'll",
+"start": 34.2,
+"end": 34.38,
+"phrase": 10
+},
+{
+"w": "send",
+"start": 34.38,
+"end": 34.52,
+"phrase": 10
+},
+{
+"w": "you",
+"start": 34.52,
+"end": 34.66,
+"phrase": 10
+},
+{
+"w": "the",
+"start": 34.66,
+"end": 34.8,
+"phrase": 10
+},
+{
+"w": "repo.",
+"start": 34.8,
+"end": 35.12,
+"phrase": 10
+},
+{
+"w": "Follow",
+"start": 35.28,
+"end": 35.52,
+"phrase": 10
+},
+{
+"w": "for",
+"start": 35.52,
+"end": 35.78,
+"phrase": 10
+},
+{
+"w": "more",
+"start": 35.78,
+"end": 35.96,
+"phrase": 10
+},
+{
+"w": "AI",
+"start": 35.96,
+"end": 36.28,
+"phrase": 10
+},
+{
+"w": "tools",
+"start": 36.28,
+"end": 36.54,
+"phrase": 10
+},
+{
+"w": "like",
+"start": 36.54,
+"end": 36.78,
+"phrase": 10
+},
+{
+"w": "this.",
+"start": 36.78,
+"end": 37.02,
+"phrase": 10
+}
+]

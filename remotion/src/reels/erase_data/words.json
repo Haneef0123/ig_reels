@@ -1,0 +1,1268 @@
+[
+{
+"w": "You",
+"start": 0.0,
+"end": 0.16,
+"phrase": 0
+},
+{
+"w": "can",
+"start": 0.16,
+"end": 0.28,
+"phrase": 0
+},
+{
+"w": "now",
+"start": 0.28,
+"end": 0.42,
+"phrase": 0
+},
+{
+"w": "use",
+"start": 0.42,
+"end": 0.62,
+"phrase": 0
+},
+{
+"w": "Claude",
+"start": 0.62,
+"end": 0.86,
+"phrase": 0
+},
+{
+"w": "Code",
+"start": 0.86,
+"end": 1.1,
+"phrase": 0
+},
+{
+"w": "to",
+"start": 1.1,
+"end": 1.3,
+"phrase": 0
+},
+{
+"w": "delete",
+"start": 1.3,
+"end": 1.54,
+"phrase": 0
+},
+{
+"w": "all",
+"start": 1.54,
+"end": 1.82,
+"phrase": 0
+},
+{
+"w": "your",
+"start": 1.82,
+"end": 1.98,
+"phrase": 0
+},
+{
+"w": "personal",
+"start": 1.98,
+"end": 2.3,
+"phrase": 0
+},
+{
+"w": "information",
+"start": 2.3,
+"end": 2.72,
+"phrase": 0
+},
+{
+"w": "from",
+"start": 2.72,
+"end": 3.0,
+"phrase": 0
+},
+{
+"w": "the",
+"start": 3.0,
+"end": 3.14,
+"phrase": 0
+},
+{
+"w": "internet,",
+"start": 3.14,
+"end": 3.38,
+"phrase": 0
+},
+{
+"w": "and",
+"start": 3.58,
+"end": 3.76,
+"phrase": 0
+},
+{
+"w": "this",
+"start": 3.76,
+"end": 3.86,
+"phrase": 0
+},
+{
+"w": "is",
+"start": 3.86,
+"end": 4.02,
+"phrase": 0
+},
+{
+"w": "completely",
+"start": 4.02,
+"end": 4.38,
+"phrase": 0
+},
+{
+"w": "free.",
+"start": 4.38,
+"end": 4.76,
+"phrase": 0
+},
+{
+"w": "Right",
+"start": 5.02,
+"end": 5.16,
+"phrase": 1
+},
+{
+"w": "now,",
+"start": 5.16,
+"end": 5.4,
+"phrase": 1
+},
+{
+"w": "your",
+"start": 5.58,
+"end": 5.66,
+"phrase": 1
+},
+{
+"w": "name,",
+"start": 5.66,
+"end": 5.92,
+"phrase": 1
+},
+{
+"w": "home",
+"start": 6.14,
+"end": 6.28,
+"phrase": 1
+},
+{
+"w": "address,",
+"start": 6.28,
+"end": 6.64,
+"phrase": 1
+},
+{
+"w": "phone",
+"start": 6.86,
+"end": 6.96,
+"phrase": 1
+},
+{
+"w": "number,",
+"start": 6.96,
+"end": 7.2,
+"phrase": 1
+},
+{
+"w": "and",
+"start": 7.38,
+"end": 7.46,
+"phrase": 1
+},
+{
+"w": "even",
+"start": 7.46,
+"end": 7.64,
+"phrase": 1
+},
+{
+"w": "your",
+"start": 7.64,
+"end": 7.8,
+"phrase": 1
+},
+{
+"w": "family",
+"start": 7.8,
+"end": 8.08,
+"phrase": 1
+},
+{
+"w": "details",
+"start": 8.08,
+"end": 8.48,
+"phrase": 1
+},
+{
+"w": "are",
+"start": 8.48,
+"end": 8.72,
+"phrase": 1
+},
+{
+"w": "listed",
+"start": 8.72,
+"end": 8.94,
+"phrase": 1
+},
+{
+"w": "on",
+"start": 8.94,
+"end": 9.18,
+"phrase": 1
+},
+{
+"w": "dozens",
+"start": 9.18,
+"end": 9.5,
+"phrase": 1
+},
+{
+"w": "of",
+"start": 9.5,
+"end": 9.82,
+"phrase": 1
+},
+{
+"w": "websites",
+"start": 9.82,
+"end": 10.14,
+"phrase": 1
+},
+{
+"w": "all",
+"start": 10.14,
+"end": 10.46,
+"phrase": 1
+},
+{
+"w": "over",
+"start": 10.46,
+"end": 10.64,
+"phrase": 1
+},
+{
+"w": "the",
+"start": 10.64,
+"end": 10.76,
+"phrase": 1
+},
+{
+"w": "internet,",
+"start": 10.76,
+"end": 11.0,
+"phrase": 1
+},
+{
+"w": "and",
+"start": 11.24,
+"end": 11.38,
+"phrase": 1
+},
+{
+"w": "anyone",
+"start": 11.38,
+"end": 11.7,
+"phrase": 1
+},
+{
+"w": "can",
+"start": 11.7,
+"end": 11.92,
+"phrase": 1
+},
+{
+"w": "look",
+"start": 11.92,
+"end": 12.06,
+"phrase": 1
+},
+{
+"w": "them",
+"start": 12.06,
+"end": 12.2,
+"phrase": 1
+},
+{
+"w": "up",
+"start": 12.2,
+"end": 12.32,
+"phrase": 1
+},
+{
+"w": "within",
+"start": 12.32,
+"end": 12.54,
+"phrase": 1
+},
+{
+"w": "a",
+"start": 12.54,
+"end": 12.66,
+"phrase": 1
+},
+{
+"w": "few",
+"start": 12.66,
+"end": 12.84,
+"phrase": 1
+},
+{
+"w": "seconds.",
+"start": 12.84,
+"end": 13.24,
+"phrase": 1
+},
+{
+"w": "But",
+"start": 13.42,
+"end": 13.58,
+"phrase": 2
+},
+{
+"w": "to",
+"start": 13.58,
+"end": 13.72,
+"phrase": 2
+},
+{
+"w": "erase",
+"start": 13.72,
+"end": 13.96,
+"phrase": 2
+},
+{
+"w": "it",
+"start": 13.96,
+"end": 14.1,
+"phrase": 2
+},
+{
+"w": "all,",
+"start": 14.1,
+"end": 14.24,
+"phrase": 2
+},
+{
+"w": "just",
+"start": 14.4,
+"end": 14.52,
+"phrase": 2
+},
+{
+"w": "install",
+"start": 14.52,
+"end": 14.88,
+"phrase": 2
+},
+{
+"w": "this",
+"start": 14.88,
+"end": 15.06,
+"phrase": 2
+},
+{
+"w": "free",
+"start": 15.06,
+"end": 15.32,
+"phrase": 2
+},
+{
+"w": "skill",
+"start": 15.32,
+"end": 15.58,
+"phrase": 2
+},
+{
+"w": "into",
+"start": 15.58,
+"end": 15.8,
+"phrase": 2
+},
+{
+"w": "your",
+"start": 15.8,
+"end": 15.94,
+"phrase": 2
+},
+{
+"w": "Claude",
+"start": 15.94,
+"end": 16.14,
+"phrase": 2
+},
+{
+"w": "Code,",
+"start": 16.14,
+"end": 16.4,
+"phrase": 2
+},
+{
+"w": "give",
+"start": 16.58,
+"end": 16.74,
+"phrase": 2
+},
+{
+"w": "it",
+"start": 16.74,
+"end": 16.82,
+"phrase": 2
+},
+{
+"w": "your",
+"start": 16.82,
+"end": 16.94,
+"phrase": 2
+},
+{
+"w": "name,",
+"start": 16.94,
+"end": 17.14,
+"phrase": 2
+},
+{
+"w": "and",
+"start": 17.28,
+"end": 17.38,
+"phrase": 2
+},
+{
+"w": "have",
+"start": 17.38,
+"end": 17.52,
+"phrase": 2
+},
+{
+"w": "it",
+"start": 17.52,
+"end": 17.66,
+"phrase": 2
+},
+{
+"w": "answer",
+"start": 17.66,
+"end": 17.88,
+"phrase": 2
+},
+{
+"w": "a",
+"start": 17.88,
+"end": 18.04,
+"phrase": 2
+},
+{
+"w": "couple",
+"start": 18.04,
+"end": 18.22,
+"phrase": 2
+},
+{
+"w": "quick",
+"start": 18.22,
+"end": 18.44,
+"phrase": 2
+},
+{
+"w": "questions",
+"start": 18.44,
+"end": 18.78,
+"phrase": 2
+},
+{
+"w": "so",
+"start": 18.78,
+"end": 19.0,
+"phrase": 2
+},
+{
+"w": "it",
+"start": 19.0,
+"end": 19.1,
+"phrase": 2
+},
+{
+"w": "knows",
+"start": 19.1,
+"end": 19.24,
+"phrase": 2
+},
+{
+"w": "exactly",
+"start": 19.24,
+"end": 19.7,
+"phrase": 2
+},
+{
+"w": "what",
+"start": 19.7,
+"end": 20.0,
+"phrase": 2
+},
+{
+"w": "to",
+"start": 20.0,
+"end": 20.16,
+"phrase": 2
+},
+{
+"w": "look",
+"start": 20.16,
+"end": 20.3,
+"phrase": 2
+},
+{
+"w": "for.",
+"start": 20.3,
+"end": 20.5,
+"phrase": 2
+},
+{
+"w": "Then,",
+"start": 20.72,
+"end": 21.02,
+"phrase": 3
+},
+{
+"w": "it'll",
+"start": 21.14,
+"end": 21.32,
+"phrase": 3
+},
+{
+"w": "find",
+"start": 21.32,
+"end": 21.46,
+"phrase": 3
+},
+{
+"w": "every",
+"start": 21.46,
+"end": 21.82,
+"phrase": 3
+},
+{
+"w": "data",
+"start": 21.82,
+"end": 22.06,
+"phrase": 3
+},
+{
+"w": "broker",
+"start": 22.06,
+"end": 22.3,
+"phrase": 3
+},
+{
+"w": "and",
+"start": 22.3,
+"end": 22.62,
+"phrase": 3
+},
+{
+"w": "people-search",
+"start": 22.62,
+"end": 23.1,
+"phrase": 3
+},
+{
+"w": "site",
+"start": 23.1,
+"end": 23.38,
+"phrase": 3
+},
+{
+"w": "that",
+"start": 23.38,
+"end": 23.56,
+"phrase": 3
+},
+{
+"w": "lists",
+"start": 23.56,
+"end": 23.72,
+"phrase": 3
+},
+{
+"w": "you.",
+"start": 23.72,
+"end": 23.96,
+"phrase": 3
+},
+{
+"w": "It'll",
+"start": 24.14,
+"end": 24.34,
+"phrase": 4
+},
+{
+"w": "open",
+"start": 24.34,
+"end": 24.56,
+"phrase": 4
+},
+{
+"w": "their",
+"start": 24.56,
+"end": 24.72,
+"phrase": 4
+},
+{
+"w": "removal",
+"start": 24.72,
+"end": 24.96,
+"phrase": 4
+},
+{
+"w": "forms,",
+"start": 24.96,
+"end": 25.34,
+"phrase": 4
+},
+{
+"w": "and",
+"start": 25.48,
+"end": 25.56,
+"phrase": 4
+},
+{
+"w": "it'll",
+"start": 25.56,
+"end": 25.76,
+"phrase": 4
+},
+{
+"w": "file",
+"start": 25.76,
+"end": 25.94,
+"phrase": 4
+},
+{
+"w": "the",
+"start": 25.94,
+"end": 26.1,
+"phrase": 4
+},
+{
+"w": "request",
+"start": 26.1,
+"end": 26.36,
+"phrase": 4
+},
+{
+"w": "for",
+"start": 26.36,
+"end": 26.58,
+"phrase": 4
+},
+{
+"w": "you",
+"start": 26.58,
+"end": 26.72,
+"phrase": 4
+},
+{
+"w": "one",
+"start": 26.72,
+"end": 26.92,
+"phrase": 4
+},
+{
+"w": "by",
+"start": 26.92,
+"end": 27.08,
+"phrase": 4
+},
+{
+"w": "one.",
+"start": 27.08,
+"end": 27.36,
+"phrase": 4
+},
+{
+"w": "Plus,",
+"start": 27.36,
+"end": 27.74,
+"phrase": 5
+},
+{
+"w": "it",
+"start": 27.92,
+"end": 28.0,
+"phrase": 5
+},
+{
+"w": "even",
+"start": 28.0,
+"end": 28.18,
+"phrase": 5
+},
+{
+"w": "writes",
+"start": 28.18,
+"end": 28.4,
+"phrase": 5
+},
+{
+"w": "legal",
+"start": 28.4,
+"end": 28.72,
+"phrase": 5
+},
+{
+"w": "deletion",
+"start": 28.72,
+"end": 29.04,
+"phrase": 5
+},
+{
+"w": "requests",
+"start": 29.04,
+"end": 29.48,
+"phrase": 5
+},
+{
+"w": "under",
+"start": 29.48,
+"end": 29.74,
+"phrase": 5
+},
+{
+"w": "your",
+"start": 29.74,
+"end": 29.9,
+"phrase": 5
+},
+{
+"w": "country's",
+"start": 29.9,
+"end": 30.3,
+"phrase": 5
+},
+{
+"w": "privacy",
+"start": 30.3,
+"end": 30.56,
+"phrase": 5
+},
+{
+"w": "laws",
+"start": 30.56,
+"end": 30.9,
+"phrase": 5
+},
+{
+"w": "and",
+"start": 31.12,
+"end": 31.2,
+"phrase": 5
+},
+{
+"w": "tracks",
+"start": 31.2,
+"end": 31.46,
+"phrase": 5
+},
+{
+"w": "the",
+"start": 31.46,
+"end": 31.68,
+"phrase": 5
+},
+{
+"w": "deadline",
+"start": 31.68,
+"end": 31.98,
+"phrase": 5
+},
+{
+"w": "every",
+"start": 31.98,
+"end": 32.3,
+"phrase": 5
+},
+{
+"w": "company",
+"start": 32.3,
+"end": 32.6,
+"phrase": 5
+},
+{
+"w": "has",
+"start": 32.6,
+"end": 32.86,
+"phrase": 5
+},
+{
+"w": "to",
+"start": 32.86,
+"end": 33.02,
+"phrase": 5
+},
+{
+"w": "reply.",
+"start": 33.02,
+"end": 33.36,
+"phrase": 5
+},
+{
+"w": "Once",
+"start": 33.6,
+"end": 33.8,
+"phrase": 6
+},
+{
+"w": "the",
+"start": 33.8,
+"end": 34.0,
+"phrase": 6
+},
+{
+"w": "deadline",
+"start": 34.0,
+"end": 34.3,
+"phrase": 6
+},
+{
+"w": "passes,",
+"start": 34.3,
+"end": 34.72,
+"phrase": 6
+},
+{
+"w": "it",
+"start": 35.02,
+"end": 35.12,
+"phrase": 6
+},
+{
+"w": "goes",
+"start": 35.12,
+"end": 35.28,
+"phrase": 6
+},
+{
+"w": "back",
+"start": 35.28,
+"end": 35.52,
+"phrase": 6
+},
+{
+"w": "to",
+"start": 35.52,
+"end": 35.68,
+"phrase": 6
+},
+{
+"w": "check",
+"start": 35.68,
+"end": 35.84,
+"phrase": 6
+},
+{
+"w": "that",
+"start": 35.84,
+"end": 36.02,
+"phrase": 6
+},
+{
+"w": "your",
+"start": 36.02,
+"end": 36.14,
+"phrase": 6
+},
+{
+"w": "listing",
+"start": 36.14,
+"end": 36.44,
+"phrase": 6
+},
+{
+"w": "has",
+"start": 36.44,
+"end": 36.68,
+"phrase": 6
+},
+{
+"w": "really",
+"start": 36.68,
+"end": 36.98,
+"phrase": 6
+},
+{
+"w": "gone",
+"start": 36.98,
+"end": 37.28,
+"phrase": 6
+},
+{
+"w": "for",
+"start": 37.28,
+"end": 37.5,
+"phrase": 6
+},
+{
+"w": "good,",
+"start": 37.5,
+"end": 37.74,
+"phrase": 6
+},
+{
+"w": "and",
+"start": 37.92,
+"end": 38.04,
+"phrase": 6
+},
+{
+"w": "if",
+"start": 38.04,
+"end": 38.14,
+"phrase": 6
+},
+{
+"w": "a",
+"start": 38.14,
+"end": 38.28,
+"phrase": 6
+},
+{
+"w": "company",
+"start": 38.28,
+"end": 38.5,
+"phrase": 6
+},
+{
+"w": "ignores",
+"start": 38.5,
+"end": 38.88,
+"phrase": 6
+},
+{
+"w": "you,",
+"start": 38.88,
+"end": 39.2,
+"phrase": 6
+},
+{
+"w": "it",
+"start": 39.4,
+"end": 39.48,
+"phrase": 6
+},
+{
+"w": "can",
+"start": 39.48,
+"end": 39.6,
+"phrase": 6
+},
+{
+"w": "draft",
+"start": 39.6,
+"end": 39.86,
+"phrase": 6
+},
+{
+"w": "a",
+"start": 39.86,
+"end": 40.02,
+"phrase": 6
+},
+{
+"w": "complaint",
+"start": 40.02,
+"end": 40.34,
+"phrase": 6
+},
+{
+"w": "to",
+"start": 40.34,
+"end": 40.56,
+"phrase": 6
+},
+{
+"w": "the",
+"start": 40.56,
+"end": 40.68,
+"phrase": 6
+},
+{
+"w": "regulator,",
+"start": 40.68,
+"end": 41.04,
+"phrase": 6
+},
+{
+"w": "and",
+"start": 41.36,
+"end": 41.46,
+"phrase": 7
+},
+{
+"w": "it",
+"start": 41.46,
+"end": 41.56,
+"phrase": 7
+},
+{
+"w": "checks",
+"start": 41.56,
+"end": 41.76,
+"phrase": 7
+},
+{
+"w": "back",
+"start": 41.76,
+"end": 42.02,
+"phrase": 7
+},
+{
+"w": "every",
+"start": 42.02,
+"end": 42.38,
+"phrase": 7
+},
+{
+"w": "week",
+"start": 42.38,
+"end": 42.68,
+"phrase": 7
+},
+{
+"w": "in",
+"start": 42.68,
+"end": 42.88,
+"phrase": 7
+},
+{
+"w": "case",
+"start": 42.88,
+"end": 43.04,
+"phrase": 7
+},
+{
+"w": "these",
+"start": 43.04,
+"end": 43.28,
+"phrase": 7
+},
+{
+"w": "sites",
+"start": 43.28,
+"end": 43.52,
+"phrase": 7
+},
+{
+"w": "keep",
+"start": 43.52,
+"end": 43.82,
+"phrase": 7
+},
+{
+"w": "re-adding",
+"start": 43.82,
+"end": 44.32,
+"phrase": 7
+},
+{
+"w": "you",
+"start": 44.32,
+"end": 44.56,
+"phrase": 7
+},
+{
+"w": "back,",
+"start": 44.56,
+"end": 44.84,
+"phrase": 7
+},
+{
+"w": "and",
+"start": 45.04,
+"end": 45.12,
+"phrase": 8
+},
+{
+"w": "it",
+"start": 45.12,
+"end": 45.22,
+"phrase": 8
+},
+{
+"w": "also",
+"start": 45.22,
+"end": 45.46,
+"phrase": 8
+},
+{
+"w": "tracks",
+"start": 45.46,
+"end": 45.8,
+"phrase": 8
+},
+{
+"w": "all",
+"start": 45.8,
+"end": 46.1,
+"phrase": 8
+},
+{
+"w": "the",
+"start": 46.1,
+"end": 46.24,
+"phrase": 8
+},
+{
+"w": "progress",
+"start": 46.24,
+"end": 46.56,
+"phrase": 8
+},
+{
+"w": "on",
+"start": 46.56,
+"end": 46.82,
+"phrase": 8
+},
+{
+"w": "a",
+"start": 46.82,
+"end": 46.96,
+"phrase": 8
+},
+{
+"w": "dashboard.",
+"start": 46.96,
+"end": 47.32,
+"phrase": 8
+},
+{
+"w": "So",
+"start": 47.9,
+"end": 48.08,
+"phrase": 9
+},
+{
+"w": "if",
+"start": 48.1,
+"end": 48.22,
+"phrase": 9
+},
+{
+"w": "you",
+"start": 48.22,
+"end": 48.36,
+"phrase": 9
+},
+{
+"w": "want",
+"start": 48.36,
+"end": 48.5,
+"phrase": 9
+},
+{
+"w": "to",
+"start": 48.5,
+"end": 48.6,
+"phrase": 9
+},
+{
+"w": "try",
+"start": 48.6,
+"end": 48.8,
+"phrase": 9
+},
+{
+"w": "this",
+"start": 48.8,
+"end": 48.96,
+"phrase": 9
+},
+{
+"w": "for",
+"start": 48.96,
+"end": 49.14,
+"phrase": 9
+},
+{
+"w": "yourselves,",
+"start": 49.14,
+"end": 49.56,
+"phrase": 9
+},
+{
+"w": "just",
+"start": 49.96,
+"end": 50.06,
+"phrase": 9
+},
+{
+"w": "comment",
+"start": 50.06,
+"end": 50.36,
+"phrase": 9
+},
+{
+"w": "Erase",
+"start": 50.36,
+"end": 50.84,
+"phrase": 9
+},
+{
+"w": "down",
+"start": 50.84,
+"end": 51.04,
+"phrase": 9
+},
+{
+"w": "below,",
+"start": 51.04,
+"end": 51.4,
+"phrase": 9
+},
+{
+"w": "and",
+"start": 51.64,
+"end": 51.72,
+"phrase": 9
+},
+{
+"w": "I'll",
+"start": 51.72,
+"end": 51.9,
+"phrase": 9
+},
+{
+"w": "send",
+"start": 51.9,
+"end": 52.06,
+"phrase": 9
+},
+{
+"w": "you",
+"start": 52.06,
+"end": 52.22,
+"phrase": 9
+},
+{
+"w": "the",
+"start": 52.22,
+"end": 52.34,
+"phrase": 9
+},
+{
+"w": "link",
+"start": 52.34,
+"end": 52.48,
+"phrase": 9
+},
+{
+"w": "directly.",
+"start": 52.48,
+"end": 52.84,
+"phrase": 9
+}
+]

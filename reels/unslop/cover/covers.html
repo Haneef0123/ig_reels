@@ -1,0 +1,152 @@
+<!doctype html>
+<!-- unslop cover: ?c=A|B|C · 1080×1920, safe band y 285–1635 (the 4:5 grid crop) -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Jakarta;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/PlusJakartaSans.ttf");font-weight:200 800}
+@font-face{font-family:GMono;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/GeistMonoVar.ttf")}
+@font-face{font-family:InterH;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/InterTight-400.ttf")}
+:root{--ink:#1A1A1E;--sub:#6E6B64;--lead:#8A8780;--pk:#F4A884;--pkl:#E0875F;--pki:#C8693F;--pkd:#97533C;--gr:#3FB950;--cream:#F5EFEA}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#000}
+.f{position:absolute;inset:0;overflow:hidden;font-family:Jakarta,sans-serif;color:var(--ink)}
+.a{position:absolute}
+.mono{font-family:GMono,monospace}
+.paper{background:linear-gradient(176deg,#E9E7E3,#D9D6D0)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(var(--gl) 1px,transparent 1px),linear-gradient(90deg,var(--gl) 1px,transparent 1px);background-size:64px 64px}
+.glow{position:absolute;left:-200px;top:380px;width:1480px;height:1200px;background:radial-gradient(closest-side,rgba(240,190,160,.42),rgba(240,190,160,0))}
+.grain{position:absolute;inset:0;opacity:.22;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .47  0 0 0 0 .44  0 0 0 .4 0'/></filter><rect width='260' height='260' filter='url(%23n)'/></svg>")}
+.chip{background:var(--pk);border-radius:.16em;padding:.02em .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.pill{display:inline-flex;align-items:center;gap:14px;background:#fff;border-radius:50px;padding:14px 28px;font-family:GMono;font-size:27px;box-shadow:0 12px 26px -10px rgba(70,58,46,.3)}
+.tag{display:inline-flex;align-items:center;gap:10px;border-radius:30px;padding:12px 24px;font-family:GMono;font-size:26px}
+.redline{position:absolute;background:#F4A884;color:#1A1A1E;font-family:GMono;font-size:24px;padding:8px 16px;border-radius:12px;box-shadow:0 16px 32px -12px rgba(20,0,40,.45);white-space:nowrap;display:inline-flex;align-items:center;gap:10px}
+.redline b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:14px;background:#fff;font-size:18px}
+
+/* light slop screen, compact */
+.dash{width:1000px;background:linear-gradient(150deg,#FBF7FF,#F1EAFF 55%,#E9E2FF);border:1px solid #E9D5FF;border-radius:22px;overflow:hidden;position:relative;box-shadow:0 40px 90px -34px rgba(76,29,149,.55)}
+.dash .top{height:50px;display:flex;align-items:center;gap:8px;padding:0 18px;background:rgba(255,255,255,.82);border-bottom:1px solid #E9D5FF}
+.dash .dot3 i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px}
+.dash .url{flex:1;margin:0 12px;height:26px;border-radius:8px;background:#F6F0FF;border:1px solid #E9D5FF;display:flex;align-items:center;gap:7px;padding:0 10px;font-family:GMono;font-size:12px;color:#7C3AED}
+.dash .body{display:flex;height:660px}
+.dash .side{width:224px;flex:none;background:linear-gradient(180deg,rgba(255,255,255,.9),rgba(255,255,255,.6));border-right:1px solid #E9D5FF;padding:16px 13px;display:flex;flex-direction:column}
+.dash .brand{display:flex;align-items:center;gap:8px}
+.dash .mark{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,#A78BFA,#6D28D9);display:grid;place-items:center;color:#fff;font-size:13px;box-shadow:0 6px 16px -4px rgba(124,58,237,.7)}
+.dash .pro{font-family:GMono;font-size:8px;padding:2px 6px;border-radius:999px;background:linear-gradient(90deg,#8B5CF6,#6366F1);color:#fff}
+.dash .search{margin-top:10px;height:32px;border-radius:10px;background:#fff;border:1px solid #E9D5FF;display:flex;align-items:center;gap:6px;padding:0 9px;font-size:11px;color:#7C3AED;box-shadow:3px 3px 14px rgba(146,111,255,.22),-3px 3px 14px rgba(108,137,255,.22),-3px -3px 14px rgba(107,174,255,.22),3px -3px 14px rgba(255,193,74,.22)}
+.dash .k{font-family:GMono;font-size:8px;letter-spacing:.18em;color:#A78BFA;margin:12px 0 5px 4px}
+.dash .nav{display:flex;align-items:center;gap:8px;height:29px;padding:0 9px;border-radius:8px;font-size:12px;color:#5B21B6;margin-bottom:2px}
+.dash .nav.on{background:linear-gradient(90deg,#7C3AED,#6366F1);color:#fff;box-shadow:0 8px 18px -8px rgba(124,58,237,.85)}
+.dash .badge{margin-left:auto;font-family:GMono;font-size:8px;padding:1px 6px;border-radius:999px;background:#EC4899;color:#fff}
+.dash .badge2{margin-left:auto;font-family:GMono;font-size:8px;padding:1px 6px;border-radius:999px;background:#F3E8FF;border:1px solid #E9D5FF;color:#7C3AED}
+.dash .up{margin-top:auto;padding:9px 10px;border-radius:10px;background:linear-gradient(135deg,#7C3AED,#EC4899);box-shadow:0 10px 22px -10px rgba(124,58,237,.9)}
+.dash .main{flex:1;padding:16px 20px;position:relative;overflow:hidden}
+.dash .h1{margin-top:4px;font-size:34px;font-weight:800;letter-spacing:-.03em;line-height:1.06;background:linear-gradient(90deg,#6D28D9,#A855F7 45%,#6366F1);-webkit-background-clip:text;background-clip:text;color:transparent}
+.dash .kpi{border:1px solid #E9D5FF;border-radius:13px;background:linear-gradient(180deg,#fff,#F8F3FF);padding:10px 12px;box-shadow:0 12px 28px -18px rgba(124,58,237,.6)}
+.dash .bars{display:flex;align-items:flex-end;gap:10px;height:120px;margin-top:6px}
+.dash .bars i{flex:1;border-radius:6px 6px 2px 2px;background:linear-gradient(180deg,#DDD6FE,#A855F7 55%,#7C3AED);box-shadow:0 0 16px rgba(139,92,246,.4)}
+
+/* the after screen */
+.after{background:#F7F5F1;border:2px solid #E2DFDA;border-radius:22px;overflow:hidden;box-shadow:0 34px 70px -30px rgba(70,58,46,.35)}
+.after .hd{display:flex;align-items:center;gap:9px;padding:16px 20px;border-bottom:2px solid #EAE6DF}
+.after .mk{width:22px;height:22px;border-radius:6px;background:#1A1A1E}
+.after .nm{font-weight:800;font-size:21px;letter-spacing:-.03em}
+.after .lbl{font-family:GMono;font-size:11px;letter-spacing:.16em;color:#97533C;margin-left:auto}
+</style></head><body>
+<div id="root"></div>
+<script>
+const DASH = () => `<div class="dash">
+  <div class="top"><span class="dot3"><i style="background:#F87171"></i><i style="background:#FBBF24"></i><i style="background:#34D399"></i></span>
+    <div class="url">🔒 vibe.app/dashboard</div>
+    <span class="mono" style="font-size:10px;color:#A78BFA">⌘K</span></div>
+  <div class="body">
+    <div class="side">
+      <div class="brand"><div class="mark">✦</div><div style="font-weight:800;font-size:14px;color:#3B0764">vibe.app</div><div class="pro">PRO</div><div style="margin-left:auto;font-size:11px">🔔</div></div>
+      <div class="search">🔍 Search anything... <span style="margin-left:auto;font-family:GMono;font-size:8px;border:1px solid #E9D5FF;border-radius:4px;padding:1px 4px;color:#A78BFA">⌘K</span></div>
+      <div class="k">NAVIGATION</div>
+      ${[["🏠","Overview",1],["📥","Inbox",0],["🚀","Projects",0],["👥","Customers",0],["🧾","Invoices",0],["📊","Reports",0]].map(([e,n,on])=>
+        `<div class="nav ${on?"on":""}"><span style="font-size:11px">${e}</span>${n}${n==="Inbox"?'<span class="badge">12</span>':""}${n==="Projects"?'<span class="badge2">New 🚀</span>':""}</div>`).join("")}
+      <div class="up"><div style="font-size:11px;font-weight:800;color:#fff">Upgrade to Pro ✨</div><div style="font-size:8px;color:#F5D0FE">Unlock AI superpowers</div></div>
+    </div>
+    <div class="main">
+      <div class="mono" style="font-size:9px;letter-spacing:.08em;color:#A78BFA">📊 OVERVIEW · DEMO DATA</div>
+      <div class="h1">Welcome back, Damir! 👋</div>
+      <div style="margin-top:2px;font-size:11px;color:#6D28D9;opacity:.85">Here's what's happening with your business today ✨</div>
+      <div style="display:flex;gap:16px;margin-top:11px">
+        ${[["💳 PAID THIS MONTH","$48,210","🔥 +12%!!"],["⏱ OVERDUE","07","✅ 3 less!!"]].map(([l,v,d])=>
+          `<div class="kpi" style="flex:1"><div class="mono" style="font-size:8px;letter-spacing:.1em;color:#7C3AED">${l}</div><div style="font-size:26px;font-weight:800;color:#3B0764;letter-spacing:-.03em">${v}</div><div style="font-size:9px;color:#16A34A;font-weight:700">${d}</div></div>`).join("")}
+      </div>
+      <div style="display:flex;gap:8px;margin-top:7px">
+        ${[["👥 ACTIVE USERS","128"],["📉 CHURN","2.1%"],["📈 GROWTH","+4.2%"]].map(([l,v])=>
+          `<div style="flex:1;border:1px solid #EDE0FF;border-radius:10px;background:rgba(255,255,255,.8);padding:8px 10px"><div class="mono" style="font-size:8px;color:#8B5CF6">${l}</div><div style="font-size:18px;font-weight:800;color:#3B0764">${v}</div></div>`).join("")}
+      </div>
+      <div style="margin-top:8px;border:1px solid #E9D5FF;border-radius:13px;background:rgba(255,255,255,.85);padding:10px 13px">
+        <div style="display:flex;align-items:baseline"><span class="mono" style="font-size:8px;letter-spacing:.1em;color:#7C3AED">📈 REVENUE</span><span style="margin-left:auto;font-size:8px;color:#16A34A;font-weight:700">📈 +4.2% this month!!</span></div>
+        <div style="font-size:26px;font-weight:800;color:#3B0764;letter-spacing:-.03em">$124,860.40</div>
+        <div class="bars">${[52,72,58,92,66,80,48].map(h=>`<i style="height:${h}%"></i>`).join("")}</div>
+      </div>
+    </div>
+  </div></div>`;
+
+const AFTER = (w=470) => `<div class="after" style="width:${w}px">
+  <div class="hd"><div class="mk"></div><div class="nm">ledger</div><div class="lbl">AFTER · 9 PASSES</div></div>
+  <div style="padding:18px 20px 22px">
+    <div style="font-size:20px;font-weight:800;letter-spacing:-.03em">Welcome back, Damir</div>
+    <div style="width:48px;height:3px;background:#F4A884;margin-top:10px"></div>
+    <div style="font-size:52px;font-weight:800;letter-spacing:-.05em;margin-top:12px;line-height:1.05">$48,210</div>
+    <div class="mono" style="font-size:11px;letter-spacing:.16em;color:#6E6B64;margin-top:6px">REVENUE · NOVEMBER</div>
+    <div style="display:flex;gap:12px;margin-top:14px">
+      ${[["CLIENTS","128"],["INVOICES","14"],["CHURN","2.1%"]].map(([k,v])=>`<div style="flex:1;border-top:2px solid #EAE6DF;padding-top:8px"><div class="mono" style="font-size:9px;letter-spacing:.1em;color:#8A8780">${k}</div><div style="font-weight:800;font-size:18px;margin-top:2px">${v}</div></div>`).join("")}
+    </div>
+  </div></div>`;
+
+const C={
+// A · the claim, with the proof under it
+A:()=>`<div class="paper a" style="inset:0"></div><div class="grid" style="--gl:rgba(20,20,22,.06)"></div><div class="glow"></div><div class="grain"></div>
+  <div class="a mono" style="left:0;right:0;top:180px;text-align:center;font-family:InterH;font-size:24px;letter-spacing:.45em;color:#8A8780">HANEEFBUILDS.AI</div>
+  <div class="a" style="left:62px;top:352px;font-weight:800;font-size:124px;line-height:1.1;letter-spacing:-.055em">
+    <div>Your app looks</div><div><span class="chip">AI</span> <span style="color:#6E6B64">built it.</span></div></div>
+  <div class="a mono" style="left:66px;top:742px;font-size:30px;color:#6E6B64">the free fix is nine passes away</div>
+  <div class="a" style="left:66px;top:808px">
+    <span class="pill" style="padding:12px 24px;font-size:25px"><span style="width:13px;height:13px;border-radius:50%;background:#3FB950"></span>free · CC BY 4.0</span>
+    <span class="pill" style="padding:12px 24px;font-size:25px;margin-left:10px">20,373 stars</span>
+    <span class="pill" style="padding:12px 24px;font-size:25px;margin-left:10px">9 passes</span></div>
+  <div class="a" style="left:36px;top:930px;transform:rotate(-5deg)">${DASH()}</div>
+  <div class="redline" style="left:360px;top:944px;transform:rotate(-3deg)"><b>✕</b> purple gradient</div>
+  <div class="redline" style="left:46px;top:1168px;transform:rotate(-2deg)"><b>✕</b> emoji labels</div>
+  <div class="redline" style="left:700px;top:1200px;transform:rotate(2deg)"><b>✕</b> glow</div>`,
+  
+// B · the transformation, stacked
+B:()=>`<div class="paper a" style="inset:0"></div><div class="grid" style="--gl:rgba(20,20,22,.06)"></div><div class="glow"></div><div class="grain"></div>
+  <div class="a mono" style="left:0;right:0;top:180px;text-align:center;font-family:InterH;font-size:24px;letter-spacing:.45em;color:#8A8780">HANEEFBUILDS.AI</div>
+  <div class="a" style="left:60px;right:60px;top:280px;text-align:center;font-weight:800;font-size:132px;line-height:.96;letter-spacing:-.05em">Same app.</div>
+  <div class="a" style="left:70px;top:430px;width:940px;transform:rotate(-2.5deg);overflow:hidden;height:470px;border-radius:20px">
+    <div style="transform:scale(.94);transform-origin:0 0">${DASH()}</div></div>
+  <div class="a mono" style="left:90px;top:900px;font-size:24px;color:#6E6B64">BEFORE</div>
+  <div class="a" style="left:0;right:0;top:960px;text-align:center;font-weight:800;font-size:118px;letter-spacing:-.05em;line-height:1"><span class="chip">Designed.</span></div>
+  <div class="a" style="left:290px;top:1140px;transform:rotate(1.6deg)">${AFTER(500)}</div>
+  <div class="a mono" style="left:0;right:0;top:1700px;text-align:center;font-size:28px;color:#6E6B64">free · CC BY 4.0 · 20,373 stars · nine passes</div>`,
+
+// C · full purple, paper strip
+C:()=>`<div class="a" style="inset:0;background:linear-gradient(150deg,#FBF7FF,#EFE6FF 50%,#E7E0FF)"></div>
+  <div class="a" style="left:-140px;top:-120px;width:600px;height:600px;border-radius:50%;background:radial-gradient(closest-side,rgba(167,139,250,.6),rgba(167,139,250,0))"></div>
+  <div class="a" style="right:-160px;bottom:-180px;width:620px;height:620px;border-radius:50%;background:radial-gradient(closest-side,rgba(236,72,153,.28),rgba(236,72,153,0))"></div><div class="grain"></div>
+  <div class="a mono" style="left:0;right:0;top:180px;text-align:center;font-family:InterH;font-size:24px;letter-spacing:.45em;color:#7C3AED;opacity:.8">HANEEFBUILDS.AI</div>
+  <div class="a" style="left:50px;right:50px;top:300px;text-align:center;font-weight:800;font-size:120px;line-height:.98;letter-spacing:-.05em;color:#2E1065">
+    <div>20,373 <span style="color:#7C3AED">★</span></div>
+    <div style="font-size:64px;letter-spacing:-.03em;margin-top:8px">stars on the skill that</div>
+    <div style="font-size:104px;color:#7C3AED">un-slops your app</div></div>
+  <div class="a" style="left:40px;top:900px;transform:rotate(-3deg);filter:drop-shadow(0 40px 60px rgba(76,29,149,.35))">${DASH()}</div>
+  <div class="a" style="left:0;right:0;top:1740px;text-align:center">
+    <span class="pill" style="background:#2E1065;color:#F5EFEA"><span style="width:12px;height:12px;border-radius:50%;background:#3FB950"></span>free · nine passes · not affiliated</span></div>`,
+};
+// A1 · the same cover re-laid out for a 1:1 feed tile
+const A1=()=>`<div class="paper a" style="inset:0"></div><div class="grid" style="--gl:rgba(20,20,22,.06)"></div><div class="glow" style="top:120px;left:-260px;width:1600px;height:900px"></div><div class="grain"></div>
+  <div class="a mono" style="left:0;right:0;top:64px;text-align:center;font-family:InterH;font-size:20px;letter-spacing:.45em;color:#8A8780">HANEEFBUILDS.AI</div>
+  <div class="a" style="left:56px;top:112px;font-weight:800;font-size:112px;line-height:1.06;letter-spacing:-.055em">
+    <div>Your app looks</div><div><span class="chip">AI</span> <span style="color:#6E6B64">built it.</span></div></div>
+  <div class="a mono" style="left:60px;top:392px;font-size:24px;color:#6E6B64">the free fix is nine passes away · 20,373 ★</div>
+  <div class="a" style="left:26px;top:492px;transform:rotate(-4deg) scale(.74);transform-origin:0 0">${DASH()}</div>`;
+
+const c=new URLSearchParams(location.search).get('c')||'A';
+document.getElementById('root').innerHTML=`<div class="f">${c==='A1'?A1():(C[c]||C.A)()}</div>`;
+document.fonts.ready.then(()=>{});
+</script></body></html>

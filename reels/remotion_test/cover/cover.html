@@ -1,0 +1,81 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Jakarta;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/PlusJakartaSans.ttf");font-weight:200 800}
+@font-face{font-family:GMono;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/GeistMonoVar.ttf")}
+@font-face{font-family:InterH;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/InterTight-400.ttf")}
+:root{--ink:#1A1A1E;--sub:#6E6B64;--lead:#8A8780;--pk:#F4A884;--pkl:#E0875F;--pki:#C8693F;--pkd:#97533C;--gr:#3FB950;--grt:#1E7A36;--dark:#2C2724}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#000}
+.f{position:absolute;inset:0;overflow:hidden;font-family:Jakarta,sans-serif;color:var(--ink)}
+.a{position:absolute}
+.mono{font-family:GMono,monospace}
+.bg-paper{background:linear-gradient(176deg,#E9E7E3,#D9D6D0)}
+.bg-salmon{background:radial-gradient(90% 60% at 50% 45%,#F7B896,#F4A884 45%,#E48F69 100%)}
+.bg-dark{background:radial-gradient(80% 55% at 50% 52%,#3b332e,#2C2724 55%,#1f1b19 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(var(--gl) 1px,transparent 1px),linear-gradient(90deg,var(--gl) 1px,transparent 1px);background-size:64px 64px}
+.glow{position:absolute;left:-200px;top:500px;width:1480px;height:1200px;background:radial-gradient(closest-side,rgba(240,190,160,.38),rgba(240,190,160,0))}
+.grain{position:absolute;inset:0;opacity:.28;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .47  0 0 0 0 .44  0 0 0 .4 0'/></filter><rect width='260' height='260' filter='url(%23n)'/></svg>")}
+.lc{background:#fff;border:2px solid #E2DFDA;border-radius:30px;box-shadow:0 34px 70px -24px rgba(70,58,46,.30),0 10px 24px -8px rgba(70,58,46,.12)}
+.bar{display:flex;align-items:center;height:84px;padding:0 30px;border-bottom:2px solid #EFECE7;position:relative}
+.dots i{display:inline-block;width:18px;height:18px;border-radius:50%;margin-right:10px}
+.bar .t{position:absolute;left:0;right:0;text-align:center;font-size:30px;font-weight:600;color:#3a3833;display:flex;justify-content:center;align-items:center;gap:12px}
+.pill{display:inline-flex;align-items:center;gap:12px;background:#fff;border-radius:40px;padding:12px 26px;font-family:GMono;font-size:26px;box-shadow:0 8px 20px -8px rgba(70,58,46,.25)}
+.dot{width:12px;height:12px;border-radius:50%}
+.tag{display:inline-flex;align-items:center;gap:10px;border-radius:30px;padding:10px 24px;font-family:GMono;font-size:28px}
+.chip{background:var(--pk);border-radius:.2em;padding:0 .14em;color:var(--ink);font-weight:800}
+.box{position:relative;display:inline-block;outline:3px solid var(--pkl);outline-offset:4px;padding:0 .06em;font-weight:800;color:var(--ink);background:rgba(244,168,132,.10)}
+.box i{position:absolute;width:13px;height:13px;background:var(--pkl)}
+.ticks i{position:absolute;width:22px;height:22px;background:var(--pkl);border-radius:3px}
+</style></head><body>
+<div class="f">
+ <div class="bg-paper a" style="inset:0"></div><div class="grid" style="--gl:rgba(20,20,22,.06)"></div><div class="glow"></div><div class="grain"></div>
+ <div class="a" style="left:0;right:0;top:192px;text-align:center;font-family:InterH;font-size:24px;letter-spacing:.45em;color:#8A8780;opacity:.85">HANEEFBUILDS.AI</div>
+
+ <!-- headline: two lines, keyword chip -->
+ <div class="a" style="left:40px;right:40px;top:262px;text-align:center;font-weight:800;letter-spacing:-.045em;line-height:1.08">
+  <div style="font-size:104px;color:#8A8780;font-weight:600">This whole reel is</div>
+  <div style="font-size:150px;margin-top:6px"><span class="chip" style="padding:0 .16em">React code.</span></div>
+ </div>
+
+ <!-- code card -->
+ <div class="a lc" style="left:44px;top:690px;width:720px;transform:rotate(-4deg);overflow:hidden">
+  <div class="bar"><span class="dots"><i style="background:#EE9A92"></i><i style="background:#EED38E"></i><i style="background:#CFCBC4"></i></span><div class="t mono">Reel.tsx</div></div>
+  <div class="mono" style="background:#2C2724;padding:34px 36px 40px;font-size:31px;line-height:1.6;color:#E9E2DC">
+   <span style="color:#9a948b">// this is the video</span><br>
+   <span style="color:#F4A884">export const</span> Reel = () =&gt;<br>
+   &nbsp;&nbsp;<span style="color:#F4A884">&lt;Composition</span><br>
+   &nbsp;&nbsp;&nbsp;&nbsp;fps={<span style="color:#F7C3A6">30</span>}<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;width={<span style="color:#F7C3A6">1080</span>}<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;height={<span style="color:#F7C3A6">1920</span>}<br>
+   &nbsp;&nbsp;<span style="color:#F4A884">/&gt;</span><span style="display:inline-block;width:16px;height:34px;background:#F4A884;vertical-align:-6px;margin-left:6px"></span>
+  </div>
+ </div>
+
+ <!-- video player card -->
+ <div class="a lc" style="left:500px;top:900px;width:520px;transform:rotate(4deg);padding:18px">
+  <div style="height:470px;border-radius:20px;background:radial-gradient(90% 70% at 50% 40%,#F7B896,#F4A884 50%,#E48F69);position:relative;overflow:hidden">
+   <div class="grid" style="--gl:rgba(120,50,20,.12);background-size:40px 40px"></div>
+   <div class="a" style="left:0;right:0;top:90px;text-align:center;font-weight:800;font-size:64px;letter-spacing:-.05em;color:#1A1A1E">Remotion</div>
+   <div class="a" style="left:50%;top:270px;transform:translate(-50%,-50%);width:150px;height:150px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 20px 40px -14px rgba(151,83,60,.6)">
+    <svg width="62" height="62" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="#1A1A1E"/></svg></div>
+  </div>
+  <div style="display:flex;align-items:center;gap:16px;margin-top:18px;padding:0 6px">
+   <span class="mono" style="font-size:24px;color:#6E6B64">0:08</span>
+   <div style="flex:1;height:10px;border-radius:6px;background:#EFECE7;overflow:hidden"><div style="width:66%;height:100%;background:#E0875F"></div></div>
+   <span class="mono" style="font-size:24px;color:#6E6B64">reel.mp4</span>
+  </div>
+ </div>
+
+ <!-- render arrow sticker -->
+ <div class="a" style="left:290px;top:1230px;transform:rotate(-6deg)"><span class="pill" style="font-size:30px;padding:16px 28px;background:#1A1A1E;color:#F4A884"><span style="color:#fff">→</span> render</span></div>
+
+ <!-- stars sticker -->
+ <div class="a" style="right:58px;top:640px;transform:rotate(7deg)"><span class="pill" style="font-family:Jakarta;font-weight:800;font-size:40px;padding:16px 30px">
+  <svg width="40" height="40" viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z" fill="#F4A884" stroke="#E0875F" stroke-width="1.2"/></svg>74.6K</span></div>
+
+ <!-- bottom line -->
+ <div class="a" style="left:0;right:0;top:1520px;text-align:center;font-size:60px;font-weight:600;letter-spacing:-.035em;color:#8A8780">
+  code in → <span class="box" style="font-size:64px">video out<i style="left:-11px;top:-11px"></i><i style="right:-11px;top:-11px"></i><i style="left:-11px;bottom:-11px"></i><i style="right:-11px;bottom:-11px"></i></span></div>
+</div>
+</body></html>

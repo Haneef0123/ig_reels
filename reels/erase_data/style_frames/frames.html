@@ -1,0 +1,240 @@
+<!doctype html>
+<!-- erase_data style frames — haneefbuilds look, 1080x1920. ?f=1 … 12 -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Jakarta;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/PlusJakartaSans.ttf");font-weight:200 800}
+@font-face{font-family:GMono;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/GeistMonoVar.ttf")}
+@font-face{font-family:InterH;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/InterTight-400.ttf")}
+:root{--ink:#1A1A1E;--sub:#6E6B64;--lead:#8A8780;--pk:#F4A884;--pkl:#E0875F;--pki:#C8693F;--pkd:#97533C;--gr:#3FB950;--grt:#1E7A36;--dark:#2C2724}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#000}
+.f{position:absolute;inset:0;overflow:hidden;font-family:Jakarta,sans-serif;color:var(--ink)}
+.a{position:absolute}
+.mono{font-family:GMono,monospace}
+.bg-paper{background:linear-gradient(176deg,#E9E7E3,#D9D6D0)}
+.bg-salmon{background:radial-gradient(90% 60% at 50% 45%,#F7B896,#F4A884 45%,#E48F69 100%)}
+.bg-dark{background:radial-gradient(80% 55% at 50% 52%,#3b332e,#2C2724 55%,#1f1b19 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(var(--gl) 1px,transparent 1px),linear-gradient(90deg,var(--gl) 1px,transparent 1px);background-size:64px 64px}
+.glow{position:absolute;left:-200px;top:500px;width:1480px;height:1200px;background:radial-gradient(closest-side,rgba(240,190,160,.38),rgba(240,190,160,0))}
+.grain{position:absolute;inset:0;opacity:.28;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .47  0 0 0 0 .44  0 0 0 .4 0'/></filter><rect width='260' height='260' filter='url(%23n)'/></svg>")}
+.lc{background:#fff;border:2px solid #E2DFDA;border-radius:30px;box-shadow:0 34px 70px -24px rgba(70,58,46,.30),0 10px 24px -8px rgba(70,58,46,.12)}
+.bar{display:flex;align-items:center;height:84px;padding:0 30px;border-bottom:2px solid #EFECE7;position:relative}
+.dots i{display:inline-block;width:18px;height:18px;border-radius:50%;margin-right:10px}
+.bar .t{position:absolute;left:0;right:0;text-align:center;font-size:30px;font-weight:600;color:#3a3833;display:flex;justify-content:center;align-items:center;gap:12px}
+.pill{display:inline-flex;align-items:center;gap:12px;background:#fff;border-radius:40px;padding:12px 26px;font-family:GMono;font-size:26px;box-shadow:0 8px 20px -8px rgba(70,58,46,.25)}
+.dot{width:12px;height:12px;border-radius:50%}
+.tag{display:inline-flex;align-items:center;gap:10px;border-radius:30px;padding:10px 24px;font-family:GMono;font-size:28px}
+.chip{background:var(--pk);border-radius:.2em;padding:0 .14em;color:var(--ink);font-weight:800}
+.box{position:relative;display:inline-block;outline:3px solid var(--pkl);outline-offset:4px;padding:0 .06em;font-weight:800;color:var(--ink);background:rgba(244,168,132,.10)}
+.box i{position:absolute;width:13px;height:13px;background:var(--pkl)}
+.ticks i{position:absolute;width:22px;height:22px;background:var(--pkl);border-radius:3px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><filter id="mb" x="-30%" y="-5%" width="160%" height="110%"><feGaussianBlur stdDeviation="26 0"/></filter></svg>
+<div id="root"></div>
+<script>
+// ---------- shared pieces ----------
+const corner=(o=-10)=>`<i style="left:${o}px;top:${o}px"></i><i style="right:${o}px;top:${o}px"></i><i style="left:${o}px;bottom:${o}px"></i><i style="right:${o}px;bottom:${o}px"></i>`;
+function head(s,size=92,lead='var(--lead)',key='var(--ink)'){
+  const html=s.replace(/\{([^}]+)\}/g,(_,w)=>`<span class="chip">${w}</span>`)
+              .replace(/\[([^\]]+)\]/g,(_,w)=>`<span class="box" style="color:${key}">${w}${corner(-11)}</span>`);
+  return `<div class="a hl" data-s="${size}" style="left:60px;right:60px;top:250px;text-align:center;font-size:${size}px;font-weight:600;line-height:1.14;letter-spacing:-.035em;color:${lead}">${html}</div>`}
+function chrome(theme,tag,pill,pillDot='var(--pk)'){
+  const c={paper:{h:'#8A8780',t:'#6E6B64',gl:'rgba(20,20,22,.06)'},salmon:{h:'#97533C',t:'#7d4430',gl:'rgba(120,50,20,.10)'},dark:{h:'#8A8780',t:'#9a948b',gl:'rgba(255,255,255,.045)'}}[theme];
+  return `<div class="bg-${theme} a" style="inset:0"></div><div class="grid" style="--gl:${c.gl}"></div>${theme==='paper'?'<div class="glow"></div>':''}<div class="grain"></div>
+  <div class="a" style="left:0;right:0;top:192px;text-align:center;font-family:InterH;font-size:24px;letter-spacing:.45em;color:${c.h};opacity:.85">HANEEFBUILDS.AI</div>
+  <div class="a mono" style="left:80px;top:548px;display:flex;align-items:center;gap:14px;font-size:26px;letter-spacing:.12em;color:${c.t}"><span style="width:14px;height:14px;background:${theme==='salmon'?'#97533C':'var(--pk)'}"></span>${tag}</div>
+  <div class="a" style="right:80px;top:530px"><span class="pill"><span class="dot" style="background:${pillDot}"></span>${pill}</span></div>
+  <div class="a mono" style="left:0;right:0;top:1640px;text-align:center;font-size:24px;color:${c.t}">● recreated demo</div>`}
+const bar=(t,icon='')=>`<div class="bar"><span class="dots"><i style="background:#EE9A92"></i><i style="background:#EED38E"></i><i style="background:#CFCBC4"></i></span><div class="t mono">${icon}${t}</div></div>`;
+const av=(t,s=72,bg='linear-gradient(135deg,#F7C3A6,#E48F69)')=>`<span style="display:inline-grid;place-items:center;width:${s}px;height:${s}px;border-radius:50%;background:${bg};font-weight:800;font-size:${s*.36}px;color:#3a1f12;flex:none">${t}</span>`;
+const claude=(s,c='#C8693F')=>{let r='';for(let k=0;k<12;k++)r+=`<rect x="-6" y="-46" width="12" height="${k%2?32:42}" rx="6" fill="${c}" transform="rotate(${k*30})"/>`;return `<svg width="${s}" height="${s}" viewBox="-50 -50 100 100">${r}</svg>`};
+const repoIcon=`<svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#C8693F" stroke-width="2"><path d="M5 4h11a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2z"/><path d="M5 18a2 2 0 0 1 2-2h11"/></svg>`;
+const star=s=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z" fill="#F4A884" stroke="#E0875F" stroke-width="1.2"/></svg>`;
+const green=t=>`<span class="tag" style="background:#E8F5EA;color:var(--grt);border:2px solid #BfE3C6">${t}</span>`;
+const grey=t=>`<span class="tag" style="background:#F2F0EC;color:#5a574f;border:2px solid #E2DFDA">${t}</span>`;
+const salmonTag=t=>`<span class="tag" style="background:#FCEFE8;color:var(--pkd);border:2px solid #F2C9B4">${t}</span>`;
+const CREDIT='@haneefbuilds.ai · recreated demo · not affiliated with k7cfo';
+const SITE=['Whitepages','Spokeo','MyLife','Radaris','Intelius','TruthFinder','BeenVerified','PeopleFinders'];
+
+// ---------- stages ----------
+const S={
+// 1 · the repo
+s1:()=>`<div class="a lc" style="left:40px;top:650px;width:1000px;transform:rotate(-1.4deg) scale(1.02);transform-origin:50% 0">
+  ${bar('github')}
+  <div style="padding:40px 54px 46px">
+   <div class="mono" style="display:flex;align-items:center;gap:14px;font-size:30px;color:#6E6B64">${repoIcon} k7cfo / <b style="color:#1A1A1E">remove-your-data</b></div>
+   <div style="font-size:82px;font-weight:800;letter-spacing:-.05em;margin-top:20px;line-height:1">remove-your-data</div>
+   <div style="font-size:36px;color:#6E6B64;margin-top:14px">Delete yourself from data brokers for $0.</div>
+   <div style="height:2px;background:#EFECE7;margin:30px 0"></div>
+   <div style="display:flex;align-items:baseline;gap:18px">${star(76)}<span style="font-size:140px;font-weight:800;letter-spacing:-.05em;line-height:.9">202</span><span style="font-size:38px;color:#6E6B64;font-weight:600">stars</span>
+     <span style="margin-left:auto;font-size:60px;font-weight:800">16 <span style="font-size:32px;color:#6E6B64;font-weight:600">forks</span></span></div>
+   <div style="display:flex;gap:14px;margin-top:26px">${green('$0 · Apache-2.0')}${grey('Claude Code')}${grey('Codex · Cursor')}</div>
+   <div class="mono" style="margin-top:28px;border:3px solid #E0875F;border-radius:18px;padding:20px 24px;font-size:28px;background:#FBF8F4;box-shadow:0 0 0 8px rgba(244,168,132,.18)"><span style="color:#C8693F">&gt;</span> remove my data from people-search sites<span style="color:#E0875F">|</span></div>
+  </div></div>`,
+
+// 2 · the stake: a listing card over a wall of sites
+s2:()=>{
+  let tiles='';SITE.forEach((n,i)=>{const x=[40,790,860,60,905,120,820,20][i],y=[600,610,780,900,930,1150,1180,1370][i],r=[-7,6,3,-4,8,-6,5,7][i];
+    tiles+=`<div class="a lc" style="left:${x}px;top:${y}px;width:${i%2?190:210}px;height:104px;border-radius:20px;transform:rotate(${r}deg);opacity:.55;display:flex;align-items:center;justify-content:center;padding:0 14px"><span class="mono" style="font-size:24px;color:#6E6B64;text-align:center;line-height:1.15">${n}</span></div>`});
+  return `${tiles}
+  <div class="a lc" style="left:50px;top:700px;width:980px;transform:rotate(-.8deg)">
+   ${bar('peoplesearch.example')}
+   <div style="padding:34px 44px 40px">
+    <div style="display:flex;align-items:center;gap:22px">
+      ${av('JQ',96)}
+      <div><div style="font-size:62px;font-weight:800;letter-spacing:-.035em;line-height:1">Jane Q. Public</div>
+        <div class="mono" style="font-size:26px;color:#6E6B64;margin-top:8px">age 41 · Sacramento, CA</div></div>
+      <span style="margin-left:auto">${grey('example data')}</span>
+    </div>
+    <div style="height:2px;background:#EFECE7;margin:26px 0"></div>
+    <div class="mono" style="font-size:24px;color:#C8693F;letter-spacing:.10em">HOME ADDRESS</div>
+    <div style="display:flex;align-items:center;gap:16px;margin-top:10px">
+      <span style="height:34px;border-radius:7px;background:#F4A884;opacity:.85;width:${300}px"></span>
+      <span style="height:34px;border-radius:7px;background:#F4A884;opacity:.55;width:${150}px"></span>
+      <span class="mono" style="font-size:24px;color:#8A8780">1 street, city, ZIP</span>
+    </div>
+    <div class="mono" style="font-size:24px;color:#C8693F;letter-spacing:.10em;margin-top:26px">PHONE NUMBER</div>
+    <div style="display:flex;gap:12px;margin-top:10px">${['(916) ••• 4821','(916) ••• 9077'].map(p=>`<span class="mono" style="font-size:30px;background:#F2F0EC;border:2px solid #E2DFDA;border-radius:10px;padding:8px 16px">${p}</span>`).join('')}</div>
+    <div class="mono" style="font-size:24px;color:#C8693F;letter-spacing:.10em;margin-top:26px">RELATIVES</div>
+    <div style="display:flex;gap:12px;margin-top:10px">${['D. Public','M. Public','+ 4 more'].map(p=>`<span style="font-weight:700;font-size:30px;background:#F2F0EC;border:2px solid #E2DFDA;border-radius:30px;padding:8px 22px;color:#5a574f">${p}</span>`).join('')}</div>
+   </div></div>
+  <div class="a" style="left:640px;top:612px;transform:rotate(7deg)"><span class="tag" style="background:#2C2724;color:#F5EFEA;font-size:28px">PUBLIC</span></div>`},
+
+// 3 · dark: anyone can find you
+s3:()=>`<div class="a mono" style="left:0;right:0;top:770px;text-align:center;font-size:30px;letter-spacing:.34em;color:#9a948b">WITH A NAME AND A BROWSER</div>
+  <div class="a" style="left:0;right:0;top:840px;text-align:center;font-weight:800;font-size:262px;letter-spacing:-.06em;color:#F5EFEA;line-height:1.06">Anyone<span style="display:inline-block;width:46px;height:46px;background:#F4A884;margin-left:12px;border-radius:6px;vertical-align:baseline"></span></div>
+  <div class="a" style="left:0;right:0;top:1250px;text-align:center"><span style="display:inline-flex;align-items:center;gap:14px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.12);border-radius:40px;padding:16px 30px;color:#e9e2dc;font-size:32px;font-weight:700">finds you in <span style="color:#F4A884">a few seconds</span></span></div>`,
+
+// 4 · salmon: the skill's name
+s4:()=>`<div class="a ticks" style="left:66px;top:720px;width:948px;height:380px;border:4px solid #97533C;border-radius:18px">${corner(-13)}
+   <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:104px;letter-spacing:-.05em;color:#1A1A1E">remove-your-data</div></div>
+  <div class="a" style="left:0;right:0;top:1150px;text-align:center"><span class="pill" style="font-size:30px;padding:16px 32px;font-family:Jakarta;font-weight:800"><span class="dot" style="background:#97533C"></span>free skill · paste it into Claude Code</span></div>
+  <div class="a mono" style="left:0;right:0;top:1236px;text-align:center;font-size:26px;color:#97533C">github.com/k7cfo/remove-your-data</div>
+  <div class="a" style="left:0;right:0;top:1370px;text-align:center">${green('Apache-2.0 · $0')}</div>`,
+
+// 5 · intake questions
+s5:()=>`<div class="a lc" style="left:50px;top:650px;width:980px;transform:rotate(.8deg)">
+  ${bar('Claude Code',claude(32))}
+  <div style="padding:30px 40px 36px">
+   <div class="mono" style="background:#FBF8F4;border:3px solid #E0875F;border-radius:18px;padding:20px 24px;font-size:28px;line-height:1.4;box-shadow:0 0 0 8px rgba(244,168,132,.16)"><span style="color:#C8693F">&gt;</span> remove my data from people-search sites</div>
+   ${[
+     ['01','Where do you live?','Sacramento, California'],
+     ['02','What name do brokers list you under?','Jane Q. Public'],
+     ['03','Which phone numbers show up on listings?','2 numbers added'],
+   ].map(([n,q,a],i)=>`<div style="display:flex;gap:18px;margin-top:${i?22:26}px">
+      <span class="mono" style="font-size:24px;color:#C8693F;width:36px;padding-top:10px">${n}</span>
+      <div style="flex:1;border-left:6px solid #F4A884;background:#FCEFE8;border-radius:12px;padding:14px 20px">
+        <div style="font-size:32px;font-weight:600;color:#6E6B64;line-height:1.2">${q}</div>
+        <div style="font-size:40px;font-weight:800;letter-spacing:-.02em;margin-top:4px">${a}</div></div></div>`).join('')}
+   <div style="display:flex;gap:14px;margin-top:26px">${green('3 / 3 answered')}${grey('nothing pasted in chat')}</div>
+  </div></div>`,
+
+// 6 · every broker
+s6:()=>{const names=['Whitepages','Spokeo','MyLife','Radaris','Intelius','TruthFinder','BeenVerified','PeopleFinders','Nuwber','ThatsThem','PeekYou','PeopleSmart','InfoTracer','SocialCatfish','CheckPeople','LexisNexis','ZoomInfo','ContactOut','Sync.me','ClustrMaps','FastPeopleSearch','TruePeopleSearch','FastBackgroundCheck','AnyWho','FamilyTreeNow'];
+  let g='';names.forEach((n,i)=>{const hit=[0,1,2,3,4,5,7,10,13,17,20].includes(i);
+   g+=`<div style="height:86px;border-radius:14px;border:2px solid ${hit?'#E0875F':'#E2DFDA'};background:${hit?'#FCEFE8':'#F7F5F2'};display:flex;align-items:center;justify-content:center;gap:8px"><span class="mono" style="font-size:${n.length>13?17:19}px;color:${hit?'#97533C':'#8A8780'}">${n}</span>${hit?'<span style="width:9px;height:9px;border-radius:5px;background:#F4A884"></span>':''}</div>`});
+  return `<div class="a lc" style="left:46px;top:630px;width:988px;transform:scale(1.02);transform-origin:50% 0">
+   <div style="display:flex;align-items:flex-end;gap:22px;padding:34px 44px 0"><span style="font-size:150px;font-weight:800;letter-spacing:-.06em;line-height:.82">38</span>
+    <div style="padding-bottom:8px"><div style="font-size:46px;font-weight:800;letter-spacing:-.03em">listings found</div><div class="mono" style="font-size:24px;color:#6E6B64;margin-top:4px">people-search + data brokers</div></div>
+    <span style="margin-left:auto;padding-bottom:14px">${grey('example data')}</span></div>
+   <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding:26px 34px 34px">${g}</div></div>`},
+
+// 7 · filing the forms
+s7:()=>`<div class="a lc" style="left:70px;top:690px;width:960px;height:800px;border-radius:30px;transform:rotate(4deg) translate(26px,26px);opacity:.5;padding:30px 40px">
+    ${['Spokeo · opt-out','Radaris · privacy form','MyLife · privacy request'].map(n=>`<div style="display:flex;align-items:center;gap:14px;border-bottom:2px solid #F2EFEA;padding:16px 0"><span class="mono" style="font-size:24px;color:#8A8780">${n}</span><span style="margin-left:auto;width:110px;height:26px;border-radius:13px;background:#F2F0EC"></span></div>`).join('')}</div>
+  <div class="a lc" style="left:60px;top:670px;width:960px;height:800px;border-radius:30px;transform:rotate(-3deg) translate(-18px,16px);opacity:.75;padding:30px 40px">
+    ${['BeenVerified · opt-out','PeopleFinders · opt-out','TruePeopleSearch · removal'].map(n=>`<div style="display:flex;align-items:center;gap:14px;border-bottom:2px solid #F2EFEA;padding:16px 0"><span class="mono" style="font-size:24px;color:#8A8780">${n}</span><span style="margin-left:auto;width:110px;height:26px;border-radius:13px;background:#F2F0EC"></span></div>`).join('')}</div>
+  <div class="a lc" style="left:50px;top:650px;width:980px">
+   ${bar('whitepages.com/suppression-requests')}
+   <div style="padding:28px 40px 34px">
+    <div style="display:flex;align-items:center;gap:14px"><div style="font-size:44px;font-weight:800;letter-spacing:-.03em">Remove my information</div><span style="margin-left:auto">${salmonTag('official form')}</span></div>
+    ${[['FULL NAME','Jane Q. Public'],['EMAIL','jane@••••.com'],['LISTING URL','whitepages.com/name/…']].map(([l,v])=>`<div style="margin-top:18px"><div class="mono" style="font-size:22px;letter-spacing:.10em;color:#8A8780">${l}</div><div style="border:2px solid #E2DFDA;border-radius:12px;padding:12px 18px;font-size:32px;font-weight:700;margin-top:6px">${v}</div></div>`).join('')}
+    <div style="display:flex;align-items:center;gap:18px;margin-top:26px">
+      <div style="flex:1;height:80px;border-radius:40px;background:#F4A884;display:grid;place-items:center;font-size:32px;font-weight:800;box-shadow:0 14px 28px -14px rgba(151,83,60,.6)">Submit removal request</div>
+      <svg width="52" height="58" viewBox="0 0 24 24" style="margin-right:8px"><path d="M4 2l15 9-6.5 1.6L16 20l-3 1.4-3.4-7.3L4 18z" fill="#1A1A1E" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg>
+    </div>
+   </div></div>
+  <div class="a" style="left:70px;top:1462px;display:flex;gap:10px">${['Whitepages','Spokeo','Radaris'].map(n=>`<span style="background:#fff;border:2px solid #E2DFDA;border-radius:30px;padding:8px 16px;font-family:GMono;font-size:22px;color:#5a574f">${n} <span style="color:#1E7A36">✓</span></span>`).join('')}</div>`,
+
+// 8 · the law + the clock
+s8:()=>`<div class="a lc" style="left:50px;top:650px;width:980px;transform:rotate(-.8deg)">
+  ${bar('erasure-request.md')}
+  <div style="padding:30px 44px 36px">
+   <div style="display:flex;align-items:center;gap:16px"><div style="font-size:48px;font-weight:800;letter-spacing:-.035em">Erasure request</div><span style="margin-left:auto">${salmonTag('CCPA / CPRA')}</span></div>
+   <div class="mono" style="font-size:25px;color:#6E6B64;margin-top:12px;line-height:1.65">To: privacy@broker.example<br>Re: deletion of personal information<br>Basis: right to delete · Cal. Civ. Code §1798.105</div>
+   <div style="height:2px;background:#EFECE7;margin:22px 0"></div>
+   <div style="font-size:30px;line-height:1.55;color:#3a3833">I am the person this record is about. Delete the public listing and the underlying record you sell, share, or license, and confirm in writing.</div>
+   <div style="display:flex;align-items:flex-end;gap:20px;margin-top:26px"><svg width="300" height="56" viewBox="0 0 300 56"><path d="M4 42 C40 16 62 50 92 34 S150 8 178 34 S232 46 296 18" stroke="#C8693F" stroke-width="4" fill="none" stroke-linecap="round"/></svg><span class="mono" style="font-size:22px;color:#8A8780;padding-bottom:10px">sent from their own inbox</span></div>
+  </div></div>
+  <div class="a lc" style="left:640px;top:1250px;width:330px;height:330px;border-radius:26px;display:grid;place-items:center;transform:rotate(3deg)">
+   <svg width="260" height="260" viewBox="0 0 260 260" style="position:absolute;left:35px;top:20px">
+     <circle cx="130" cy="130" r="104" stroke="#EFECE7" stroke-width="18" fill="none"/>
+     <circle cx="130" cy="130" r="104" stroke="#F4A884" stroke-width="18" fill="none" stroke-linecap="round" stroke-dasharray="654" stroke-dashoffset="235" transform="rotate(-90 130 130)"/>
+   </svg>
+   <div style="text-align:center"><div style="font-size:88px;font-weight:800;letter-spacing:-.05em;line-height:.85">45</div><div class="mono" style="font-size:22px;color:#6E6B64;margin-top:6px">DAY CLOCK</div></div>
+  </div>
+  <div class="a" style="left:80px;top:1420px">${grey('GDPR / UK · 1 month')}</div>`,
+
+// 9 · verify: really gone
+s9:()=>`<div class="a lc" style="left:50px;top:650px;width:980px;transform:rotate(.7deg)">
+  ${bar('removal report · chat card')}
+  <div style="padding:28px 40px 34px">
+   <div style="display:flex;align-items:baseline;gap:18px"><span style="font-size:132px;font-weight:800;letter-spacing:-.06em;line-height:.85;color:#1E7A36">12</span><span style="font-size:42px;font-weight:800;letter-spacing:-.03em">confirmed gone</span><span style="margin-left:auto">${green('verified 404')}</span></div>
+   ${[['Whitepages','gone ✓'],['Spokeo','gone ✓'],['MyLife','gone ✓'],['Radaris','leftover']].map(([n,s],i)=>`<div style="display:flex;align-items:center;gap:16px;margin-top:${i?16:22}px;border-top:2px solid #F2EFEA;padding-top:16px">
+      <span class="mono" style="font-size:30px;color:#1A1A1E">${n}</span>
+      <span class="mono" style="font-size:22px;color:#8A8780">/name/…</span>
+      <span style="margin-left:auto">${s==='leftover'?salmonTag('leftover'):green(s)}</span></div>`).join('')}
+   <div class="mono" style="font-size:21px;color:#8A8780;margin-top:22px">author's reported result · 79 days · Nov 2026</div>
+  </div></div>
+  <div class="a lc" style="left:520px;top:1372px;width:470px;padding:20px 26px;transform:rotate(3.2deg);border-color:#F2C9B4">
+   <div style="display:flex;align-items:center;gap:12px"><span style="width:14px;height:14px;background:#F4A884"></span><span class="mono" style="font-size:22px;letter-spacing:.10em;color:#C8693F">IF THEY IGNORE YOU</span></div>
+   <div style="font-size:36px;font-weight:800;letter-spacing:-.03em;margin-top:8px;line-height:1.15">Complaint to the regulator</div>
+   <div class="mono" style="font-size:21px;color:#6E6B64;margin-top:8px;line-height:1.45">draft ready · you press send</div></div>`,
+
+// 10 · weekly recheck + progress
+s10:()=>`<div class="a lc" style="left:56px;top:660px;width:968px;transform:rotate(-.6deg)">
+  ${bar('progress · results card')}
+  <div style="padding:26px 40px 32px">
+   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px">
+    ${[['gone','12','#1E7A36','#E8F5EA'],['pending','9','#97533C','#FCEFE8'],['leftover','2','#97533C','#FCEFE8'],['overdue','1','#97533C','#FCEFE8']].map(([l,n,c,b])=>`<div style="background:${b};border-radius:16px;padding:16px 18px"><div class="mono" style="font-size:20px;letter-spacing:.10em;color:${c}">${l}</div><div style="font-size:62px;font-weight:800;letter-spacing:-.04em;color:${c};line-height:1.05">${n}</div></div>`).join('')}
+   </div>
+   <div class="mono" style="font-size:23px;margin-top:20px;color:#C8693F">next pass in 7 days · 168h cadence</div>
+   <div style="display:flex;gap:10px;margin-top:12px">${[0,1,2,3,4,5,6].map(i=>`<span style="flex:1;height:44px;border-radius:10px;background:${i<5?'#F4A884':'#F2F0EC'};border:2px solid ${i<5?'#E0875F':'#E2DFDA'};display:grid;place-items:center;font-family:GMono;font-size:20px;color:${i<5?'#3A1F12':'#8A8780'}">${i<5?'✓':'·'}</span>`).join('')}</div>
+   <div style="display:flex;gap:12px;margin-top:22px;flex-wrap:wrap">${green('listing re-checked ✓')}${grey('complaint draft ready')}${grey('$0 paid')}</div>
+   <div class="mono" style="font-size:20px;color:#8A8780;margin-top:18px">counts illustrative · results card is the primary view; dashboard optional</div>
+  </div></div>`,
+
+// 11 · CTA
+s11:()=>`<div class="a ticks" style="left:60px;top:650px;width:960px;height:300px;background:#F4A884;border:3px solid #E0875F;border-radius:26px;display:grid;place-items:center;box-shadow:0 30px 60px -24px rgba(151,83,60,.55);transform:rotate(-1.5deg)">${corner(-13)}
+   <span style="font-weight:800;font-size:196px;letter-spacing:-.055em;line-height:1">ERASE</span></div>
+  <div class="a lc" style="left:90px;top:1000px;width:900px;padding:22px 36px 34px">
+   <div style="width:70px;height:7px;border-radius:4px;background:#E2DFDA;margin:0 auto 18px"></div>
+   <div style="display:flex;align-items:center;gap:16px;font-size:44px;font-weight:800"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1A1A1E" stroke-width="2.4"><path d="M4 5h16v11H9l-5 4z"/></svg>Comments</div>
+   <div style="display:flex;align-items:center;gap:20px;margin-top:20px;background:#FCEFE8;border-left:6px solid #E0875F;border-radius:14px;padding:18px 22px">${av('you',72)}<div><div style="font-size:30px;font-weight:600">@you <span style="color:#C8693F">now</span></div><div style="font-size:46px;font-weight:800;letter-spacing:-.02em">ERASE</div></div></div>
+   <div style="margin:16px 0 0 110px"><span class="tag" style="background:#FCEFE8;border:2px solid #F2C9B4;color:#97533C;font-family:Jakarta;font-weight:700;font-size:30px">link sent <span style="color:#3FB950">✓</span> <span class="mono" style="font-size:22px;color:#6E6B64;font-weight:400">· github.com/k7cfo/remove-your-data</span></span></div>
+   <div style="display:flex;align-items:center;gap:20px;margin-top:22px;opacity:.55">${av('RJ',64,'#F6DCCD')}<div style="font-size:38px;font-weight:800;color:#8A8780">ERASE</div></div>
+   <div style="display:flex;align-items:center;gap:16px;margin-top:22px">${av('you',64)}<div style="flex:1;border:2px solid #E2DFDA;border-radius:40px;padding:18px 28px;font-size:32px;color:#8A8780">Add a comment…</div>
+    <div style="width:76px;height:76px;border-radius:50%;background:#F4A884;display:grid;place-items:center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1A1A1E" stroke-width="2.8" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></div></div></div>
+  <div class="a mono" style="left:0;right:0;top:1600px;text-align:center;font-size:21px;color:#8A8780">${CREDIT}</div>`,
+};
+// ---------- frames ----------
+const F={
+1:()=>chrome('paper','THE SKILL','free · $0','var(--gr)')+head('Delete yourself from the {internet}',96)+S.s1(),
+2:()=>chrome('paper','WHAT IS PUBLIC','listed')+head('your name, home address, {phone number}',86)+S.s2(),
+3:()=>chrome('dark','THE PROBLEM','exposed')+head('and {anyone} can look them up',94,'#8A8780','#F5EFEA')+S.s3(),
+4:()=>chrome('salmon','THE SKILL','install free')+head('just install this {free skill}',94,'#97533C')+S.s4(),
+5:()=>chrome('paper','INTAKE','3 / 3 answers','var(--gr)')+head('it asks a couple quick {questions}',92)+S.s5(),
+6:()=>chrome('paper','THE SCAN','searching')+head('every {data broker} that lists you',92)+S.s6(),
+7:()=>chrome('paper','FILING','request filed','var(--gr)')+head('it opens their {removal} forms',92)+S.s7(),
+8:()=>chrome('paper','THE LAW','clock 45 days')+head('legal request, {45-day} deadline',90)+S.s8(),
+9:()=>chrome('paper','VERIFY','12 gone','var(--gr)')+head('checks that your listing is {really gone}',86)+S.s9(),
+10:()=>chrome('paper','RECHECK','every 7 days','var(--gr)')+head('then checks back {every week}',94)+S.s10(),
+11:()=>chrome('paper','COMMENT','link ready','var(--gr)')+head("comment {erase} and I'll send the [link]",88)+S.s11(),
+// whip-pan mid-transition 6 → 7: chrome + headline hold, the stage smears sideways
+12:()=>chrome('paper','THE SCAN','searching')+head('<span style="filter:blur(9px);opacity:.55">every data broker</span>',92)
+  +`<div class="a" style="inset:0;filter:url(#mb)"><div class="a" style="inset:0;transform:translateX(-420px)">${S.s6()}</div><div class="a" style="inset:0;transform:translateX(360px)">${S.s7()}</div></div>`,
+};
+const id=new URLSearchParams(location.search).get('f')||'1';
+document.getElementById('root').innerHTML=`<div class="f">${F[id]()}</div>`;
+document.fonts.ready.then(()=>{const h=document.querySelector('.hl');if(!h)return;let z=+h.dataset.s;while(h.offsetHeight>z*1.14*2+12&&z>60){z-=4;h.style.fontSize=z+'px'}});
+</script></body></html>

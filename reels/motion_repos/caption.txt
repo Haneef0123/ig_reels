@@ -1,0 +1,12 @@
+Twenty free GitHub repos just turned Claude into a motion studio — but you only need four.
+
+1. HyperFrames (heygen-com/hyperframes, 87.6K stars, Apache-2.0): Claude writes the animation as plain HTML and it renders straight to video. No timeline, no keyframes.
+2. GSAP skills (greensock/gsap-skills): the official skills from GreenSock. They teach your agent proper easing and timelines, so the motion stops looking robotic.
+3. Blender MCP (ahujasid/mcp-for-blender): Claude drives Blender. Ask for a 3D scene and it builds it.
+4. Video Shotcraft (Vincentwei1021/video-shotcraft): cinematic product promos straight from Claude Code or Codex — and you can still edit every shot.
+
+The honest caveats: GSAP is free but not open source; Blender MCP is not affiliated with the Blender Foundation; and a few of the 20 generate Remotion code, which is free for individuals and teams of 3 or fewer.
+
+Comment "STUDIO" and I'll send you all 20.
+
+#claudecode #motiondesign #aitools #creativecoding #buildinpublic #motiongraphics

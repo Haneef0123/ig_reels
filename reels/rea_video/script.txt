@@ -1,0 +1,13 @@
+Reverse engineer any video.
+Shot by shot.
+Completely free.
+It's called REA video.
+Give it a clip,
+and it cuts the video into shots,
+then tells you if each one was filmed, AI-generated, or built in code.
+Every caption and its timing, every cut, the BPM, every sound effect.
+And for every shot, a prompt to recreate it.
+At the end you get a remake plan:
+what to film, what to generate, what to code.
+Then it remakes it with your elements swapped in.
+Comment reverse and I'll send you the link.

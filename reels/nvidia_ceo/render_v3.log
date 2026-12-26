@@ -1,0 +1,17 @@
++                    out/nvidia_ceo_v3_cat.mp4 22.3 MB
+stream|width=1080|height=1920|r_frame_rate=30/1|nb_frames=968| format|duration=32.300000
+loudness -14.0 LUFS, true peak -1.3 dBFS -> reels/nvidia_ceo/reel_nvidia_ceo_v3_cat.mp4
+---- whisper cat
+MISSING (in script, not heard): Nvidia's multi-trillion-dollar key-person ten
+EXTRA (heard, not in script): NVIDIA % % multi -trillion dollar key person 10
+LOW CONFIDENCE: NVIDIA(0.11) Comment(0.06) backup(0.09)
+words: script 117 · heard 122
++                    out/nvidia_ceo_v3_ttb.mp4 22.4 MB
+stream|width=1080|height=1920|r_frame_rate=30/1|nb_frames=968| format|duration=32.300000
+loudness -14.0 LUFS, true peak -1.4 dBFS -> reels/nvidia_ceo/reel_nvidia_ceo_v3_ttb.mp4
+---- whisper ttb
+MISSING (in script, not heard): multi-trillion-dollar key-person ten
+EXTRA (heard, not in script): % % multi -trillion dollar key person 10
+LOW CONFIDENCE: Nvidia's(0.19) Comment(0.08) backup(0.18)
+words: script 117 · heard 122
+FINISHED

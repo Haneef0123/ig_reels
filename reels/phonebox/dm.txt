@@ -1,0 +1,16 @@
+PHONE → link sent
+
+Hey! Here's the project from the reel:
+
+PhoneBox — turn an old Android phone into a desk panel for your computer.
+https://github.com/ersinkoc/phonebox
+
+- Free and open source (MIT)
+- Windows / macOS / Linux agent + Android 5+
+- USB, or Wi-Fi after a one-time pairing
+- No account, no PhoneBox cloud
+- Shows CPU, now playing, weather, your Claude Code sessions (also Codex, Cursor, OpenCode)
+- Buzzes when Claude needs you; tracks Claude limits with a burn-rate forecast
+- Dozens of widgets
+
+Made by Ersin Koç. Not my project — I just think it's a great use for the phone in your drawer.

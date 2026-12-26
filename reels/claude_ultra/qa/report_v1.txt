@@ -1,0 +1,13 @@
+reels/claude_ultra/reel_claude_ultra_v1.mp4
+693 frames, 23.10 s at 30 fps, 1080x1920
+
+9 flagged frames
+  frame    10  t=  0.33s  frozen (identical to previous)  (0.05)
+  frame   413  t= 13.77s  frozen (identical to previous)  (0.05)
+  frame   414  t= 13.80s  frozen (identical to previous)  (0.05)
+  frame   417  t= 13.90s  frozen (identical to previous)  (0.05)
+  frame   423  t= 14.10s  hard cut / flash  (43.12)
+  frame   454  t= 15.13s  hard cut / flash  (118.67)
+  frame   468  t= 15.60s  frozen (identical to previous)  (0.05)
+  frame   470  t= 15.67s  frozen (identical to previous)  (0.05)
+  frame   693  t= 23.10s  frozen (identical to previous)  (0.02)

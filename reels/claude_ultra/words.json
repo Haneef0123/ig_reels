@@ -1,0 +1,416 @@
+[
+{
+"w": "Anthropic",
+"start": 0.32,
+"end": 0.64,
+"phrase": 0
+},
+{
+"w": "is",
+"start": 0.74,
+"end": 0.9,
+"phrase": 0
+},
+{
+"w": "giving",
+"start": 0.9,
+"end": 1.16,
+"phrase": 0
+},
+{
+"w": "away",
+"start": 1.16,
+"end": 1.42,
+"phrase": 0
+},
+{
+"w": "six",
+"start": 1.42,
+"end": 1.82,
+"phrase": 0
+},
+{
+"w": "months",
+"start": 1.82,
+"end": 2.1,
+"phrase": 0
+},
+{
+"w": "of",
+"start": 2.1,
+"end": 2.48,
+"phrase": 0
+},
+{
+"w": "Claude",
+"start": 2.48,
+"end": 2.68,
+"phrase": 0
+},
+{
+"w": "Ultra,",
+"start": 2.68,
+"end": 3.1,
+"phrase": 0
+},
+{
+"w": "completely",
+"start": 3.64,
+"end": 3.92,
+"phrase": 0
+},
+{
+"w": "free,",
+"start": 3.92,
+"end": 4.16,
+"phrase": 0
+},
+{
+"w": "and",
+"start": 4.44,
+"end": 4.58,
+"phrase": 0
+},
+{
+"w": "somehow",
+"start": 4.58,
+"end": 5.0,
+"phrase": 0
+},
+{
+"w": "nobody's",
+"start": 5.26,
+"end": 5.72,
+"phrase": 0
+},
+{
+"w": "talking",
+"start": 5.72,
+"end": 5.94,
+"phrase": 0
+},
+{
+"w": "about",
+"start": 5.94,
+"end": 6.28,
+"phrase": 0
+},
+{
+"w": "it.",
+"start": 6.28,
+"end": 6.44,
+"phrase": 0
+},
+{
+"w": "That's",
+"start": 6.54,
+"end": 6.82,
+"phrase": 1
+},
+{
+"w": "their",
+"start": 6.82,
+"end": 6.96,
+"phrase": 1
+},
+{
+"w": "top",
+"start": 6.96,
+"end": 7.16,
+"phrase": 1
+},
+{
+"w": "plan,",
+"start": 7.16,
+"end": 7.5,
+"phrase": 1
+},
+{
+"w": "the",
+"start": 7.76,
+"end": 7.86,
+"phrase": 1
+},
+{
+"w": "most",
+"start": 7.86,
+"end": 8.16,
+"phrase": 1
+},
+{
+"w": "usage",
+"start": 8.16,
+"end": 8.58,
+"phrase": 1
+},
+{
+"w": "you",
+"start": 8.58,
+"end": 8.9,
+"phrase": 1
+},
+{
+"w": "can",
+"start": 8.9,
+"end": 9.04,
+"phrase": 1
+},
+{
+"w": "get",
+"start": 9.04,
+"end": 9.24,
+"phrase": 1
+},
+{
+"w": "on",
+"start": 9.24,
+"end": 9.42,
+"phrase": 1
+},
+{
+"w": "Claude.",
+"start": 9.42,
+"end": 9.72,
+"phrase": 1
+},
+{
+"w": "Way",
+"start": 10.0,
+"end": 10.26,
+"phrase": 2
+},
+{
+"w": "more",
+"start": 10.26,
+"end": 10.44,
+"phrase": 2
+},
+{
+"w": "messages,",
+"start": 10.44,
+"end": 10.78,
+"phrase": 2
+},
+{
+"w": "way",
+"start": 11.18,
+"end": 11.34,
+"phrase": 2
+},
+{
+"w": "more",
+"start": 11.34,
+"end": 11.56,
+"phrase": 2
+},
+{
+"w": "coding,",
+"start": 11.56,
+"end": 11.84,
+"phrase": 2
+},
+{
+"w": "and",
+"start": 12.14,
+"end": 12.24,
+"phrase": 2
+},
+{
+"w": "you'll",
+"start": 12.24,
+"end": 12.48,
+"phrase": 2
+},
+{
+"w": "hit",
+"start": 12.48,
+"end": 12.62,
+"phrase": 2
+},
+{
+"w": "limits",
+"start": 12.62,
+"end": 12.98,
+"phrase": 2
+},
+{
+"w": "way",
+"start": 13.34,
+"end": 13.4,
+"phrase": 2
+},
+{
+"w": "less.",
+"start": 13.4,
+"end": 13.66,
+"phrase": 2
+},
+{
+"w": "And",
+"start": 14.02,
+"end": 14.16,
+"phrase": 3
+},
+{
+"w": "there's",
+"start": 14.16,
+"end": 14.32,
+"phrase": 3
+},
+{
+"w": "a",
+"start": 14.32,
+"end": 14.46,
+"phrase": 3
+},
+{
+"w": "simple",
+"start": 14.46,
+"end": 14.68,
+"phrase": 3
+},
+{
+"w": "way",
+"start": 14.68,
+"end": 14.92,
+"phrase": 3
+},
+{
+"w": "to",
+"start": 14.92,
+"end": 15.06,
+"phrase": 3
+},
+{
+"w": "get",
+"start": 15.06,
+"end": 15.2,
+"phrase": 3
+},
+{
+"w": "it.",
+"start": 15.2,
+"end": 15.34,
+"phrase": 3
+},
+{
+"w": "Comment",
+"start": 15.46,
+"end": 15.74,
+"phrase": 4
+},
+{
+"w": "free",
+"start": 15.74,
+"end": 16.06,
+"phrase": 4
+},
+{
+"w": "and",
+"start": 16.06,
+"end": 16.28,
+"phrase": 4
+},
+{
+"w": "I'll",
+"start": 16.28,
+"end": 16.46,
+"phrase": 4
+},
+{
+"w": "send",
+"start": 16.46,
+"end": 16.62,
+"phrase": 4
+},
+{
+"w": "you",
+"start": 16.62,
+"end": 16.78,
+"phrase": 4
+},
+{
+"w": "the",
+"start": 16.78,
+"end": 16.88,
+"phrase": 4
+},
+{
+"w": "link.",
+"start": 16.88,
+"end": 17.08,
+"phrase": 4
+},
+{
+"w": "By",
+"start": 17.36,
+"end": 17.48,
+"phrase": 5
+},
+{
+"w": "the",
+"start": 17.48,
+"end": 17.6,
+"phrase": 5
+},
+{
+"w": "way,",
+"start": 17.6,
+"end": 17.78,
+"phrase": 5
+},
+{
+"w": "follow",
+"start": 17.94,
+"end": 18.26,
+"phrase": 5
+},
+{
+"w": "this",
+"start": 18.26,
+"end": 18.46,
+"phrase": 5
+},
+{
+"w": "account",
+"start": 18.46,
+"end": 18.74,
+"phrase": 5
+},
+{
+"w": "for",
+"start": 18.74,
+"end": 19.0,
+"phrase": 5
+},
+{
+"w": "useful",
+"start": 19.0,
+"end": 19.32,
+"phrase": 5
+},
+{
+"w": "AI",
+"start": 19.32,
+"end": 19.76,
+"phrase": 5
+},
+{
+"w": "stuff",
+"start": 19.76,
+"end": 20.04,
+"phrase": 5
+},
+{
+"w": "every",
+"start": 20.04,
+"end": 20.46,
+"phrase": 5
+},
+{
+"w": "day.",
+"start": 20.46,
+"end": 20.68,
+"phrase": 5
+}
+]

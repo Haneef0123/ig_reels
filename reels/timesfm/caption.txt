@@ -1,0 +1,9 @@
+Google built a model that predicts the future of your numbers.
+
+TimesFM reads a time series like ChatGPT reads a sentence — it guesses what comes next. Sales, inventory, traffic, electricity demand. Trained on 100B real-world data points (v1), and it runs inside BigQuery — and in Sheets through BigQuery.
+
+Comment "FUTURE" and I'll send you the repo.
+
+Not affiliated with Google. Recreated demo.
+
+#aitools #google #timesfm #datascience #forecasting #bigquery #googlesheets #machinelearning #ai #techtok

@@ -1,0 +1,62 @@
+{
+ "name": "claude_wifi",
+ "keyword": "WIFI",
+ "composition": "ClaudeWifi",
+ "format": "9:16",
+ "size": "1080x1920",
+ "fps": 30,
+ "look": "haneefbuilds theme (skill haneefbuilds-reel)",
+ "voice": {
+  "engine": "voicestudio",
+  "profile_id": "4aacc994",
+  "name": "Haneef Shaik",
+  "seed": 7,
+  "take": "voice/take_s7.wav",
+  "duration_s": 53.71,
+  "words": 172,
+  "note": "seeds 21 (52.91 s) and 42 (49.39 s) rejected; take_s7 is the aligned take"
+ },
+ "music": "Kraft Twerk (Arulo, 117.5 BPM) bed cut by reels/claude_wifi/music/make_bed.py: bar-aligned slice, music break 1.10 s before the keyword, beat return on the slam at 51.84 s, vol 0.42 with speech ducking",
+ "decisions": [
+  "owner 2026-11-23: reference script verbatim (172 words), all 17 beats, house look, no mascot, ~55-60 s",
+  "owner: keep the reference's own numbers verbatim (10 times faster, 23 fixes, literally doubled, two devices); no extra qualifier tags beyond the standard footer, the 23/10x cards' 'my run · example data' and the prompt cards' 'recreated · not a real chat'",
+  "reference: 720x1280, 30 fps, 60.07 s, 1802 frames; script, beat order and keyword WIFI reused; palette/mascot/karaoke caption/handle dropped",
+  "facts: no Anthropic Wi-Fi/router feature or launch (facts.md #1); Claude Code desktop Code tab is real but paid-plan only; the human types the router password; blocking is MAC-based and conditional; only documented result 90->292 Mbps on a 300 Mbps plan",
+  "known unqualified claims kept by owner decision: the hook 'Claude can now fix your slow Wi-Fi' and the $0 / 'for absolutely free' sticker (facts.md #1, recorded risk)",
+  "keyword WIFI, link 'step-by-step guide', end footer '● recreated demo · not affiliated with Anthropic'",
+  "the 2x beat shows no before/after bar: a doubling cannot be shown with 9->94 (removed 2026-11-23)"
+ ],
+ "outputs": {
+  "file": "reels/claude_wifi/reel_claude_wifi_v9.mp4",
+  "master": "remotion/out/claude_wifi_final.mp4",
+  "contact_sheet": "reels/claude_wifi/contact_sheet_v9.png",
+  "style_board": "reels/claude_wifi/style_frames/board.png",
+  "caption": "reels/claude_wifi/caption.txt",
+  "frames": 1680,
+  "duration_s": 56.1,
+  "lufs": -14.0,
+  "true_peak_dbfs": -1.1,
+  "render": "cd remotion && npx remotion render ClaudeWifi out/claude_wifi_final.mp4 --codec=h264 --crf=16 --concurrency=8 --port=3417",
+  "export": "$PY .claude/skills/haneefbuilds-reel/scripts/export_ig.py remotion/out/claude_wifi_final.mp4 reels/claude_wifi/reel_claude_wifi_v9.mp4",
+  "qa": "$PY reels/claude_wifi/qa/qa_frames.py <file> reels/claude_wifi/qa/run_v3 --every 2 --cols 15",
+  "covers": {
+   "folder": "reels/claude_wifi/cover",
+   "board": "reels/claude_wifi/cover/board.png",
+   "options": {
+    "A": "paper · hook (headline + 9→94 Mbps card)",
+    "B": "salmon · 10× faster · $0",
+    "C": "dark · 23 fixes · 23/23 approved"
+   },
+   "sizes": "1080x1920 (reels cover) + 1080x1350 (profile-grid 4:5 crop, message inside y 285-1635)",
+   "pick": "B — salmon 10× faster (owner, 2026-12-11)",
+   "file": "reels/claude_wifi/cover/cover.png",
+   "file_4x5": "reels/claude_wifi/cover/cover_4x5.png",
+   "source": "reels/claude_wifi/cover/covers.html?c=B (Chrome headless 1080x1920)",
+   "others": {
+    "A": "cover/cover_A.png (+ _4x5)",
+    "C": "cover/cover_C.png (+ _4x5)",
+    "board": "cover/board.png"
+   }
+  }
+ }
+}

@@ -1,0 +1,4 @@
+Most people still type the same prompt five times and hope for a better answer.
+There is a free repo that fixes that in one line.
+It benchmarks 50+ models and picks the one that is actually good at your task.
+Comment BENCH and I'll send you the repo.

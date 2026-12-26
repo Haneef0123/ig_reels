@@ -1,0 +1,7 @@
+Nvidia's CEO was out for 11 days. The stock fell 28%, then jumped as much as 37% when he came back.
+
+That's key-person risk. If you're out for a week, does your project still run?
+
+Comment "BACKUP" and I'll send you the starter code.
+
+#nvidia #aitools #buildinpublic

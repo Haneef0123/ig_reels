@@ -1,0 +1,73 @@
+<!doctype html>
+<!-- Three covers for reel video_effects, all in the house palette. ?v=1 paper · ?v=2 dark · ?v=3 salmon.
+     1080x1920, message inside the 4:5 centre (y 285-1635). The 12 tiles are real frames from the finished reel. -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Jakarta;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/PlusJakartaSans.ttf");font-weight:200 800}
+@font-face{font-family:GMono;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/GeistMonoVar.ttf")}
+@font-face{font-family:InterH;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/InterTight-400.ttf")}
+:root{--ink:#1A1A1E;--sub:#6E6B64;--pk:#F4A884;--pkl:#E0875F;--pki:#C8693F;--pkd:#97533C;--cream:#F5EFEA}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:Jakarta,sans-serif;color:var(--ink)}
+.a{position:absolute}
+.mono{font-family:GMono,monospace}
+.tiles{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.tiles img{width:250px;height:185px;object-fit:cover;border-radius:12px}
+</style></head><body>
+<div id="root"></div>
+<script>
+const T = (n) => `file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/reels/video_effects/cover/tiles/t${String(n).padStart(2,"0")}.png`;
+const GRAIN = `url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .47  0 0 0 0 .44  0 0 0 .4 0'/></filter><rect width='260' height='260' filter='url(%23n)'/></svg>")`;
+const mosaic = (shadow) => `<div class="a tiles" style="left:0;right:0;top:952px">
+  ${Array.from({length:12},(_,i)=>`<img src="${T(i+1)}" style="box-shadow:${shadow}">`).join("")}
+</div>`;
+const corners = (o=-14)=>`<i style="position:absolute;left:${o}px;top:${o}px;width:22px;height:22px;background:#1A1A1E;border-radius:3px"></i>
+<i style="position:absolute;right:${o}px;top:${o}px;width:22px;height:22px;background:#1A1A1E;border-radius:3px"></i>
+<i style="position:absolute;left:${o}px;bottom:${o}px;width:22px;height:22px;background:#1A1A1E;border-radius:3px"></i>
+<i style="position:absolute;right:${o}px;bottom:${o}px;width:22px;height:22px;background:#1A1A1E;border-radius:3px"></i>`;
+
+const V = {
+  1: () => `
+  <div class="a" style="inset:0;background:linear-gradient(176deg,#E9E7E3,#D9D6D0)"></div>
+  <div class="a" style="inset:0;background-image:linear-gradient(rgba(20,20,22,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(20,20,22,.06) 1px,transparent 1px);background-size:64px 64px"></div>
+  <div class="a" style="left:-200px;top:300px;width:1480px;height:1200px;background:radial-gradient(closest-side,rgba(240,190,160,.38),rgba(240,190,160,0))"></div>
+  <div class="a" style="inset:0;opacity:.22;mix-blend-mode:multiply;background-image:${GRAIN}"></div>
+  <div class="a mono" style="left:0;right:0;top:306px;text-align:center;font-size:25px;letter-spacing:.45em;color:#8A8780">HANEEFBUILDS.AI</div>
+  <!-- the number on a salmon slab, like a selection -->
+  <div class="a" style="left:250px;top:392px;width:580px;height:330px;background:#F4A884;border:3px solid #E0875F;border-radius:26px;transform:rotate(-1.5deg);box-shadow:0 30px 60px -26px rgba(151,83,60,.6)">
+    ${corners()}
+    <div style="position:absolute;inset:0;display:grid;place-items:center;font-weight:800;font-size:286px;line-height:1;letter-spacing:-.07em;color:#1A1A1E">12</div>
+  </div>
+  <div class="a" style="left:0;right:0;top:740px;text-align:center;font-weight:800;font-size:122px;line-height:1;letter-spacing:-.05em">video effects</div>
+  <div class="a mono" style="left:0;right:0;top:884px;text-align:center;font-size:29px;letter-spacing:.16em;color:#6E6B64">NO FOOTAGE · ALL IN CODE</div>
+  ${mosaic("0 8px 18px -8px rgba(70,58,46,.45)")}
+  <div class="a mono" style="left:0;right:0;top:1596px;text-align:center;font-size:24px;color:#8A8780">● recreated demo · not affiliated with Anthropic</div>`,
+
+  2: () => `
+  <div class="a" style="inset:0;background:radial-gradient(80% 55% at 50% 40%,#3B332E,#2C2724 55%,#1F1B19 100%)"></div>
+  <div class="a" style="inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:64px 64px"></div>
+  <div class="a" style="inset:0;opacity:.22;mix-blend-mode:screen;background-image:${GRAIN}"></div>
+  <div class="a mono" style="left:0;right:0;top:330px;text-align:center;font-size:25px;letter-spacing:.45em;color:#9A948B">HANEEFBUILDS.AI</div>
+  <div class="a" style="left:0;right:0;top:372px;text-align:center;font-weight:800;font-size:400px;line-height:.82;letter-spacing:-.075em;color:#F5EFEA">12</div>
+  <div class="a" style="left:0;right:0;top:744px;text-align:center;font-weight:800;font-size:122px;line-height:1;letter-spacing:-.05em;color:#F5EFEA">video effects</div>
+  <div class="a" style="left:390px;top:884px;width:300px;height:5px;background:#F4A884"></div>
+  <div class="a mono" style="left:0;right:0;top:908px;text-align:center;font-size:29px;letter-spacing:.16em;color:#F4A884">NO FOOTAGE · ALL IN CODE</div>
+  ${mosaic("0 10px 22px -10px rgba(0,0,0,.8)")}
+  <div class="a mono" style="left:0;right:0;top:1596px;text-align:center;font-size:24px;color:#8A8780">● recreated demo · not affiliated with Anthropic</div>`,
+
+  3: () => `
+  <div class="a" style="inset:0;background:radial-gradient(90% 60% at 50% 42%,#F7B896,#F4A884 45%,#E48F69 100%)"></div>
+  <div class="a" style="inset:0;background-image:linear-gradient(rgba(120,50,20,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(120,50,20,.10) 1px,transparent 1px);background-size:64px 64px"></div>
+  <div class="a" style="left:-200px;top:300px;width:1480px;height:1200px;background:radial-gradient(closest-side,rgba(255,225,205,.45),rgba(255,225,205,0))"></div>
+  <div class="a" style="inset:0;opacity:.26;mix-blend-mode:multiply;background-image:${GRAIN}"></div>
+  <div class="a mono" style="left:0;right:0;top:330px;text-align:center;font-size:25px;letter-spacing:.45em;color:#7d4430">HANEEFBUILDS.AI</div>
+  <div class="a" style="left:0;right:0;top:368px;text-align:center;font-weight:800;font-size:360px;line-height:.82;letter-spacing:-.075em;color:#1A1A1E">12</div>
+  <div class="a" style="left:0;right:0;top:706px;text-align:center;font-weight:800;font-size:122px;line-height:1;letter-spacing:-.05em;color:#1A1A1E">video effects</div>
+  <div class="a mono" style="left:0;right:0;top:862px;text-align:center;font-size:29px;letter-spacing:.16em;color:#7d4430">NO FOOTAGE · ALL IN CODE</div>
+  ${mosaic("0 6px 16px -8px rgba(120,50,20,.5)")}
+  <div class="a mono" style="left:0;right:0;top:1596px;text-align:center;font-size:24px;color:#7d4430;opacity:.85">● recreated demo · not affiliated with Anthropic</div>`,
+};
+const v = new URLSearchParams(location.search).get("v") || "1";
+document.getElementById("root").innerHTML = V[v]();
+</script>
+</body></html>

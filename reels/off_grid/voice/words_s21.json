@@ -1,0 +1,536 @@
+[
+{
+"w": "You",
+"start": 0.0,
+"end": 0.06,
+"phrase": 0
+},
+{
+"w": "can",
+"start": 0.06,
+"end": 0.16,
+"phrase": 0
+},
+{
+"w": "now",
+"start": 0.16,
+"end": 0.38,
+"phrase": 0
+},
+{
+"w": "run",
+"start": 0.38,
+"end": 0.6,
+"phrase": 0
+},
+{
+"w": "uncensored",
+"start": 0.6,
+"end": 1.3,
+"phrase": 0
+},
+{
+"w": "AI",
+"start": 1.3,
+"end": 1.54,
+"phrase": 0
+},
+{
+"w": "on",
+"start": 1.54,
+"end": 1.84,
+"phrase": 0
+},
+{
+"w": "your",
+"start": 1.84,
+"end": 2.02,
+"phrase": 0
+},
+{
+"w": "phone.",
+"start": 2.02,
+"end": 2.26,
+"phrase": 0
+},
+{
+"w": "No",
+"start": 2.56,
+"end": 2.68,
+"phrase": 1
+},
+{
+"w": "internet,",
+"start": 2.68,
+"end": 2.94,
+"phrase": 1
+},
+{
+"w": "no",
+"start": 3.28,
+"end": 3.36,
+"phrase": 1
+},
+{
+"w": "account,",
+"start": 3.36,
+"end": 3.66,
+"phrase": 1
+},
+{
+"w": "and",
+"start": 3.92,
+"end": 4.0,
+"phrase": 1
+},
+{
+"w": "it's",
+"start": 4.0,
+"end": 4.16,
+"phrase": 1
+},
+{
+"w": "free.",
+"start": 4.16,
+"end": 4.36,
+"phrase": 1
+},
+{
+"w": "It's",
+"start": 4.66,
+"end": 4.76,
+"phrase": 2
+},
+{
+"w": "called",
+"start": 4.76,
+"end": 4.92,
+"phrase": 2
+},
+{
+"w": "Off",
+"start": 4.92,
+"end": 5.22,
+"phrase": 2
+},
+{
+"w": "Grid",
+"start": 5.22,
+"end": 5.42,
+"phrase": 2
+},
+{
+"w": "AI,",
+"start": 5.42,
+"end": 5.74,
+"phrase": 2
+},
+{
+"w": "and",
+"start": 6.08,
+"end": 6.12,
+"phrase": 3
+},
+{
+"w": "the",
+"start": 6.12,
+"end": 6.22,
+"phrase": 3
+},
+{
+"w": "whole",
+"start": 6.22,
+"end": 6.42,
+"phrase": 3
+},
+{
+"w": "thing",
+"start": 6.42,
+"end": 6.62,
+"phrase": 3
+},
+{
+"w": "is",
+"start": 6.62,
+"end": 6.84,
+"phrase": 3
+},
+{
+"w": "open",
+"start": 6.84,
+"end": 7.1,
+"phrase": 3
+},
+{
+"w": "source",
+"start": 7.1,
+"end": 7.3,
+"phrase": 3
+},
+{
+"w": "on",
+"start": 7.3,
+"end": 7.5,
+"phrase": 3
+},
+{
+"w": "GitHub.",
+"start": 7.5,
+"end": 7.66,
+"phrase": 3
+},
+{
+"w": "You",
+"start": 8.0,
+"end": 8.08,
+"phrase": 4
+},
+{
+"w": "install",
+"start": 8.08,
+"end": 8.44,
+"phrase": 4
+},
+{
+"w": "it,",
+"start": 8.44,
+"end": 8.66,
+"phrase": 4
+},
+{
+"w": "and",
+"start": 8.66,
+"end": 8.8,
+"phrase": 4
+},
+{
+"w": "it",
+"start": 8.8,
+"end": 8.9,
+"phrase": 4
+},
+{
+"w": "checks",
+"start": 8.9,
+"end": 9.12,
+"phrase": 4
+},
+{
+"w": "what",
+"start": 9.12,
+"end": 9.32,
+"phrase": 4
+},
+{
+"w": "your",
+"start": 9.32,
+"end": 9.44,
+"phrase": 4
+},
+{
+"w": "phone",
+"start": 9.44,
+"end": 9.62,
+"phrase": 4
+},
+{
+"w": "can",
+"start": 9.62,
+"end": 9.82,
+"phrase": 4
+},
+{
+"w": "actually",
+"start": 9.82,
+"end": 10.2,
+"phrase": 4
+},
+{
+"w": "run,",
+"start": 10.2,
+"end": 10.5,
+"phrase": 4
+},
+{
+"w": "then",
+"start": 10.7,
+"end": 10.86,
+"phrase": 5
+},
+{
+"w": "sets",
+"start": 10.86,
+"end": 11.2,
+"phrase": 5
+},
+{
+"w": "the",
+"start": 11.2,
+"end": 11.44,
+"phrase": 5
+},
+{
+"w": "whole",
+"start": 11.44,
+"end": 11.6,
+"phrase": 5
+},
+{
+"w": "thing",
+"start": 11.6,
+"end": 11.82,
+"phrase": 5
+},
+{
+"w": "up",
+"start": 11.82,
+"end": 11.98,
+"phrase": 5
+},
+{
+"w": "for",
+"start": 11.98,
+"end": 12.18,
+"phrase": 5
+},
+{
+"w": "you.",
+"start": 12.18,
+"end": 12.34,
+"phrase": 5
+},
+{
+"w": "Then",
+"start": 12.52,
+"end": 12.64,
+"phrase": 6
+},
+{
+"w": "download",
+"start": 12.64,
+"end": 13.04,
+"phrase": 6
+},
+{
+"w": "any",
+"start": 13.04,
+"end": 13.36,
+"phrase": 6
+},
+{
+"w": "model",
+"start": 13.36,
+"end": 13.64,
+"phrase": 6
+},
+{
+"w": "you",
+"start": 13.64,
+"end": 13.9,
+"phrase": 6
+},
+{
+"w": "want.",
+"start": 13.9,
+"end": 14.14,
+"phrase": 6
+},
+{
+"w": "Open",
+"start": 14.3,
+"end": 14.48,
+"phrase": 7
+},
+{
+"w": "source,",
+"start": 14.48,
+"end": 14.78,
+"phrase": 7
+},
+{
+"w": "unrestricted,",
+"start": 14.98,
+"end": 15.36,
+"phrase": 7
+},
+{
+"w": "whatever",
+"start": 15.62,
+"end": 15.76,
+"phrase": 7
+},
+{
+"w": "you",
+"start": 15.76,
+"end": 16.02,
+"phrase": 7
+},
+{
+"w": "like.",
+"start": 16.02,
+"end": 16.26,
+"phrase": 7
+},
+{
+"w": "Then",
+"start": 16.38,
+"end": 16.6,
+"phrase": 8
+},
+{
+"w": "chat",
+"start": 16.6,
+"end": 16.94,
+"phrase": 8
+},
+{
+"w": "with",
+"start": 16.94,
+"end": 17.18,
+"phrase": 8
+},
+{
+"w": "it",
+"start": 17.18,
+"end": 17.34,
+"phrase": 8
+},
+{
+"w": "with",
+"start": 17.34,
+"end": 17.48,
+"phrase": 8
+},
+{
+"w": "the",
+"start": 17.48,
+"end": 17.62,
+"phrase": 8
+},
+{
+"w": "internet",
+"start": 17.62,
+"end": 17.92,
+"phrase": 8
+},
+{
+"w": "completely",
+"start": 17.92,
+"end": 18.32,
+"phrase": 8
+},
+{
+"w": "off.",
+"start": 18.32,
+"end": 18.64,
+"phrase": 8
+},
+{
+"w": "It",
+"start": 18.8,
+"end": 18.88,
+"phrase": 9
+},
+{
+"w": "even",
+"start": 18.88,
+"end": 19.08,
+"phrase": 9
+},
+{
+"w": "generates",
+"start": 19.08,
+"end": 19.58,
+"phrase": 9
+},
+{
+"w": "AI",
+"start": 19.58,
+"end": 19.92,
+"phrase": 9
+},
+{
+"w": "images",
+"start": 19.92,
+"end": 20.28,
+"phrase": 9
+},
+{
+"w": "right",
+"start": 20.28,
+"end": 20.56,
+"phrase": 9
+},
+{
+"w": "on",
+"start": 20.56,
+"end": 20.72,
+"phrase": 9
+},
+{
+"w": "your",
+"start": 20.72,
+"end": 20.86,
+"phrase": 9
+},
+{
+"w": "phone.",
+"start": 20.86,
+"end": 21.12,
+"phrase": 9
+},
+{
+"w": "So",
+"start": 21.46,
+"end": 21.52,
+"phrase": 10
+},
+{
+"w": "comment",
+"start": 21.62,
+"end": 21.9,
+"phrase": 10
+},
+{
+"w": "phone,",
+"start": 21.9,
+"end": 22.2,
+"phrase": 10
+},
+{
+"w": "and",
+"start": 22.38,
+"end": 22.5,
+"phrase": 10
+},
+{
+"w": "I'll",
+"start": 22.5,
+"end": 22.64,
+"phrase": 10
+},
+{
+"w": "send",
+"start": 22.64,
+"end": 22.82,
+"phrase": 10
+},
+{
+"w": "you",
+"start": 22.82,
+"end": 22.98,
+"phrase": 10
+},
+{
+"w": "the",
+"start": 22.98,
+"end": 23.08,
+"phrase": 10
+},
+{
+"w": "repo.",
+"start": 23.08,
+"end": 23.3,
+"phrase": 10
+}
+]

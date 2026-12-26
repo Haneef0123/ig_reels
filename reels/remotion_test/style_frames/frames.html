@@ -1,0 +1,104 @@
+<!doctype html>
+<!-- Style frames v2: haneefbuilds palette/theme (reel_playbook/01_style_guide.md tokens) framed like the McDonald's
+     Remotion reel (camera pushed in, full-bleed beats, motion blur). Render one: frames.html?f=1 … 8. -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Jakarta;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/PlusJakartaSans.ttf");font-weight:200 800}
+@font-face{font-family:GMono;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/GeistMonoVar.ttf")}
+@font-face{font-family:InterH;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/InterTight-400.ttf")}
+:root{--ink:#1A1A1E;--sub:#6E6B64;--lead:#8A8780;--pk:#F4A884;--pkl:#E0875F;--pki:#C8693F;--pkd:#97533C;--gr:#3FB950;--grt:#1E7A36;--dark:#2C2724}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#000}
+.f{position:absolute;inset:0;overflow:hidden;font-family:Jakarta,sans-serif;color:var(--ink)}
+.a{position:absolute}
+.mono{font-family:GMono,monospace}
+.bg-paper{background:linear-gradient(176deg,#E9E7E3,#D9D6D0)}
+.bg-salmon{background:radial-gradient(90% 60% at 50% 45%,#F7B896,#F4A884 45%,#E48F69 100%)}
+.bg-dark{background:radial-gradient(80% 55% at 50% 52%,#3b332e,#2C2724 55%,#1f1b19 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(var(--gl) 1px,transparent 1px),linear-gradient(90deg,var(--gl) 1px,transparent 1px);background-size:64px 64px}
+.glow{position:absolute;left:-200px;top:500px;width:1480px;height:1200px;background:radial-gradient(closest-side,rgba(240,190,160,.38),rgba(240,190,160,0))}
+.grain{position:absolute;inset:0;opacity:.28;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .47  0 0 0 0 .44  0 0 0 .4 0'/></filter><rect width='260' height='260' filter='url(%23n)'/></svg>")}
+.lc{background:#fff;border:2px solid #E2DFDA;border-radius:30px;box-shadow:0 34px 70px -24px rgba(70,58,46,.30),0 10px 24px -8px rgba(70,58,46,.12)}
+.bar{display:flex;align-items:center;height:84px;padding:0 30px;border-bottom:2px solid #EFECE7;position:relative}
+.dots i{display:inline-block;width:18px;height:18px;border-radius:50%;margin-right:10px}
+.bar .t{position:absolute;left:0;right:0;text-align:center;font-size:30px;font-weight:600;color:#3a3833;display:flex;justify-content:center;align-items:center;gap:12px}
+.pill{display:inline-flex;align-items:center;gap:12px;background:#fff;border-radius:40px;padding:12px 26px;font-family:GMono;font-size:26px;box-shadow:0 8px 20px -8px rgba(70,58,46,.25)}
+.dot{width:12px;height:12px;border-radius:50%}
+.tag{display:inline-flex;align-items:center;gap:10px;border-radius:30px;padding:10px 24px;font-family:GMono;font-size:28px}
+.chip{background:var(--pk);border-radius:.2em;padding:0 .14em;color:var(--ink);font-weight:800}
+.box{position:relative;display:inline-block;outline:3px solid var(--pkl);outline-offset:4px;padding:0 .06em;font-weight:800;color:var(--ink);background:rgba(244,168,132,.10)}
+.box i{position:absolute;width:13px;height:13px;background:var(--pkl)}
+.ticks i{position:absolute;width:22px;height:22px;background:var(--pkl);border-radius:3px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><filter id="mb" x="-30%" y="-5%" width="160%" height="110%"><feGaussianBlur stdDeviation="26 0"/></filter></svg>
+<div id="root"></div>
+<script>
+// ---------- shared pieces ----------
+const corner=(o=-10)=>`<i style="left:${o}px;top:${o}px"></i><i style="right:${o}px;top:${o}px"></i><i style="left:${o}px;bottom:${o}px"></i><i style="right:${o}px;bottom:${o}px"></i>`;
+// headline: {chip} [box] — other words are lead grey
+function head(s,size=92,lead='var(--lead)',key='var(--ink)'){
+  const html=s.replace(/\{([^}]+)\}/g,(_,w)=>`<span class="chip">${w}</span>`)
+              .replace(/\[([^\]]+)\]/g,(_,w)=>`<span class="box" style="color:${key}">${w}${corner(-11)}</span>`);
+  return `<div class="a hl" data-s="${size}" style="left:60px;right:60px;top:250px;text-align:center;font-size:${size}px;font-weight:600;line-height:1.14;letter-spacing:-.035em;color:${lead}">${html}</div>`}
+function chrome(theme,tag,pill,pillDot='var(--pk)'){
+  const c={paper:{h:'#8A8780',t:'#6E6B64',gl:'rgba(20,20,22,.06)'},salmon:{h:'#97533C',t:'#7d4430',gl:'rgba(120,50,20,.10)'},dark:{h:'#8A8780',t:'#9a948b',gl:'rgba(255,255,255,.045)'}}[theme];
+  return `<div class="bg-${theme} a" style="inset:0"></div><div class="grid" style="--gl:${c.gl}"></div>${theme==='paper'?'<div class="glow"></div>':''}<div class="grain"></div>
+  <div class="a" style="left:0;right:0;top:192px;text-align:center;font-family:InterH;font-size:24px;letter-spacing:.45em;color:${c.h};opacity:.85">HANEEFBUILDS.AI</div>
+  <div class="a mono" style="left:80px;top:548px;display:flex;align-items:center;gap:14px;font-size:26px;letter-spacing:.12em;color:${c.t}"><span style="width:14px;height:14px;background:${theme==='salmon'?'#97533C':'var(--pk)'}"></span>${tag}</div>
+  <div class="a" style="right:80px;top:530px"><span class="pill"><span class="dot" style="background:${pillDot}"></span>${pill}</span></div>
+  <div class="a mono" style="left:0;right:0;top:1640px;text-align:center;font-size:24px;color:${c.t}">● recreated demo</div>`}
+const bar=(t,icon='')=>`<div class="bar"><span class="dots"><i style="background:#EE9A92"></i><i style="background:#EED38E"></i><i style="background:#CFCBC4"></i></span><div class="t mono">${icon}${t}</div></div>`;
+const av=(t,s=72,bg='linear-gradient(135deg,#F7C3A6,#E48F69)')=>`<span style="display:inline-grid;place-items:center;width:${s}px;height:${s}px;border-radius:50%;background:${bg};font-weight:800;font-size:${s*.36}px;color:#3a1f12;flex:none">${t}</span>`;
+const claude=(s,c='#C8693F')=>{let r='';for(let k=0;k<12;k++)r+=`<rect x="-6" y="-46" width="12" height="${k%2?32:42}" rx="6" fill="${c}" transform="rotate(${k*30})"/>`;return `<svg width="${s}" height="${s}" viewBox="-50 -50 100 100">${r}</svg>`};
+const repoIcon=`<svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#C8693F" stroke-width="2"><path d="M5 4h11a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2z"/><path d="M5 18a2 2 0 0 1 2-2h11"/></svg>`;
+const star=s=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z" fill="#F4A884" stroke="#E0875F" stroke-width="1.2"/></svg>`;
+const green=t=>`<span class="tag" style="background:#E8F5EA;color:var(--grt);border:2px solid #BfE3C6">${t}</span>`;
+const grey=t=>`<span class="tag" style="background:#F2F0EC;color:#5a574f;border:2px solid #E2DFDA">${t}</span>`;
+const CREDIT='@haneefbuilds.ai · not affiliated with Remotion';
+const code=`<div class="mono" style="background:#2C2724;border-radius:22px;padding:28px 32px;font-size:30px;line-height:1.55;color:#E9E2DC;margin-top:30px">
+  <span style="color:#9a948b">// src/Root.tsx</span><br><span style="color:#F4A884">&lt;Composition</span><br>&nbsp;&nbsp;id=<span style="color:#F7C3A6">"RemotionTest"</span><br>&nbsp;&nbsp;fps={30} width={1080} height={1920}<span style="color:#F4A884"> /&gt;</span></div>`;
+const S={
+s1:()=>`<div class="a lc" style="left:40px;top:640px;width:1000px;transform:rotate(-1.6deg) scale(1.02);transform-origin:50% 0">
+  ${bar('github')}
+  <div style="padding:40px 56px 46px">
+   <div class="mono" style="display:flex;align-items:center;gap:14px;font-size:30px;color:#6E6B64">${repoIcon} remotion-dev / <b style="color:#1A1A1E">remotion</b></div>
+   <div style="font-size:96px;font-weight:800;letter-spacing:-.045em;margin-top:18px;line-height:1">Remotion</div>
+   <div style="font-size:36px;color:#6E6B64;margin-top:12px">Make videos programmatically with React.</div>
+   ${code}
+   <div style="display:flex;align-items:baseline;gap:20px;margin-top:30px">${star(70)}<span style="font-size:120px;font-weight:800;letter-spacing:-.05em;line-height:.9">74.6K</span><span style="font-size:38px;color:#6E6B64;font-weight:600">stars</span>
+     <span style="margin-left:auto;font-size:56px;font-weight:800">6.3K <span style="font-size:32px;color:#6E6B64;font-weight:600">forks</span></span></div>
+   <div style="display:flex;gap:16px;margin-top:26px">${grey('React')}${grey('v4.0.545')}${grey('Remotion License')}</div></div></div>`,
+s2:()=>`<div class="a ticks" style="left:60px;top:720px;width:960px;height:440px;border:4px solid #97533C;border-radius:14px">${corner(-13)}
+  <div style="position:absolute;inset:0;display:flex;justify-content:center;align-items:center;font-weight:800;font-size:200px;letter-spacing:-.06em;color:#1A1A1E">Remotion</div></div>
+  <div class="a" style="left:0;right:0;top:1250px;text-align:center"><span class="pill" style="font-size:44px;padding:22px 44px;font-family:Jakarta;font-weight:800">${star(52)} 70K+ stars on GitHub</span></div>
+  <div class="a" style="left:0;right:0;top:1400px;text-align:center"><span class="pill" style="font-size:30px;padding:16px 32px"><span class="dot" style="background:#97533C"></span>npx create-video@latest</span></div>`,
+s3:()=>{const row=(title,who,tag,hi)=>`<div style="display:flex;align-items:center;gap:26px;padding:34px 36px;border-radius:24px;margin-top:22px;${hi?'background:#FCEFE8;border:3px solid #E0875F':'background:#FBF8F4;border:2px solid #EFECE7'}">
+   <div style="flex:1"><div style="font-size:56px;font-weight:800;letter-spacing:-.03em">${title}</div><div class="mono" style="font-size:28px;color:#6E6B64;margin-top:10px;line-height:1.45">${who}</div></div>${tag}</div>`;
+  return `<div class="a lc" style="left:50px;top:650px;width:980px;transform:rotate(1deg)">${bar('LICENSE.md')}
+   <div style="padding:20px 40px 44px">
+   ${row('Free','individuals<br>≤ 3 employees · non-profits',green('✓ free'),false)}
+   ${row('Company licence','for-profit companies<br>with 4+ employees',`<span class="tag" style="background:#F4A884;color:#1A1A1E;font-weight:700">paid</span>`,true)}
+   <div class="mono" style="font-size:24px;color:#8A8780;margin-top:24px">terms per LICENSE.md · Nov 2026</div></div></div>`},
+s4:()=>`<div class="a ticks" style="left:60px;top:650px;width:960px;height:300px;background:#F4A884;border:3px solid #E0875F;border-radius:26px;display:grid;place-items:center;box-shadow:0 30px 60px -24px rgba(151,83,60,.55);transform:rotate(-1.5deg)">${corner(-13)}
+   <span style="font-weight:800;font-size:230px;letter-spacing:-.055em;line-height:1">VIDEO</span></div>
+  <div class="a lc" style="left:90px;top:1000px;width:900px;padding:22px 36px 34px">
+   <div style="width:70px;height:7px;border-radius:4px;background:#E2DFDA;margin:0 auto 18px"></div>
+   <div style="display:flex;align-items:center;gap:16px;font-size:44px;font-weight:800"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1A1A1E" stroke-width="2.4"><path d="M4 5h16v11H9l-5 4z"/></svg>Comments</div>
+   <div style="display:flex;align-items:center;gap:20px;margin-top:20px;background:#FCEFE8;border-left:6px solid #E0875F;border-radius:14px;padding:18px 22px">${av('you',72)}<div><div style="font-size:30px;font-weight:600">@you <span style="color:#C8693F">now</span></div><div style="font-size:46px;font-weight:800;letter-spacing:-.02em">VIDEO</div></div></div>
+   <div style="margin:16px 0 0 110px"><span class="tag" style="background:#FCEFE8;border:2px solid #F2C9B4;color:#97533C;font-family:Jakarta;font-weight:700;font-size:30px">link sent <span style="color:#3FB950">✓</span> <span class="mono" style="font-size:24px;color:#6E6B64;font-weight:400">· remotion-dev/remotion</span></span></div>
+   <div style="display:flex;align-items:center;gap:16px;margin-top:22px">${av('you',64)}<div style="flex:1;border:2px solid #E2DFDA;border-radius:40px;padding:18px 28px;font-size:32px;color:#8A8780">Add a comment…</div>
+    <div style="width:76px;height:76px;border-radius:50%;background:#F4A884;display:grid;place-items:center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1A1A1E" stroke-width="2.8" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></div></div></div>
+  <div class="a mono" style="left:0;right:0;top:1598px;text-align:center;font-size:22px;color:#8A8780">${CREDIT}</div>`,
+};
+const F={
+1:()=>chrome('paper','GITHUB · REPO','v4.0.545')+head('This entire reel was made with {React code.}',92)+S.s1(),
+2:()=>chrome('salmon','THE NAME','70K+ stars')+head("It's called [Remotion,]",96,'#97533C')+S.s2(),
+3:()=>chrome('paper','THE LICENCE','read the terms')+head('but bigger companies need a [licence.]')+S.s3(),
+4:()=>chrome('paper','COMMENT','link ready','var(--gr)')+head("Comment {VIDEO} and I'll send you the [link.]")+S.s4(),
+5:()=>chrome('paper','THE LICENCE','read the terms')+head("It's free for creators and <span style='filter:blur(10px);opacity:.5'>tiny teams,</span>",92)
+  +`<div class="a" style="inset:0;filter:url(#mb)"><div class="a" style="inset:0;transform:translateX(-430px)">${S.s1()}</div><div class="a" style="inset:0;transform:translateX(330px)">${S.s3()}</div></div>`,
+};
+const id=new URLSearchParams(location.search).get('f')||'1';
+document.getElementById('root').innerHTML=`<div class="f">${F[id]()}</div>`;
+document.fonts.ready.then(()=>{const h=document.querySelector('.hl');let z=+h.dataset.s;while(h.offsetHeight>z*1.14*2+12&&z>60){z-=4;h.style.fontSize=z+'px'}});
+</script></body></html>

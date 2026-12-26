@@ -1,0 +1,39 @@
+{
+ "name": "cv_ats",
+ "keyword": "CV",
+ "composition": "CvAts",
+ "format": "9:16",
+ "size": "1080x1920",
+ "fps": 30,
+ "look": "haneefbuilds theme (skill haneefbuilds-reel)",
+ "voice": {
+  "engine": "voicestudio",
+  "profile_id": "4aacc994",
+  "name": "Haneef Shaik",
+  "take": "seed 7 (voicegen/out/cv_ats), 51.9 s"
+ },
+ "music": "Kraft Twerk bed (Mixkit) at 0.30, break 49.14-50.24, return on CV",
+ "decisions": [
+  "2026-12-10 script: owner's script verbatim, except the close: 'It's in my bio' -> 'Comment CV and I'll send it to you' (owner asked for Comment CV instead of link in bio)",
+  "2026-12-10 format: voiceover + animated cards in the haneefbuilds look (no on-camera takes; the script allows voiceover); cutaways are recreated screens",
+  "2026-12-10 style frames approved by owner (reels/cv_ats/style_frames/board.png, v2: Comment CV + 62 -> 87)",
+  "2026-12-10 score: real observed 62 first scan -> 87 after fixes; no example-data tag on the score; keyword chips / gap counts / bullet stay example data",
+  "2026-12-10 TTS: 'C V', 'A T S', 'A I' spelled as letters in tts.txt",
+  "2026-12-10 keyword CV, link label 'ATS checker'",
+  "2026-12-10 cover: B \u00b7 the hook (owner's pick) -> covers/cover.png, cover_1x1.png, cover_4x5.png (composition CvCoverB)"
+ ],
+ "outputs": {
+  "file": "reels/cv_ats/reel_cv_ats_v3.mp4",
+  "master": "remotion/out/cv_ats_v3.mp4",
+  "frames": 1605,
+  "duration_s": 53.6,
+  "lufs": -14.0,
+  "true_peak_dbfs": -1.4,
+  "video": "1080x1920 30/1 H.264 High",
+  "audio": "AAC LC 44.1 kHz stereo",
+  "render": "cd remotion && npx remotion render CvAts out/cv_ats_v3.mp4 --codec=h264 --crf=16 --concurrency=8 --port=3417",
+  "export": "$PY .claude/skills/haneefbuilds-reel/scripts/export_ig.py remotion/out/cv_ats_v3.mp4 reels/cv_ats/reel_cv_ats_v3.mp4",
+  "word_check": "173/173 script words heard in order (no prompt); only number forms / hyphen splits differ; low confidence: Nobody 0.40, 100 0.40, 5 0.48",
+  "cover": "reels/cv_ats/covers/cover.png"
+ }
+}

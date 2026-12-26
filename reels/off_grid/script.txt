@@ -1,0 +1,11 @@
+You can now run uncensored AI on your phone.
+No internet, no account, and it's free.
+It's called Off Grid AI,
+and the whole thing is open source on GitHub.
+You install it, and it checks what your phone can actually run,
+then sets the whole thing up for you.
+Then download any model you want.
+Open source, unrestricted, whatever you like.
+Then chat with it with the internet completely off.
+It even generates AI images right on your phone.
+So comment phone, and I'll send you the repo.

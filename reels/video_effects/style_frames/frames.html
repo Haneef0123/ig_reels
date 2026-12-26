@@ -1,0 +1,259 @@
+<!doctype html>
+<!-- Style frames: "Twelve video effects Claude can create" (reel video_effects) in the haneefbuilds house theme.
+     Render one: frames.html?f=1 … 9. 9 = a mid-whip motion frame. -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Jakarta;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/PlusJakartaSans.ttf");font-weight:200 800}
+@font-face{font-family:GMono;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/GeistMonoVar.ttf")}
+@font-face{font-family:InterH;src:url("file:///Users/haneefshaikh/Documents/haneef_build_ig_video_production/remotion/public/fonts/InterTight-400.ttf")}
+:root{--ink:#1A1A1E;--sub:#6E6B64;--lead:#8A8780;--pk:#F4A884;--pkl:#E0875F;--pki:#C8693F;--pkd:#97533C;--gr:#3FB950;--grt:#1E7A36;--dark:#2C2724}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#000}
+.f{position:absolute;inset:0;overflow:hidden;font-family:Jakarta,sans-serif;color:var(--ink)}
+.a{position:absolute}
+.mono{font-family:GMono,monospace}
+.bg-paper{background:linear-gradient(176deg,#E9E7E3,#D9D6D0)}
+.bg-salmon{background:radial-gradient(90% 60% at 50% 45%,#F7B896,#F4A884 45%,#E48F69 100%)}
+.bg-dark{background:radial-gradient(80% 55% at 50% 52%,#3b332e,#2C2724 55%,#1f1b19 100%)}
+.grid{position:absolute;inset:-200px;background-image:linear-gradient(var(--gl) 1px,transparent 1px),linear-gradient(90deg,var(--gl) 1px,transparent 1px);background-size:64px 64px}
+.glow{position:absolute;left:-200px;top:500px;width:1480px;height:1200px;background:radial-gradient(closest-side,rgba(240,190,160,.38),rgba(240,190,160,0))}
+.grain{position:absolute;inset:0;opacity:.24;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .47  0 0 0 0 .44  0 0 0 .4 0'/></filter><rect width='260' height='260' filter='url(%23n)'/></svg>")}
+.lc{background:#fff;border:2px solid #E2DFDA;border-radius:30px;box-shadow:0 34px 70px -24px rgba(70,58,46,.30),0 10px 24px -8px rgba(70,58,46,.12)}
+.bar{display:flex;align-items:center;height:84px;padding:0 30px;border-bottom:2px solid #EFECE7;position:relative}
+.dots i{display:inline-block;width:18px;height:18px;border-radius:50%;margin-right:10px}
+.bar .t{position:absolute;left:0;right:0;text-align:center;font-size:30px;font-weight:600;color:#3a3833;display:flex;justify-content:center;align-items:center;gap:12px}
+.pill{display:inline-flex;align-items:center;gap:12px;background:#fff;border-radius:40px;padding:12px 26px;font-family:GMono;font-size:26px;box-shadow:0 8px 20px -8px rgba(70,58,46,.25)}
+.dot{width:12px;height:12px;border-radius:50%}
+.tag{display:inline-flex;align-items:center;gap:10px;border-radius:30px;padding:10px 24px;font-family:GMono;font-size:28px}
+.chip{background:var(--pk);border-radius:.18em;padding:0 .12em;color:var(--ink);font-weight:800}
+.box{position:relative;display:inline-block;outline:3px solid var(--pkl);outline-offset:5px;padding:0 .06em;font-weight:800;color:var(--ink)}
+.ticks i{position:absolute;width:20px;height:20px;background:var(--pkl);border-radius:3px}
+</style></head><body>
+<div id="root"></div>
+<script>
+// ---------------------------------------------------------------- shared
+const corner=(o=-11)=>`<i style="left:${o}px;top:${o}px"></i><i style="right:${o}px;top:${o}px"></i><i style="left:${o}px;bottom:${o}px"></i><i style="right:${o}px;bottom:${o}px"></i>`;
+/** Headline: {chip} and [box] marks; `ink` makes the whole phrase emphasis (effect names). */
+function head(s,size=92,lead='var(--lead)',key='var(--ink)',ink=false){
+  const html=s.replace(/\{([^}]+)\}/g,(_,w)=>`<span class="chip">${w}</span>`)
+              .replace(/\[([^\]]+)\]/g,(_,w)=>`<span class="box" style="color:${key}">${w}${corner(-5)}</span>`);
+  return `<div class="a hl" data-s="${size}" style="left:66px;right:66px;top:246px;text-align:center;font-size:${size}px;font-weight:${ink?800:600};line-height:1.08;letter-spacing:-.035em;color:${ink?key:lead}">${html}</div>`}
+const av=(t,s=72,bg='linear-gradient(135deg,#F7C3A6,#E48F69)')=>`<span style="display:inline-grid;place-items:center;width:${s}px;height:${s}px;border-radius:50%;background:${bg};font-weight:800;font-size:${s*.36}px;color:#3a1f12;flex:none">${t}</span>`;
+const claude=(s,c='#C8693F')=>{let r='';for(let k=0;k<12;k++)r+=`<rect x="-6" y="-46" width="12" height="${k%2?32:42}" rx="6" fill="${c}" transform="rotate(${k*30})"/>`;return `<svg width="${s}" height="${s}" viewBox="-50 -50 100 100">${r}</svg>`};
+const play=(s,c='#fff')=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="${c}"/></svg>`;
+const green=t=>`<span class="tag" style="background:#E8F5EA;color:var(--grt);border:2px solid #BFE3C6">${t}</span>`;
+const grey=t=>`<span class="tag" style="background:#F2F0EC;color:#5a574f;border:2px solid #E2DFDA">${t}</span>`;
+
+// 12 thumbnails: the reel's index strip (the reference's checklist, as a filmstrip)
+const ICO=[
+ `<circle cx="12" cy="12" r="4.6"/><circle cx="12" cy="12" r="9.4" stroke-dasharray="2 3.4"/><circle cx="21.4" cy="12" r="2.4" fill="currentColor" stroke="none"/>`,
+ `<rect x="3" y="3" width="18" height="18" rx="2.4"/><rect x="8.4" y="8.4" width="7.2" height="7.2" rx="1"/><path d="M11.4 11.4h1.2v1.2h-1.2z" fill="currentColor" stroke="none"/>`,
+ `<rect x="6" y="2.6" width="12" height="18.8" rx="3"/><path d="M10.2 5.6h3.6"/>`,
+ `<path d="M3 5.2h18M3 10h12.5M3 14.8h18M3 19.6h8"/>`,
+ `<path d="M3.5 12h4M16.5 12h4M12 3.5v4M12 16.5v4"/><circle cx="12" cy="12" r="4"/>`,
+ `<path d="M3.4 20.2h17.2"/><path d="M6 20.2v-5.4M12 20.2V6.4M18 20.2v-8.6"/>`,
+ `<path d="M9.4 3.4H3.4v6M14.6 3.4h6v6M9.4 20.6H3.4v-6M14.6 20.6h6v-6"/>`,
+ `<path d="M12 2.8l2.7 5.9 6.4.6-4.8 4.2 1.4 6.3L12 16.6 6.3 19.8l1.4-6.3L2.9 9.3l6.4-.6z"/>`,
+ `<path d="M3.4 15.4c2.4-6.6 4.6 4 6.6-1.8s3.8 3.8 6-1.4c1.2-2.8 2.6-.4 3.6-1.4"/>`,
+ `<circle cx="12" cy="12" r="9.2"/><circle cx="12" cy="12" r="5.6"/><circle cx="12" cy="12" r="2"/>`,
+ `<rect x="4" y="3.4" width="16" height="17.2" rx="1.4"/><path d="M7.4 8h9.2M7.4 11.8h5.6"/>`,
+ `<rect x="3.4" y="3.4" width="17.2" height="17.2" rx="3"/><path d="M6.6 17.4L17.4 6.6" opacity=".85"/>`,
+];
+function icon(i,color,s=24){return `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${ICO[i-1]}</svg>`}
+
+/** Filmstrip: 12 cells, `cur` = 1..12 (0 = nothing done yet). */
+function strip(cur,theme){
+  const sal=theme==='salmon', drk=theme==='dark';
+  const done = drk?'#F4A884':(sal?'#1A1A1E':'var(--pk)');
+  const doneI= drk?'#1A1A1E':(sal?'#F4A884':'#7A3A20');
+  const upB  = drk?'rgba(255,255,255,.10)':(sal?'rgba(120,50,20,.16)':'rgba(20,20,22,.09)');
+  const upI  = drk?'rgba(255,255,255,.34)':(sal?'rgba(120,50,20,.42)':'rgba(20,20,22,.34)');
+  const curB = drk?'#F5EFEA':(sal?'#1A1A1E':'#FFFFFF');
+  const curI = drk?'#1A1A1E':(sal?'#F4A884':'#1A1A1E');
+  let out='';
+  for(let i=1;i<=12;i++){
+    const isC=i===cur, isD=i<cur;
+    const bg=isC?curB:(isD?done:upB), col=isC?curI:(isD?doneI:upI);
+    out+=`<div style="width:70px;height:44px;border-radius:9px;background:${bg};display:grid;place-items:center;${isC?'outline:3px solid '+curI+';outline-offset:4px;transform:scale(1.05)':''}">${icon(i,col,23)}</div>`;
+  }
+  return `<div class="a" style="left:0;right:0;top:498px;display:flex;justify-content:center;gap:8px">${out}</div>`;
+}
+function chrome(theme,tag,pill,pillDot='var(--gr)',cur=0){
+  const c={paper:{h:'#8A8780',t:'#6E6B64',gl:'rgba(20,20,22,.06)'},salmon:{h:'#97533C',t:'#7d4430',gl:'rgba(120,50,20,.10)'},dark:{h:'#8A8780',t:'#9a948b',gl:'rgba(255,255,255,.045)'}}[theme];
+  return `<div class="bg-${theme} a" style="inset:0"></div><div class="grid" style="--gl:${c.gl}"></div>${theme==='paper'?'<div class="glow"></div>':''}
+  <div class="a" style="left:0;right:0;top:192px;text-align:center;font-family:InterH;font-size:24px;letter-spacing:.45em;color:${c.h};opacity:.85">HANEEFBUILDS.AI</div>
+  ${strip(cur,theme)}
+  <div class="a mono" style="left:80px;top:566px;display:flex;align-items:center;gap:14px;font-size:26px;letter-spacing:.12em;color:${c.t}"><span style="width:14px;height:14px;background:${theme==='salmon'?'#97533C':'var(--pk)'}"></span>${tag}</div>
+  <div class="a" style="right:80px;top:552px"><span class="pill"><span class="dot" style="background:${pillDot}"></span>${pill}</span></div>
+  <div class="grain"></div>
+  <div class="a mono" style="left:0;right:0;top:1640px;text-align:center;font-size:24px;color:${c.t}">● recreated demo</div>`}
+
+// ---------------------------------------------------------------- stages
+const S={};
+
+// 1 · hook: three demos fanned
+S.hook=()=>{
+  const card=(x,r)=>`<div class="a lc" style="left:${x}px;top:730px;width:330px;height:450px;transform:rotate(${r}deg);overflow:hidden;background:#fff">`;
+  const orbitC=`${card(58,-7)}
+      <div style="position:absolute;inset:0;display:grid;place-items:center">
+        <svg width="330" height="330" viewBox="0 0 330 330" style="position:absolute"><ellipse cx="165" cy="165" rx="132" ry="92" fill="none" stroke="#E0875F" stroke-width="3" stroke-dasharray="5 9" transform="rotate(-18 165 165)"/></svg>
+        <div style="width:104px;height:104px;border-radius:26px;background:linear-gradient(160deg,#F4A884,#E0875F);display:grid;place-items:center;box-shadow:0 18px 30px -14px rgba(151,83,60,.6)">${play(44,'#fff')}</div>
+        <div style="position:absolute;right:22px;top:96px;width:54px;height:54px;border-radius:15px;background:#fff;border:2px solid #E2DFDA;display:grid;place-items:center">${claude(26)}</div>
+        <div style="position:absolute;left:24px;bottom:104px;width:48px;height:48px;border-radius:50%;background:#1A1A1E;display:grid;place-items:center">${play(20)}</div>
+      </div>
+      <div class="mono" style="position:absolute;left:0;right:0;bottom:20px;text-align:center;font-size:21px;color:#8A8780">orbit</div></div>`;
+  const phoneC=`${card(376,0)}
+      <div style="position:absolute;inset:0;display:grid;place-items:center">
+        <div style="width:186px;height:388px;border-radius:38px;border:7px solid #1A1A1E;background:linear-gradient(165deg,#F6C6AB,#E0875F);position:relative;overflow:hidden;box-shadow:0 20px 40px -16px rgba(120,60,30,.45)">
+          <div style="position:absolute;left:62px;top:8px;width:54px;height:13px;border-radius:7px;background:#1A1A1E"></div>
+          <div style="position:absolute;left:22px;top:150px;width:76px;height:76px;border-radius:50%;background:rgba(255,255,255,.9);display:grid;place-items:center">${play(32,'#1A1A1E')}</div>
+          <div style="position:absolute;left:16px;right:16px;bottom:52px;height:10px;border-radius:5px;background:rgba(255,255,255,.85)"></div>
+          <div style="position:absolute;left:16px;right:66px;bottom:32px;height:10px;border-radius:5px;background:rgba(255,255,255,.5)"></div>
+        </div></div>
+      <div class="mono" style="position:absolute;left:0;right:0;bottom:20px;text-align:center;font-size:21px;color:#8A8780">phone mock-up</div></div>`;
+  const chartC=`${card(694,7)}
+      <div style="position:absolute;inset:0;padding:60px 34px 56px;display:flex;flex-direction:column;justify-content:flex-end;gap:14px">
+        <div style="display:flex;align-items:flex-end;gap:12px">${[52,92,68,120,164].map((h,i)=>`<div style="flex:1;height:${h}px;border-radius:8px;background:${i===4?'linear-gradient(180deg,#F4A884,#E0875F)':'#EAE7E2'}"></div>`).join('')}</div>
+        <div style="height:3px;background:#EFECE7"></div>
+        <div class="mono" style="font-size:21px;color:#8A8780">1.2M · 14 days</div></div>
+      <div class="mono" style="position:absolute;left:0;right:0;bottom:20px;text-align:center;font-size:21px;color:#8A8780">chart grow</div></div>`;
+  return orbitC+phoneC+chartC
+   + `<div class="a mono" style="left:0;right:0;top:1280px;text-align:center;font-size:28px;letter-spacing:.1em;color:#6E6B64">12 effects · one prompt each · no timeline</div>`
+   + `<div class="a" style="left:0;right:0;top:1368px;text-align:center"><span class="pill" style="font-family:Jakarta;font-weight:800;font-size:30px;padding:16px 30px"><span class="dot" style="background:var(--pk)"></span>All drawn in code</span></div>`;
+};
+
+// 2 · orbit
+S.orbit=()=>`
+ <div class="a lc" style="left:70px;top:660px;width:940px;height:830px;transform:rotate(-1.3deg);overflow:hidden">
+  <div class="bar"><span class="dots"><i style="background:#EE9A92"></i><i style="background:#EED38E"></i><i style="background:#CFCBC4"></i></span><div class="t mono">camera.tsx · orbit</div></div>
+  <div style="position:absolute;left:0;right:0;bottom:0;top:84px">
+   <svg width="940" height="746" viewBox="0 0 940 746">
+    <ellipse cx="470" cy="350" rx="360" ry="176" fill="none" stroke="#E0875F" stroke-width="3" stroke-dasharray="6 11" opacity=".6" transform="rotate(-14 470 350)"/>
+    <ellipse cx="470" cy="350" rx="230" ry="120" fill="none" stroke="#E0875F" stroke-width="2.5" stroke-dasharray="4 10" opacity=".35" transform="rotate(-14 470 350)"/>
+   </svg>
+   <div style="position:absolute;left:352px;top:232px;width:236px;height:236px;border-radius:44px;background:linear-gradient(160deg,#F6C6AB,#E48F69);box-shadow:0 30px 60px -22px rgba(151,83,60,.55);display:grid;place-items:center">${play(96,'#fff')}</div>
+   <div style="position:absolute;left:118px;top:452px;width:104px;height:104px;border-radius:26px;background:#fff;border:2px solid #E2DFDA;display:grid;place-items:center;box-shadow:0 18px 34px -14px rgba(70,58,46,.35)">${claude(52)}</div>
+   <div style="position:absolute;left:700px;top:214px;width:96px;height:96px;border-radius:24px;background:#1A1A1E;display:grid;place-items:center;box-shadow:0 18px 34px -14px rgba(0,0,0,.45)">${play(38)}</div>
+   <div style="position:absolute;left:690px;top:470px;width:86px;height:86px;border-radius:50%;background:#F4A884;display:grid;place-items:center;font-weight:800;font-size:30px;color:#3A1F12;box-shadow:0 18px 34px -14px rgba(151,83,60,.55)">4:5</div>
+   <div class="mono" style="position:absolute;left:0;right:0;bottom:34px;text-align:center;font-size:26px;color:#6E6B64">radius 360 · 0.9 s · ease-in-out</div>
+  </div></div>
+ <div class="a" style="left:70px;top:1520px;display:flex;gap:14px">${green('rendered ✓')}${grey('no camera')}${grey('pure CSS transform')}</div>`;
+
+// 3 · headline wall, full salmon
+S.wall=()=>{
+  let rows='';
+  for(let r=0;r<6;r++){
+    rows+=`<div style="display:flex;gap:52px;justify-content:center;white-space:nowrap;height:170px;align-items:center">`;
+    for(let c=0;c<3;c++){
+      const on=(r===2&&c===1);
+      rows+=`<span style="font-weight:800;font-size:150px;letter-spacing:-.05em;line-height:1;color:${on?'#1A1A1E':'rgba(120,50,20,.40)'};${on?'outline:6px solid #1A1A1E;outline-offset:8px;padding:0 8px':''}">MOTION</span>`;
+    }
+    rows+=`</div>`;
+  }
+  return `<div class="a" style="left:-90px;right:-90px;top:648px;height:952px;overflow:hidden">
+     <div style="position:absolute;left:0;right:0;top:-40px;transform:rotate(-4deg)">${rows}</div>
+   </div>`;
+};
+
+// 4 · chart grow
+S.chart=()=>`
+ <div class="a lc" style="left:70px;top:660px;width:940px;height:800px;transform:rotate(1.1deg);overflow:hidden">
+  <div class="bar"><span class="dots"><i style="background:#EE9A92"></i><i style="background:#EED38E"></i><i style="background:#CFCBC4"></i></span><div class="t mono">chart.tsx · <b style="color:#C8693F">views</b></div></div>
+  <div style="padding:34px 46px">
+   <div style="display:flex;align-items:flex-end;gap:18px">
+     <span style="font-size:148px;font-weight:800;letter-spacing:-.055em;line-height:.9">1.2M</span>
+     <span style="font-size:34px;color:#6E6B64;font-weight:600;padding-bottom:16px">views</span>
+     <span style="margin-left:auto;padding-bottom:18px"><span style="display:inline-flex;align-items:center;gap:8px;background:#E8F5EA;color:#1E7A36;border:2px solid #BFE3C6;border-radius:20px;padding:6px 16px;font-family:GMono;font-size:24px">↑ 240%</span></span>
+   </div>
+   <div style="display:flex;align-items:flex-end;gap:20px;height:300px;margin-top:34px">
+     ${[86,132,118,196,158,242,300].map((h,i)=>`<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:10px"><div style="height:${h}px;border-radius:10px;background:${i===6?'linear-gradient(180deg,#F4A884,#E0875F)':'#EDEAE5'};${i===6?'box-shadow:0 14px 26px -12px rgba(151,83,60,.6)':''}"></div></div>`).join('')}
+   </div>
+   <div style="height:3px;background:#EFECE7;margin-top:2px"></div>
+   <div style="display:flex;justify-content:space-between;margin-top:10px;font-family:GMono;font-size:22px;color:#8A8780"><span>mon</span><span>tue</span><span>wed</span><span>thu</span><span>fri</span><span>sat</span><span>sun</span></div>
+  </div></div>
+ <div class="a" style="left:70px;top:1520px;display:flex;gap:14px">${green('rendered ✓')}${grey('example data')}</div>`;
+
+// 5 · paper cut
+S.paper=()=>{
+  const layer=(x,y,r,bg,sh)=>`<div style="position:absolute;left:${x}px;top:${y}px;width:600px;height:560px;border-radius:20px;background:${bg};transform:rotate(${r}deg);box-shadow:${sh}"></div>`;
+  return `<div class="a" style="left:70px;top:660px;width:940px;height:830px;border-radius:30px;background:#D6D2CB;overflow:hidden;box-shadow:0 34px 70px -24px rgba(70,58,46,.30),inset 0 2px 0 rgba(255,255,255,.7);transform:rotate(-.8deg)">
+  <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(20,20,22,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(20,20,22,.055) 1px,transparent 1px);background-size:64px 64px"></div>
+  ${layer(196,116,-5,'#BEB9B1','0 22px 34px -16px rgba(70,58,46,.45)')}
+  ${layer(172,146,-2,'#F1EEE9','0 26px 38px -18px rgba(70,58,46,.42)')}
+  <div style="position:absolute;left:150px;top:176px;width:600px;height:560px;border-radius:20px;transform:rotate(1.6deg);box-shadow:0 34px 54px -20px rgba(151,83,60,.55);overflow:hidden">
+    <div style="position:absolute;inset:0;background:linear-gradient(160deg,#F6C6AB,#E48F69)"></div>
+    <svg width="600" height="560" viewBox="0 0 600 560" style="position:absolute;left:0;top:0">
+      <path d="M0 0h600v96l-46 22-44-26-52 30-48-22-56 28-42-30-54 26-46-24-52 28-42-24-50 26-46-22z" fill="#F1EEE9"/>
+      <path d="M300 214l34 74 80 8-60 52 17 79-71-41-71 41 17-79-60-52 80-8z" fill="#F8DDCB"/>
+    </svg>
+    <div class="mono" style="position:absolute;left:0;right:0;bottom:34px;text-align:center;font-size:24px;color:#7A3A20">cut paper · 6 px lift</div>
+  </div>
+  <div class="mono" style="position:absolute;right:56px;top:110px;font-size:23px;color:#6E6B64">layer 3 / 3</div>
+ </div>
+ <div class="a" style="left:70px;top:1520px;display:flex;gap:14px">${green('rendered ✓')}${grey('3 paper layers')}${grey('parallax')}</div>`;
+};
+
+// 6 · vertigo, full dark
+S.vertigo=()=>{
+  let rings='';
+  for(let k=0;k<7;k++){const r=130+k*105;rings+=`<ellipse cx="540" cy="1080" rx="${r*1.5}" ry="${r}" fill="none" stroke="rgba(244,168,132,${.5-k*.058})" stroke-width="${3-k*.25}"/>`;}
+  return `<svg class="a" style="left:0;top:0" width="1080" height="1920">${rings}</svg>
+   <div class="a" style="left:400px;top:940px;width:280px;height:280px;border-radius:54px;background:linear-gradient(160deg,#F6C6AB,#E48F69);box-shadow:0 40px 90px -30px rgba(0,0,0,.75);display:grid;place-items:center">${play(104,'#fff')}</div>
+   <div class="a mono" style="left:0;right:0;top:1300px;text-align:center;font-size:27px;letter-spacing:.22em;color:#B3A79F">35 MM · DOLLY OUT · ZOOM IN</div>
+   <div class="a mono" style="left:0;right:0;top:1362px;text-align:center;font-size:24px;letter-spacing:.12em;color:#7d6f68">the background falls away</div>
+   <div class="a" style="left:0;right:0;top:1470px;text-align:center"><span class="tag" style="background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.14);color:#E9E2DC">rendered ✓ in code</span></div>`;
+};
+
+// 7 · glass type
+S.glass=()=>`
+ <div class="a" style="left:70px;top:660px;width:940px;height:830px;border-radius:30px;overflow:hidden;box-shadow:0 34px 70px -24px rgba(70,58,46,.30);transform:rotate(1deg);background:#CFCAC2">
+  <div style="position:absolute;inset:0;background:linear-gradient(165deg,#E4E0DA,#BFBAB2)"></div>
+  <div style="position:absolute;left:-120px;top:120px;width:600px;height:600px;border-radius:50%;background:radial-gradient(closest-side,#F4A884,rgba(244,168,132,0))"></div>
+  <div style="position:absolute;right:-70px;top:80px;width:340px;height:340px;border-radius:70px;background:linear-gradient(150deg,#3B332E,#1A1A1E);transform:rotate(18deg);opacity:.85"></div>
+  <div style="position:absolute;left:-60px;bottom:-40px;width:420px;height:300px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.6),rgba(255,255,255,0))"></div>
+  <div style="position:absolute;inset:46px;border-radius:34px;background:rgba(255,255,255,.24);border:2px solid rgba(255,255,255,.60);backdrop-filter:blur(20px) saturate(1.15);box-shadow:inset 0 2px 0 rgba(255,255,255,.85),0 26px 50px -22px rgba(70,58,46,.45)"></div>
+  <div style="position:absolute;left:46px;right:46px;top:300px;text-align:center;font-weight:800;font-size:214px;letter-spacing:-.06em;line-height:1;color:#1A1A1E">GLASS</div>
+  <div style="position:absolute;left:46px;right:46px;top:500px;text-align:center;font-weight:800;font-size:214px;letter-spacing:-.06em;line-height:1;color:#1A1A1E">TYPE</div>
+  <div style="position:absolute;left:46px;right:46px;top:46px;height:230px;border-radius:34px 34px 90px 90px;background:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,0))"></div>
+  <div class="mono" style="position:absolute;left:0;right:0;bottom:44px;text-align:center;font-size:25px;color:#4A4741">blur 20 px · 24% white · 2 px highlight</div>
+ </div>
+ <div class="a" style="left:70px;top:1520px;display:flex;gap:14px">${green('rendered ✓')}${grey('backdrop-filter')}</div>`;
+
+// 8 · CTA — the list pays off
+S.cta=()=>{
+  const names=['Orbit','Digital zoom','Phone mock-up','Headline wall','Zoom-through cut','Chart grow','Pull-back reveal','Paper cut','Doodle boil','Vertigo','Cover story','Glass type'];
+  const rows=names.map((n,i)=>`<div style="display:flex;align-items:center;gap:16px;height:48px;border-bottom:2px solid #F4F1EC">
+     <span class="mono" style="font-size:23px;color:#A9A5A0;width:34px">${String(i+1).padStart(2,'0')}</span>
+     <span style="font-size:33px;font-weight:700;letter-spacing:-.02em">${n}</span>
+     <span style="margin-left:auto;color:#3FB950;font-weight:800;font-size:28px">✓</span></div>`).join('');
+  return `<div class="a lc" style="left:80px;top:886px;width:920px;padding:20px 44px 16px">
+   <div style="display:flex;align-items:center;gap:14px;padding-bottom:6px"><span style="font-size:36px;font-weight:800;letter-spacing:-.03em">The 12 effects</span><span style="margin-left:auto">${green('all 12 rendered ✓')}</span></div>
+   ${rows}
+  </div>
+  <div class="a" style="left:60px;top:622px;width:960px;height:244px;border-radius:26px;background:#F4A884;border:3px solid #E0875F;display:grid;place-items:center;box-shadow:0 30px 60px -24px rgba(151,83,60,.55);transform:rotate(-1.4deg)">
+   <div class="ticks" style="position:absolute;inset:0">${corner(-13)}</div>
+   <span style="font-weight:800;font-size:170px;letter-spacing:-.055em;line-height:1">EFFECTS</span></div>`;
+};
+
+// ---------------------------------------------------------------- frames
+const F={
+ 1:()=>chrome('paper','THE LIST · 12 EFFECTS','demo reel','var(--pk)',0)+head('Twelve video effects {Claude} can create.',74)+S.hook(),
+ 2:()=>chrome('paper','CAMERA · ELLIPSE','rendered ✓','var(--gr)',2)+head('orbit',98,'var(--lead)','var(--ink)',true)+S.orbit(),
+ 3:()=>chrome('salmon','TYPE · GRID','rendered ✓','var(--gr)',4)+head('headline wall',98,'#97533C','#1A1A1E',true)+S.wall(),
+ 4:()=>chrome('paper','DATA · GROW','rendered ✓','var(--gr)',6)+head('chart grow',98,'var(--lead)','var(--ink)',true)+S.chart(),
+ 5:()=>chrome('paper','LAYERS · 3D','rendered ✓','var(--gr)',8)+head('paper cut',98,'var(--lead)','var(--ink)',true)+S.paper(),
+ 6:()=>chrome('dark','CAMERA · DOLLY ZOOM','rendered ✓','var(--gr)',10)+head('vertigo',98,'#9A948B','#F5EFEA',true)+S.vertigo(),
+ 7:()=>chrome('paper','TYPE · MATERIAL','rendered ✓','var(--gr)',12)+head('glass type',98,'var(--lead)','var(--ink)',true)+S.glass(),
+ 8:()=>chrome('paper','COMMENT','link ready','var(--gr)',12)+head("Comment {effects} and I'll send all twelve.",70)+S.cta(),
+ // mid-whip 08 → 09: paper cut leaves left, the full-salmon beat arrives from the right
+ 9:()=>chrome('paper','TYPE · GRID','rendered ✓','var(--gr)',8)+head('headline wall',98,'var(--lead)','var(--ink)',true)
+   +`<div class="a" style="inset:0"><div class="a" style="inset:0;transform:translateX(-400px);filter:blur(8px);opacity:.92">${S.paper()}</div>
+     <div class="a" style="left:660px;top:0;bottom:0;width:520px;background:linear-gradient(90deg,rgba(244,168,132,0) 0%,rgba(244,168,132,.97) 26%,#E48F69 100%);filter:blur(3px)"></div>
+     <div class="a" style="left:735px;top:0;bottom:0;width:420px;background:radial-gradient(90% 60% at 50% 45%,#F7B896,#F4A884 45%,#E48F69 100%)"></div>
+     <div class="a" style="left:760px;top:790px;font-weight:800;font-size:120px;letter-spacing:-.05em;color:rgba(26,26,30,.62);filter:blur(4px);white-space:nowrap">MOTION</div></div>`,
+};
+const id=new URLSearchParams(location.search).get('f')||'1';
+document.getElementById('root').innerHTML=`<div class="f">${F[id]()}</div>`;
+document.fonts.ready.then(()=>{const h=document.querySelector('.hl');if(!h)return;let z=+h.dataset.s;
+  while(h.scrollHeight>z*1.08*2+8&&z>56){z-=2;h.style.fontSize=z+'px'}});
+</script></body></html>

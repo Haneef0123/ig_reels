@@ -1,0 +1,12 @@
+Nvidia's stock fell 28% while its CEO was out.
+Then the board brought him back, and it jumped as much as 37% in a day.
+One person. A multi-trillion-dollar company.
+That's key-person risk.
+Nvidia named a backup the same day he left. Do you have one?
+If you're out for a week, does your project still run?
+Your app has a second key person: the model it runs on.
+If it changes price or goes down, your app goes down.
+So call every model through one function.
+Add a backup model that takes over when the first fails.
+And keep ten test prompts to prove the backup works.
+Comment BACKUP and I'll send you the starter code.

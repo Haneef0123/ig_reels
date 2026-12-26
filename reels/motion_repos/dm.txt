@@ -1,0 +1,47 @@
+Here are all 20 👇 (stars as of 21 Nov 2026)
+
+THE FOUR FROM THE REEL
+1. HyperFrames — 87.6K★ · Apache-2.0 — Claude writes HTML/CSS, renders straight to MP4
+   https://github.com/heygen-com/hyperframes
+2. GSAP skills — 18.8K★ · MIT — GreenSock's official skills: easing, timelines, ScrollTrigger
+   https://github.com/greensock/gsap-skills
+3. Blender MCP — 35.2K★ · MIT — Claude drives Blender; ask for a 3D scene and it builds it
+   https://github.com/ahujasid/mcp-for-blender
+4. Video Shotcraft — 21.9K★ · Apache-2.0 — shot recipes → storyboard → editable Remotion film
+   https://github.com/Vincentwei1021/video-shotcraft
+
+THE OTHER SIXTEEN
+5. OpenMontage — 82K★ · AGPL-3.0 — full agentic pipeline: research → script → assets → edit
+   https://github.com/OpenMontageInc/OpenMontage
+6. brag — 22.1K★ · MIT — repo → ~20 s launch video
+   https://github.com/latent-spaces/brag
+7. Figma Context MCP — 16.3K★ · MIT — real Figma layouts/tokens for the agent
+   https://github.com/GLips/Figma-Context-MCP
+8. html-video — 4.9K★ · Apache-2.0 — engine-agnostic HTML→MP4 layer, 21 templates
+   https://github.com/nexu-io/html-video
+9. Blender Skills — 4.5K★ · MIT — 94 Blender skills on top of Blender MCP
+   https://github.com/arjun988/blender-skills
+10. Claude Animated Shorts — 4.4K★ · MIT — vertical 2D-in-3D story shorts (three.js in Remotion)
+    https://github.com/mromidev/claude-animated-shorts
+11. MG Styles 15 — 3.8K★ · MIT — 15 motion-design films with prompts and full source
+    https://github.com/Vincentwei1021/mg-styles-15
+12. Figma Console MCP — 3.4K★ · MIT — design system as an API, Figma Motion + video export
+    https://github.com/southleft/figma-console-mcp
+13. iart-ai Motion Skills — 2K★ · MIT — 56 skills: kinetic type, data-viz, Reels, WebGL
+    https://github.com/iart-ai/motion-skills
+14. Motionmaxxing — 1.7K★ · Apache-2.0 — the taste/polish pass after the first render
+    https://github.com/Tejashmakwana/motionmaxxing
+15. Motion Video Kit — 1.4K★ · MIT — Claude Code kit with a critic loop and sound design
+    https://github.com/echris6/motion-video-kit
+16. Claude Remotion Skill — 1.2K★ · MIT — plainest Remotion on-ramp
+    https://github.com/haidrrrry/claude-remotion-skill
+17. motion2code — 350+★ · MIT — reverse-engineer a motion video into SVG + GSAP
+    https://github.com/lovisdotio/motion2code
+18. three.js — 119K★ · MIT — the 3D layer inside Remotion/HyperFrames
+    https://github.com/mrdoob/three.js
+19. Manim — 96.7K★ · MIT — programmatic math/explainer animation
+    https://github.com/3b1b/manim
+20. Remotion — 74.6K★ · source-available — React video; read the licence
+    https://github.com/remotion-dev/remotion
+
+Two honest notes: GSAP is free but not open source, and Remotion is free for individuals and teams of 3 or fewer. Blender MCP is not affiliated with the Blender Foundation.

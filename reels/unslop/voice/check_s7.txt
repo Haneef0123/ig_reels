@@ -1,0 +1,3 @@
+88 words 28.96 s
+Your app looks like AI built it, and everyone can tell. It's the purple gradient, the glow, the emoji labels. This dashboard has all three, so I pointed Unslop at it. It's a free skill for Claude Code and Codex. 20 ,000 stars on GitHub. It audits every tell first. Then it picks one design direction that fits the product. Then it rebuilds the screen in nine passes. Spacing. Color. Icons. Copy. Type. Layout. Details. Visuals. Motion. Same app. Designed. Comment Unslop, and I'll send you the link.
+low-conf: [(' Code', np.float64(0.48421788215637207))]

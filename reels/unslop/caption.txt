@@ -1,0 +1,9 @@
+Your app looks like AI built it — and everyone can tell.
+
+unslop is a free Claude Code / Codex skill by @heydamir that audits a vibecoded screen, picks one design direction that fits the product, then rebuilds it in nine passes: spacing, color, icons, copy, type, layout, details, visuals, motion.
+
+20,373 stars on GitHub. CC BY 4.0, free.
+
+Comment UNSLOP and I'll send you the repo.
+
+#design #webdesign #claudecode #codex #buildinpublic #vibecoding

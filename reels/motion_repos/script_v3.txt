@@ -1,0 +1,9 @@
+Twenty free GitHub repos just turned Claude into a motion studio!
+But you only need four of them.
+One: HyperFrames. 85K+ stars.
+Claude writes the animation as plain HTML, and it renders straight to video.
+Two: GSAP skills. The official skills from GreenSock.
+Three: Blender MCP. Claude drives Blender for you.
+Ask for a 3D scene, and it builds it.
+Four: Video Shotcraft. Cinematic product promos straight from Claude Code or Codex.
+Comment STUDIO and I'll send you all 20!

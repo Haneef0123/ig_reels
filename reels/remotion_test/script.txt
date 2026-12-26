@@ -1,0 +1,4 @@
+This entire reel was made with React code.
+It's called Remotion, and it has 70K+ stars on GitHub.
+It's free for creators and tiny teams, but bigger companies need a licence.
+Comment VIDEO and I'll send you the link.
